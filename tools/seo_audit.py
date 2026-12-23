@@ -67,9 +67,10 @@ def audit():
         require(len(d.titles)==1 and bool(d.titles[0]),"title",label,"Exactly one non-empty title")
         if d.titles:
             title_pages.setdefault(d.titles[0],[]).append(label)
-            if len(d.titles[0])>75:issue("advisory","long-title",label,"Review possible search-result truncation; title lengths are not ranking rules.")
+            if len(d.titles[0])>60:issue("advisory","long-title",label,"Review possible search-result truncation (OpenSEO heuristic); title lengths are not ranking rules.")
         require(d.h1==1,"h1",label,f"Expected one H1, found {d.h1}")
         require(d.canonicals==[url],"canonical",label,f"Expected self canonical: {url}")
+        if rel=="":require(len(d.meta.get("google-site-verification",[]))==1 and bool(d.meta["google-site-verification"][0]),"search-console-verification",label,"Preserve the public Search Console ownership tag")
         expected=expected_alternates(rel)
         require(d.alternates=={k:[v] for k,v in expected.items()},"hreflang",label,"Missing, incorrect or duplicate language alternatives")
         for target in expected.values():
@@ -84,7 +85,9 @@ def audit():
                 if image.startswith(BASE):
                     require((ROOT/unquote(image.removeprefix(BASE))).is_file(),"social-image-file",label,image)
         if d.meta.get("description"):
-            descriptions.setdefault(d.meta["description"][0],[]).append(label)
+            desc=d.meta["description"][0]
+            descriptions.setdefault(desc,[]).append(label)
+            if not 70<=len(desc)<=160:issue("advisory","description-length",label,"Review snippet usefulness (OpenSEO heuristic: 70–160 characters); length is not a ranking rule.")
         require(d.meta.get("og:url")==[url],"og-url",label,url)
         require(not any("noindex" in v.lower() for v in d.meta.get("robots",[])),"indexability",label,"Page unexpectedly marked noindex")
         require(all("alt" in i for i in d.images),"image-alt",label,"Image without alt attribute")
