@@ -1,0 +1,35 @@
+name: Link audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 7 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'tools/build.py'
+      - 'tools/check.py'
+      - 'tools/check_links.py'
+      - '.github/workflows/link-audit.yml'
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate internal links and assets
+        run: python3 tools/check.py
+      - name: Verify external URLs
+        run: python3 tools/check_links.py --output link-report.json
+      - name: Save audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-audit
+          path: link-report.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -352,3 +352,6 @@ h1,h2,h3,a,p,span{overflow-wrap:break-word}
   .nav.js-ready.menu-expanded .nav-links a.active{background:#40372b;box-shadow:inset 4px 0 var(--accent)}
   .nav.js-ready .search-open{padding-inline:19px}
 }
+
+.studio-links{display:flex;flex-direction:column;align-items:stretch;gap:12px;max-width:100%}
+@media(max-width:520px){.studio-links{align-items:flex-start}}

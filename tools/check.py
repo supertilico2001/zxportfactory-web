@@ -7,19 +7,31 @@ from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]/'docs'
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[]
+    def __init__(self):
+        super().__init__()
+        self.links=[]
+        self.ids=set()
     def handle_starttag(self,tag,attrs):
         for k,v in attrs:
             if k in ('href','src','action') and v:self.links.append(v)
+            if k=='id' and v:self.ids.add(v)
+def parse(path):
+    p=Links()
+    p.feed(path.read_text())
+    return p
 errors=[]
-for page in ROOT.rglob('*.html'):
-    p=Links();p.feed(page.read_text())
+pages={page.resolve():parse(page) for page in ROOT.rglob('*.html')}
+for page,p in pages.items():
     for href in p.links:
         u=urlsplit(href)
-        if u.scheme or u.netloc or not u.path:continue
-        target=(page.parent/unquote(u.path)).resolve()
+        if u.scheme or u.netloc:continue
+        target=(page.parent/unquote(u.path)).resolve() if u.path else page
         if target.is_dir():target=target/'index.html'
-        if not target.exists():errors.append((str(page.relative_to(ROOT)),href))
+        if not target.is_file():
+            errors.append((str(page.relative_to(ROOT)),href))
+            continue
+        if u.fragment and target in pages and unquote(u.fragment) not in pages[target].ids:
+            errors.append((str(page.relative_to(ROOT)),href+' (missing fragment)'))
 for css in ROOT.rglob('*.css'):
     for ref in re.findall(r'url\(\s*[\"\']?([^\"\')]+)',css.read_text()):
         u=urlsplit(ref.strip())
