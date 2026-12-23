@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "xilotron-soundtrack",
+    "status": "published",
+    "type": "external",
+    "artist": "Alucine Soft",
+    "title": "Xilotrón · Original soundtrack",
+    "url": "https://altair28.github.io/xilotron/",
+    "tags": ["Chiptune", "Epic"],
+    "es": {
+      "title": "Xilotrón · Banda sonora original",
+      "description": "Explora la selección musical que acompaña al shoot ’em up de Alucine Soft. Su web reúne diferentes versiones y acredita a los autores y las herramientas de creación."
+    },
+    "en": {
+      "title": "Xilotrón · Original soundtrack",
+      "description": "Explore the music accompanying Alucine Soft’s shoot ’em up. Its website brings together different versions and credits authors and creation tools."
+    }
+  }
+]

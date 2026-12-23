@@ -23,3 +23,6 @@ The current implementation is a launch edition. It does not claim that the AI wo
 
 ## Rebuild
 Python standard library; no dependency installation required. Use `python3 tools/build.py` and `python3 tools/check.py`.
+
+## AI Music
+The bilingual `music/` section uses `content/music.json`. Published records can link to credited music on its original website, or use a local `audio` path to a licensed/original MP3 served from `docs/assets/music/`. New entries require rights and credit review; no third-party tracks are copied.
