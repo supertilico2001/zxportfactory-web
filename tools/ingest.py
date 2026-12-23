@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Collect RSS/Atom candidates for human review; never edits the public website."""
+from pathlib import Path
+import argparse, json, re, hashlib, sys, urllib.request, urllib.parse
+from datetime import datetime, timezone
+from xml.etree import ElementTree as ET
+from html.parser import HTMLParser
+ROOT=Path(__file__).resolve().parents[1]
+class FeedLinks(HTMLParser):
+    def __init__(self):super().__init__();self.urls=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='link' and a.get('rel')=='alternate' and a.get('type') in ('application/rss+xml','application/atom+xml') and a.get('href'): self.urls.append(a['href'])
+def fetch(url):
+    if urllib.parse.urlparse(url).scheme!='https':raise ValueError('HTTPS only')
+    rq=urllib.request.Request(url,headers={'User-Agent':'ZXPortFactoryEditorial/0.1 (RSS discovery; review only)','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html'})
+    with urllib.request.urlopen(rq,timeout=22) as r:
+        if urllib.parse.urlparse(r.url).scheme!='https':raise ValueError('Insecure redirect')
+        b=r.read(2_000_001)
+        if len(b)>2_000_000:raise ValueError('Response too large')
+        return b
+def parse(xml):
+    # Reject DTD/entity declarations before standard-library XML parsing.
+    if re.search(br'<!DOCTYPE|<!ENTITY',xml,flags=re.I):raise ValueError('DTD prohibited')
+    root=ET.fromstring(xml)
+    rows=root.findall('.//item')
+    if not rows:rows=root.findall('.//{http://www.w3.org/2005/Atom}entry')
+    if not rows and root.tag.split('}')[-1] not in ('rss','feed','RDF'):raise ValueError('Not a feed')
+    def child(node,name):
+        return next((x for x in node if x.tag.split('}')[-1]==name),None)
+    def val(node,*names):
+        for name in names:
+            ch=child(node,name)
+            if ch is not None and ch.text:return ch.text.strip()
+        return ''
+    for x in rows[:30]:
+        title=val(x,'title')
+        link=val(x,'link')
+        if not link:
+            links=[a for a in x if a.tag.split('}')[-1]=='link' and a.get('href') and a.get('rel','alternate')=='alternate']
+            if links:link=links[0].get('href')
+        if title and link and urllib.parse.urlparse(link).scheme=='https':
+            yield {'title':title[:250],'url':link,'source_date':val(x,'pubDate','published','updated','date') or None}
+def canonical(url):
+    u=urllib.parse.urlsplit(url)
+    q=urllib.parse.parse_qsl(u.query,keep_blank_values=True)
+    q=[(k,v) for k,v in q if not k.lower().startswith(('utm_','fbclid','gclid'))]
+    return urllib.parse.urlunsplit((u.scheme.lower(),u.netloc.lower(),u.path.rstrip('/'),urllib.parse.urlencode(q),''))
+def collect(sources,published):
+    seen={canonical(a['url']) for a in published}
+    now=datetime.now(timezone.utc).isoformat();result=[];errors=[]
+    for src in sources:
+        endpoints=[src['feed']]
+        try:
+            try:rows=list(parse(fetch(src['feed'])))
+            except Exception:
+                parser=FeedLinks();parser.feed(fetch(src['homepage']).decode('utf-8','replace'))
+                urls=[urllib.parse.urljoin(src['homepage'],x) for x in parser.urls]
+                if not urls:raise
+                rows=list(parse(fetch(urls[0])))
+            for item in rows:
+                url=canonical(item['url'])
+                if url in seen:continue
+                seen.add(url)
+                result.append({**item,'id':hashlib.sha256(url.encode()).hexdigest()[:16],'source':src['name'],'language':src['lang'],'discovered_at':now,'status':'needs_review'})
+        except Exception as e:errors.append({'source':src['name'],'error':str(e)[:250]})
+    return {'generated_at':now,'mode':'review_only','candidates':result,'errors':errors}
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--output',default='editorial/inbox.json');args=p.parse_args()
+    s=json.loads((ROOT/'content/sources.json').read_text());a=json.loads((ROOT/'content/news.json').read_text())
+    out=collect(s,a);path=Path(args.output);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(out,ensure_ascii=False,indent=2))
+    print(f"{len(out['candidates'])} candidates; {len(out['errors'])} source errors. Nothing published.")
+    for err in out['errors']:print(err['source']+': '+err['error'],file=sys.stderr)
+if __name__=='__main__':main()

@@ -1,2 +1,25 @@
-# zxportfactory-web
-ZX Port Factory — independent bilingual retro gaming magazine and community portal.
+# ZX Port Factory
+
+Independent bilingual magazine about retro gaming and development. Caviar Series (Slider & Wolfman) is our own development studio, not the whole editorial scope. All platforms are welcome.
+
+## Site
+GitHub Pages serves the static `docs/` directory on `main`. Spanish at root, English at `en/`. Each story has its own page, source attribution and paired language alternative. The public website uses no server-side secrets.
+
+## Editorial workflow (initial supervision)
+- `content/sources.json`: proposed RSS feeds; the discovery job tries RSS/Atom and falls back to homepage feed discovery. Failed feeds are reported in the artifact, never silently treated as successful.
+- `tools/ingest.py`: deduplicates items by normalized source URL and produces an editorial inbox. It saves only candidate titles, links, source metadata and status, not full articles.
+- GitHub Actions runs discovery every six hours and saves a review artifact. It has read-only repository permissions and cannot publish.
+- `tools/draft.py`: optional OpenAI-compatible local LLM draft helper for Wolfman/Hermes/Ollama (configure URL/model in the local environment). It cannot publish; candidates are untrusted metadata. It must not be used as evidence of reading the original article.
+- Review each source and article manually; write a factual bilingual summary with primary sources when available and use licensed illustrations. Confirm that the image accurately represents the content. Keep `status: "published"` only after review.
+- Edit `content/news.json`, with both languages, then run `python3 tools/build.py && python3 tools/check.py`. Commit the source and built pages after approval.
+
+## Next stages
+1. Harden feeds and add a persistent queue, editorial approval UI, author roles, corrections, canonical duplicate clustering, structured data and analytics (with privacy review).
+2. Production forum with dedicated membership and moderation, if the GitHub Discussions community is insufficient.
+3. Podcast and YouTube/TikTok/Instagram/Facebook/X/Discord channels: connect official accounts only, generate narration, scripts, licensed visuals, captions, thumbnails, and a draft video. Human approve before external publication. Never publish to accounts without configured permission.
+4. Automation target: 95% of routine production after monitoring source coverage, factual accuracy, rights checks, translations, moderation, and platform-specific policy. Editorial exceptions remain manual.
+
+The current implementation is a launch edition. It does not claim that the AI worker, social publishing, newsletter email delivery or streaming channels are connected. RSS feeds are provided separately for ES and EN. The initial news selection uses public sources and archive images with credits. No source code or assets from the private ZX Port Factory game repository are used.
+
+## Rebuild
+Python standard library; no dependency installation required. Use `python3 tools/build.py` and `python3 tools/check.py`.
