@@ -42,3 +42,6 @@ The 2026 editorial redesign uses original print-era styling, Barlow Condensed he
 
 ## Link integrity
 `python3 tools/check.py` validates relative paths, anchor IDs, stylesheets and feeds. `python3 tools/check_links.py` checks unique published external URLs and saves a JSON report. Use `--include-site` to check the public canonical URLs after deployment. Confirmed 404/410 responses fail the audit; access blocks, server failures and network errors are marked inconclusive rather than reported as broken. The read-only GitHub Actions Link audit runs on changes and weekly. The Caviar Series profile is `https://caviarseries.itch.io/` and its catalogue is `https://caviarseries.itch.io/zx-port-factory`.
+
+## SEO and OpenSEO
+See [SEO.md](SEO.md) for the bilingual project scope, official OpenSEO/Hermes connection process, seed keyword hypotheses and Search Console setup. The free `python3 tools/seo_audit.py` check validates generated SEO metadata and sitemap via GitHub Actions. This local audit is not an OpenSEO API report. Remote metric requests, rank tracking and paid research require a configured account and budget approval; no secrets are committed.

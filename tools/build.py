@@ -65,12 +65,50 @@ def header(lang,r,fd):
 <dialog id="search-dialog" class="search-dialog"><button class="close" type="button" aria-label="{tr(lang,"Cerrar","Close")}" data-close>×</button><h2>{tr(lang,"Busca en ZX Port Factory","Search ZX Port Factory")}</h2><form action="{lr(lang,fd,"news/")}" method="get"><input name="q" type="search" aria-label="{tr(lang,"Buscar noticias","Search stories")}" placeholder="{tr(lang,"Juego, plataforma, autor…","Game, platform, creator…")}"><button class="button">{tr(lang,"Buscar","Search")}</button></form></dialog>'''
 def footer(lang,fd):
     return f'''<footer class="footer"><div class="wrap"><div class="footer-grid"><div>{brand(lang,fd)}<p>{tr(lang,"Un medio independiente para quienes siguen jugando, conservando y creando en el universo retro.","An independent magazine for everyone still playing, preserving and creating in the retro universe.")}</p></div><div class="minor"><strong>{tr(lang,"Explora","Explore")}</strong><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias y análisis","News & features")}</a><a href="{lr(lang,fd,"music/")}">{tr(lang,"Música IA","AI Music")}</a><a href="{lr(lang,fd,"community/")}">{tr(lang,"Comunidad","Community")}</a><a href="{lr(lang,fd,"about/")}">{tr(lang,"Política editorial y créditos","Editorial policy & credits")}</a><a href="{lr(lang,fd,"feed.xml")}">{tr(lang,"Canal RSS","RSS feed")}</a></div><div class="minor"><strong>{tr(lang,"Síguenos","Follow us")}</strong><div class="social-list"><a href="{ITCH}" rel="noopener noreferrer">Caviar Series · itch.io ↗</a><span>YouTube</span><span>TikTok</span><span>Instagram</span><span>Facebook</span><span>Discord</span><span>X</span></div><small>{tr(lang,"Canales sociales propios en preparación.","Official social channels are in preparation.")}</small></div></div><div class="copyright">© 2026 ZX Port Factory · {tr(lang,"Las marcas y juegos citados pertenecen a sus titulares. Ilustraciones de portada y música generadas con IA.","All referenced brands and games belong to their owners. Cover and music illustrations: AI-generated editorial photography.")}</div></div></footer>'''
-def page(lang,r,title,desc,body):
+def schema_json(lang,r,title,desc,story=None,image=None):
+    canonical=BASE+route(lang,r)
+    org=BASE+'#organization'
+    site=BASE+'#website'
+    graph=[
+        {"@type":"Organization","@id":org,"name":"ZX Port Factory","url":BASE,
+         "logo":{"@type":"ImageObject","url":BASE+"assets/favicon.png"}},
+        {"@type":"WebSite","@id":site,"name":"ZX Port Factory","url":BASE,
+         "inLanguage":["es","en"],"publisher":{"@id":org}},
+        {"@type":"WebPage","@id":canonical+"#webpage","url":canonical,
+         "name":title,"description":desc,"inLanguage":lang,"isPartOf":{"@id":site}}
+    ]
+    if story:
+        article={"@type":"NewsArticle","@id":canonical+"#article","headline":title,
+                 "description":desc,"inLanguage":lang,"url":canonical,
+                 "mainEntityOfPage":{"@id":canonical+"#webpage"},
+                 "author":{"@id":org},"publisher":{"@id":org},
+                 "image":[image],"citation":story["url"],"articleSection":cat(lang,story["category"])}
+        # Only publish schema dates when the editorial publication date is explicitly recorded.
+        # The existing date value is the selected source's date, not guaranteed to be the site's publication date.
+        if story.get("published_at"):article["datePublished"]=story["published_at"]
+        if story.get("modified_at"):article["dateModified"]=story["modified_at"]
+        graph.append(article)
+    return json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+
+def page(lang,r,title,desc,body,story=None):
     fd=route(lang,r).rstrip('/')
     canonical=BASE+route(lang,r)
     path=route(lang,r)+'index.html'
     alternate='en' if lang=='es' else 'es'
-    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#161513"><title>{esc(title)} · ZX Port Factory</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:title" content="{esc(title)} · ZX Port Factory"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{BASE}assets/hero.webp"><meta property="og:url" content="{canonical}"><link rel="icon" href="{link(fd,"assets/favicon.png")}"><link rel="preload" href="{link(fd,"assets/fonts/barlow-condensed-800.woff2")}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{link(fd,"assets/style.css")}"><script src="{link(fd,"assets/app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
+    full_title=title+' · ZX Port Factory'
+    if story:
+        im=images[story["image"]]
+        share_image=BASE+im["local"] if im.get("local") else im["url"]
+        share_alt=im["alt"]+' · '+tr(lang,"Foto de archivo","Archive photo")
+    elif r=='music/':
+        share_image=BASE+'assets/music-studio.webp'
+        share_alt=tr(lang,"Estación musical retro, ilustración editorial","Retro music workstation, editorial illustration")
+    else:
+        share_image=BASE+'assets/hero.webp'
+        share_alt=tr(lang,"Taller retro con ordenador CRT, ilustración editorial","Retro workshop with a CRT computer, editorial illustration")
+    og_type='article' if story else 'website'
+    schema=schema_json(lang,r,title,desc,story,share_image)
+    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#161513"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="ZX Port Factory"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{link(fd,"assets/favicon.png")}"><link rel="preload" href="{link(fd,"assets/fonts/barlow-condensed-800.woff2")}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{link(fd,"assets/style.css")}"><script src="{link(fd,"assets/app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
     write(path,doc)
 def image_src(im,fd):
     return link(fd,im['local']) if im.get('local') else im['url']
@@ -109,19 +147,19 @@ for lang in ('es','en'):
     page(lang,'',tr(lang,'Noticias, homebrew y cultura retro','News, homebrew and retro culture'),tr(lang,'Noticias sobre videojuegos retro, consolas, microordenadores, arcade y homebrew.','Retro gaming news, consoles, home computers, arcade and homebrew.'),homepage)
     r='news/';fd=route(lang,r).rstrip('/')
     body=intro(lang,tr(lang,'Todas las noticias','All news'),tr(lang,'La actualidad de los juegos, las conversiones, las máquinas y la comunidad retro.','The latest in games, ports, machines and the retro community.'))+f'<div class="archive-search"><input type="search" id="news-search" placeholder="{tr(lang,"Buscar por título, juego o plataforma…","Search title, game or platform…")}" aria-label="{tr(lang,"Buscar noticias","Search news")}"></div>'+filters(lang)+f'<p class="meta" style="margin-bottom:12px"><span id="result-count">{len(items)}</span> {tr(lang,"resultados","results")}</p>'+newsgrid(lang,fd,items,"h2")
-    page(lang,r,tr(lang,'Noticias','News'),tr(lang,'Archivo de actualidad retro','Retro news archive'),body)
+    page(lang,r,tr(lang,'Noticias','News'),tr(lang,'Últimas noticias de juegos retro, nuevos ports, conversiones, homebrew, hardware y recreativas. Explora la actualidad por sistema.','Latest retro gaming news, new ports, homebrew, hardware and arcade releases. Browse the scene by platform.'),body)
     r='platforms/';fd=route(lang,r).rstrip('/')
     body=intro(lang,tr(lang,'Todas las plataformas','All platforms'),tr(lang,'De los microordenadores de 8 y 16 bits a las consolas clásicas y las máquinas arcade.','From 8- and 16-bit home computers to classic consoles and arcade cabinets.'))+platforms(lang,fd)+f'<section class="section prose"><h2>{tr(lang,"Cobertura en expansión","Growing coverage")}</h2><p>{tr(lang,"ZX Spectrum, Spectrum Next, Amiga, Amstrad, Commodore 64, MSX, Atari, BBC Micro, PC DOS, Nintendo, Sega, Sony, Neo Geo y recreativas. Envíanos noticias de cualquier sistema en el foro.","ZX Spectrum, Spectrum Next, Amiga, Amstrad, Commodore 64, MSX, Atari, BBC Micro, DOS PC, Nintendo, Sega, Sony, Neo Geo and arcade. Submit news about any system in the forum.")}</p><p><a href="{FORUM}">{tr(lang,"Proponer una noticia","Submit a story")} ↗</a></p></section>'
-    page(lang,r,tr(lang,'Plataformas','Platforms'),tr(lang,'Explora la escena por sistema','Explore the scene by system'),body)
+    page(lang,r,tr(lang,'Plataformas','Platforms'),tr(lang,'Descubre noticias y juegos de ZX Spectrum, Spectrum Next, Commodore Amiga, Amstrad, consolas clásicas y máquinas arcade.','Explore retro news and games for ZX Spectrum, Spectrum Next, Commodore Amiga, Amstrad, classic consoles and arcade systems.'),body)
     r='blog/';fd=route(lang,r).rstrip('/')
     body=intro(lang,tr(lang,'Blog editorial','Editorial blog'),tr(lang,'Opinión, reportajes, entrevistas y cultura retro.','Opinion, features, interviews and retro culture.'))+f'<article class="article-body"><h2 style="margin:15px 0">{tr(lang,"Una casa para toda la escena retro","A home for the entire retro scene")}</h2><p>{tr(lang,"ZX Port Factory nace con una idea: dar visibilidad a las personas que siguen desarrollando, preservando y disfrutando de los sistemas clásicos. Caviar Series, con Slider y Wolfman, forma parte de nuestro ADN, pero la revista mira mucho más allá de nuestros proyectos.","ZX Port Factory has a simple purpose: to spotlight the people who keep developing, preserving and enjoying classic systems. Caviar Series, with Slider and Wolfman, is part of our identity, but the magazine looks far beyond our own projects.")}</p><p>{tr(lang,"Queremos reunir el homebrew de microordenador, los ports de consola, la preservación de recreativas, el hardware y las historias de sus creadores. Las fuentes y sus autores siempre tendrán el protagonismo que merecen.","We want to bring together home-computer homebrew, console ports, arcade preservation, hardware and the stories of their creators. Sources and creators will always receive the recognition they deserve.")}</p><p><a href="{lr(lang,fd,"about/")}">{tr(lang,"Conoce nuestra política editorial","Read our editorial policy")} →</a></p></article>'
-    page(lang,r,tr(lang,'Blog editorial','Editorial blog'),tr(lang,'Artículos y opinión sobre la escena retro','Features and opinion from the retro scene'),body)
+    page(lang,r,tr(lang,'Blog editorial','Editorial blog'),tr(lang,'Reportajes, opinión, entrevistas y cultura de videojuegos retro, dedicados a sus desarrolladores y a la preservación de sistemas clásicos.','Features, opinion, interviews and retro gaming culture, celebrating developers and the preservation of classic systems.'),body)
     r='podcast/';fd=route(lang,r).rstrip('/')
     body=intro(lang,'ZX Port Factory Podcast',tr(lang,'Conversaciones sobre desarrollo, hardware, historia y actualidad retro.','Conversations about development, hardware, history and retro news.'))+f'<div class="notice">{tr(lang,"Nuestro primer episodio está en preparación. Aún no hay episodios propios publicados.","Our first episode is in preparation. No original episodes have been published yet.")}</div><section class="prose"><h2>{tr(lang,"Podcast de la comunidad","Community podcasts")}</h2><p><a href="https://www.elmundodelspectrum.com/">{tr(lang,"El Mundo del Spectrum","El Mundo del Spectrum")} ↗</a> — {tr(lang,"actualidad y cultura del Spectrum.","Spectrum news and culture.")}</p><h2>{tr(lang,"Propón un invitado o un tema","Suggest a guest or topic")}</h2><p><a href="{FORUM}">{tr(lang,"Comparte tu idea en el foro","Share your idea in the forum")} ↗</a></p></section>'
-    page(lang,r,'Podcast',tr(lang,'Podcast y conversaciones retro','Retro conversations and podcasts'),body)
+    page(lang,r,tr(lang,'Podcast de videojuegos retro','Retro gaming podcast'),tr(lang,'El espacio de podcast de ZX Port Factory: conversaciones sobre historia, hardware, programación, videojuegos y la comunidad retro.','ZX Port Factory’s podcast section: conversations about history, hardware, game development and the retro gaming community.'),body)
     r='tv/';fd=route(lang,r).rstrip('/')
     body=intro(lang,'Retro TV',tr(lang,'Vídeos, lanzamientos, gameplays y documentales de la escena.','Videos, releases, gameplay and documentaries from the scene.'))+f'<div class="notice">{tr(lang,"Los canales oficiales de ZX Port Factory están en preparación. Aquí iremos reuniendo nuestros vídeos y selecciones de la comunidad.","Official ZX Port Factory channels are in preparation. This is where our videos and community picks will appear.")}</div><section class="prose"><h2>{tr(lang,"Selección de la comunidad","Community pick")}</h2><p><a href="https://www.youtube.com/watch?v=zGwI1e2INY8" rel="noopener noreferrer">Super NES – Nintendo Classics – December 2026 Game Updates ↗</a></p><p>{tr(lang,"Vídeo publicado por Nintendo. Enlace externo; no es una producción de ZX Port Factory.","Video published by Nintendo. External link; not a ZX Port Factory production.")}</p></section>'
-    page(lang,r,'Retro TV',tr(lang,'Vídeos de la escena retro','Videos from the retro scene'),body)
+    page(lang,r,tr(lang,'Retro TV · Vídeos y gameplays','Retro TV · Video and gameplay'),tr(lang,'Selección de vídeos, novedades, gameplays y documentales de videojuegos retro, consolas clásicas y escenas de desarrollo independiente.','Selected retro gaming videos, news, gameplay and documentaries covering classic consoles and independent game development.'),body)
     r='music/';fd=route(lang,r).rstrip('/')
     music_cards=[]
     for m in music:
@@ -140,21 +178,21 @@ for lang in ('es','en'):
     page(lang,r,tr(lang,'Música IA','AI Music'),tr(lang,'Música retro generada con IA, chiptune, bandas sonoras y comunidad.','AI-generated retro music, chiptune, soundtracks and community.'),body)
     r='community/';fd=route(lang,r).rstrip('/')
     body=intro(lang,tr(lang,'La comunidad retro tiene voz','The retro community has a voice'),tr(lang,'Un lugar para tus proyectos, dudas, ideas y descubrimientos.','A place for your projects, questions, ideas and discoveries.'))+f'<div class="studio"><div><h2>{tr(lang,"Foro de ZX Port Factory","ZX Port Factory Forum")}</h2><p>{tr(lang,"El foro inicial utiliza GitHub Discussions. Puedes leerlo públicamente; para participar necesitarás una cuenta gratuita de GitHub.","The initial forum uses GitHub Discussions. Anyone can read it; a free GitHub account is required to participate.")}</p></div><a class="button" href="{FORUM}">{tr(lang,"Abrir el foro","Open the forum")} ↗</a></div><section class="section prose"><h2>{tr(lang,"Participa","Get involved")}</h2><ul><li>{tr(lang,"Envía nuevos juegos y conversiones.","Submit new games and ports.")}</li><li>{tr(lang,"Comparte proyectos de hardware y preservación.","Share hardware and preservation projects.")}</li><li>{tr(lang,"Sugiere entrevistas y temas para el podcast.","Suggest interviews and podcast topics.")}</li><li>{tr(lang,"Comunica correcciones con enlaces a las fuentes.","Report corrections with source links.")}</li></ul></section>'
-    page(lang,r,tr(lang,'Comunidad y foro','Community & forum'),tr(lang,'Participa en la comunidad retro','Join the retro community'),body)
+    page(lang,r,tr(lang,'Comunidad y foro','Community & forum'),tr(lang,'Participa en el foro de ZX Port Factory. Comparte proyectos de homebrew, conversiones, hardware retro, preservación y sugerencias.','Join the ZX Port Factory forum. Share homebrew projects, ports, retro hardware, preservation and story suggestions.'),body)
     r='studio/';fd=route(lang,r).rstrip('/')
     body=intro(lang,'Caviar Series',tr(lang,'Slider & Wolfman · El estudio de desarrollo propio de ZX Port Factory.','Slider & Wolfman · ZX Port Factory’s own development studio.'))+f'<div class="studio"><div><div class="studio-tag">ZX Spectrum · Commodore Amiga</div><h2>{tr(lang,"Conversiones y experimentación retro","Retro ports and experimentation")}</h2><p>{tr(lang,"Aquí compartiremos los avances del estudio, las pruebas técnicas y los enlaces a sus publicaciones. También damos espacio a otros desarrolladores en la sección de noticias.","Here we will share the studio's developments, technical tests and publication links. We also showcase other developers in the news section.")}</p></div><div class="studio-links"><a class="button" href="{ITCH}">{tr(lang,"Ver todos los juegos","Browse all games")} ↗</a><a class="button-secondary" href="{ITCH_CATALOGUE}">{tr(lang,"Catálogo ZX Port Factory","ZX Port Factory catalogue")} ↗</a></div></div>'
-    page(lang,r,'Caviar Series',tr(lang,'Estudio de conversiones ZX Port Factory','ZX Port Factory porting studio'),body)
+    page(lang,r,tr(lang,'Caviar Series · Juegos y conversiones','Caviar Series · Games and ports'),tr(lang,'Caviar Series, Slider y Wolfman: conversiones y experimentación para ZX Spectrum y Commodore Amiga. Explora nuestro catálogo en itch.io.','Caviar Series, Slider and Wolfman: game ports and experiments for ZX Spectrum and Commodore Amiga. Browse our catalogue on itch.io.'),body)
     r='about/';fd=route(lang,r).rstrip('/')
     sr=''.join(f'<li><a href="{esc(x["homepage"])}">{esc(x["name"])} ↗</a></li>' for x in sources)
     credits=''.join(f'<li>{esc(v["alt"])} — {image_credit(v)}</li>' for v in images.values())
     body=intro(lang,tr(lang,'Acerca de ZX Port Factory','About ZX Port Factory'),tr(lang,'Revista independiente, bilingüe y abierta a todos los entusiastas del retro.','An independent, bilingual magazine open to all retro enthusiasts.'))+f'<div class="prose"><h2>{tr(lang,"Política editorial","Editorial policy")}</h2><p>{tr(lang,"Publicamos textos breves y originales con enlaces identificados a las fuentes. Distinguimos hechos confirmados, información atribuida y opinión. No reproducimos artículos completos ni imágenes de terceros sin permiso o licencia. Las fotografías de archivo no son capturas de los juegos.","We publish short original texts with clearly identified source links. We distinguish confirmed facts, attributed information and opinion. We do not reproduce full articles or third-party images without permission or a suitable licence. Archive photographs are not game screenshots.")}</p><p>{tr(lang,"El proyecto incorpora asistencia de IA para descubrir noticias, preparar borradores y traducir. La política inicial exige revisión humana antes de publicar nuevas entradas automáticas; esta edición inicial es una selección de fuentes. Corrige o aporta información en el foro.","The project uses AI assistance to discover news, prepare drafts and translate them. The initial policy requires human review before publishing new automated entries; this first edition is a source-based selection. Report corrections or contribute information in the forum.")}</p><h2>{tr(lang,"Fuentes iniciales","Initial sources")}</h2><ul>{sr}</ul><h2>{tr(lang,"Créditos de imágenes","Image credits")}</h2><ul>{credits}</ul><p>{tr(lang,"Las imágenes editoriales de portada y música son ilustraciones generadas con IA. Las fotografías de archivo se sirven en formato WebP desde este portal, con sus créditos y licencias. La web no contiene seguimiento publicitario ni formularios de registro. GitHub gestiona el foro y su autenticación.","The cover and music images are AI-generated editorial illustrations. Archive photographs are served as WebP files from this portal with their credits and licences. The site contains no advertising trackers or registration forms. GitHub manages the forum and authentication.")}</p><h2>{tr(lang,"Correcciones y contacto","Corrections & contact")}</h2><p><a href="{FORUM}">{tr(lang,"Contacta mediante el foro","Contact us through the forum")} ↗</a></p></div>'
-    page(lang,r,tr(lang,'Acerca de y política editorial','About & editorial policy'),tr(lang,'Política, fuentes, licencias y comunidad','Policy, sources, licences and community'),body)
+    page(lang,r,tr(lang,'Acerca de y política editorial','About & editorial policy'),tr(lang,'Conoce la revista independiente ZX Port Factory, sus fuentes, política editorial, criterios de uso de IA, créditos de imágenes y correcciones.','Meet the independent ZX Port Factory magazine, its sources, editorial policy, AI guidelines, image credits and corrections.'),body)
     for a in items:
         r='news/'+a['slug']+'/';fd=route(lang,r).rstrip('/')
         im=images[a['image']]
         paras=''.join(f'<p>{esc(x)}</p>' for x in a[lang]['body'])
         body=f'''<article class="article"><div class="meta"><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias","News")}</a> / <span class="category">{cat(lang,a["category"])}</span> / {esc(a["platform"])}</div><h1>{esc(a[lang]["title"])}</h1><p class="lead">{esc(a[lang]["summary"])}</p><div class="meta">{date_fmt(lang,a["date"])} · {tr(lang,"Selección editorial · Fuente:","Editorial selection · Source:")} {esc(a["source"])}</div><figure class="article-photo"><img src="{esc(image_src(im,fd))}" alt="{esc(im["alt"])}" referrerpolicy="no-referrer"><figcaption>{tr(lang,"Foto de archivo, no captura del juego.","Archive photo, not a game screenshot.")} {image_credit(im)}</figcaption></figure><div class="article-body">{paras}</div><div class="source-box"><strong>{tr(lang,"Fuente original","Original source")}</strong><p><a href="{esc(a["url"])}" rel="noopener noreferrer">{esc(a["source"])} — {tr(lang,"Leer noticia original","Read original story")} ↗</a></p></div><a class="button-secondary" href="{FORUM}">{tr(lang,"Comentar en el foro","Discuss in the forum")} ↗</a></article>'''
-        page(lang,r,a[lang]['title'],a[lang]['summary'],body)
+        page(lang,r,a[lang]['title'],a[lang]['summary'],body,story=a)
     rss=ET.Element('rss',{'version':'2.0'});chan=ET.SubElement(rss,'channel')
     for k,v in [('title','ZX Port Factory'),('link',BASE+route(lang)),('description',tr(lang,'Noticias retro','Retro news')),('language',lang)]:ET.SubElement(chan,k).text=v
     for a in items:
@@ -166,6 +204,20 @@ for lang in ('es','en'):
 for f in ('style.css','app.js'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
 write('.nojekyll','')
 pages=sorted(OUT.rglob('index.html'))
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+str(p.parent.relative_to(OUT)).replace('.','')+('/' if p.parent!=OUT else '')+'</loc></url>' for p in pages)+'</urlset>')
+SITEMAP_NS='http://www.sitemaps.org/schemas/sitemap/0.9'
+XHTML_NS='http://www.w3.org/1999/xhtml'
+ET.register_namespace('',SITEMAP_NS)
+ET.register_namespace('xhtml',XHTML_NS)
+site_map=ET.Element(f'{{{SITEMAP_NS}}}urlset')
+for p in pages:
+    rel=p.parent.relative_to(OUT).as_posix()
+    relative='' if rel=='.' else rel+'/'
+    language='en' if relative.startswith('en/') else 'es'
+    content_route=relative[3:] if language=='en' else relative
+    entry=ET.SubElement(site_map,f'{{{SITEMAP_NS}}}url')
+    ET.SubElement(entry,f'{{{SITEMAP_NS}}}loc').text=BASE+relative
+    for code,target in [('es',route('es',content_route)),('en',route('en',content_route)),('x-default',route('es',content_route))]:
+        ET.SubElement(entry,f'{{{XHTML_NS}}}link',{'rel':'alternate','hreflang':code,'href':BASE+target})
+write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(site_map,encoding='unicode'))
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n')
 print(f'Built {len(pages)} bilingual pages, {len(items)} published stories.')
