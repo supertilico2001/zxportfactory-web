@@ -36,3 +36,6 @@ The official [Impeccable](https://github.com/pbakaus/impeccable) CLI is pinned i
 - Optional live-page scan: `npm run design:audit:live` (requires a supported browser runtime).
 - GitHub Actions runs the static scan for relevant changes and exposes the report under **Design audit (Impeccable)**. Findings do not block publication at this stage; operational scan failures do fail the audit. No automatic design edits or publishing are performed.
 - Review findings in context, fix shared source templates and CSS, rebuild, validate and audit again. A clean static report alone does not establish accessibility or responsive visual quality.
+
+## Retro magazine theme
+The 2026 editorial redesign uses original print-era styling, Barlow Condensed headlines, IBM Plex Sans body text and IBM Plex Mono metadata. These fonts are served locally with their SIL Open Font License texts. The two original AI-generated editorial photographs and credited archive photos are delivered as local optimized WebP files; original archive source URLs, credits and applicable license links remain in `content/images.json`. The photos are illustrations or archive photos rather than screenshots of the featured games. The mobile navigation is operable via the menu button, with search always visible. No new hosting service or paid runtime is required.

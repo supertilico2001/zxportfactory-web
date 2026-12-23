@@ -27,8 +27,25 @@
   buttons.forEach(b=>b.addEventListener('click',()=>select(b.dataset.filter)));
   if(q){q.value=params.get('q')||'';q.addEventListener('input',update);}
   if(params.get('filter')) select(params.get('filter')); else update();
+  const nav=document.querySelector('.nav');
+  const menu=nav?.querySelector('.menu-open');
+  function closeMenu() {
+    nav?.classList.remove('menu-expanded');
+    menu?.setAttribute('aria-expanded','false');
+  }
+  if(menu && nav){
+    nav.classList.add('js-ready');
+    menu.addEventListener('click',()=>{
+      const open=nav.classList.toggle('menu-expanded');
+      menu.setAttribute('aria-expanded',String(open));
+    });
+    nav.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',closeMenu));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.contains('menu-expanded')){closeMenu();menu.focus();}});
+    document.addEventListener('click',e=>{if(!nav.contains(e.target))closeMenu();});
+    window.matchMedia('(min-width:801px)').addEventListener('change',closeMenu);
+  }
   const dialog=document.querySelector('#search-dialog');
-  document.querySelectorAll('[data-search-open]').forEach(b=>b.addEventListener('click',()=>{dialog.showModal();dialog.querySelector('input').focus();}));
+  document.querySelectorAll('[data-search-open]').forEach(b=>b.addEventListener('click',()=>{closeMenu();dialog.showModal();dialog.querySelector('input').focus();}));
   dialog?.querySelector('[data-close]')?.addEventListener('click',()=>dialog.close());
   dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 })();
