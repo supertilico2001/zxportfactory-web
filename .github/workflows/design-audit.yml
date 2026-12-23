@@ -1,0 +1,67 @@
+name: Design audit (Impeccable)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'docs/**'
+      - 'content/**'
+      - 'tools/build.py'
+      - 'tools/design_report.py'
+      - 'package*.json'
+      - 'PRODUCT.md'
+      - 'DESIGN.md'
+      - '.github/workflows/design-audit.yml'
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'docs/**'
+      - 'content/**'
+      - 'tools/build.py'
+      - 'tools/design_report.py'
+      - 'package*.json'
+      - 'PRODUCT.md'
+      - 'DESIGN.md'
+      - '.github/workflows/design-audit.yml'
+permissions:
+  contents: read
+env:
+  DO_NOT_TRACK: '1'
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate published pages and links
+        run: python3 tools/check.py
+      - name: Run static design audit (findings are review-only)
+        shell: bash
+        run: |
+          mkdir -p design-report
+          rc=0
+          ./node_modules/.bin/impeccable detect --json docs/ > design-report/findings.json 2> design-report/diagnostics.txt || rc=$?
+          if [[ "$rc" != "0" && "$rc" != "2" ]]; then
+            echo "::error::Impeccable did not complete successfully (exit $rc)"
+            cat design-report/diagnostics.txt
+            exit "$rc"
+          fi
+          python3 tools/design_report.py design-report/findings.json > design-report/summary.md
+          cat design-report/summary.md >> "$GITHUB_STEP_SUMMARY"
+          cat design-report/summary.md
+      - name: Save audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: impeccable-design-report
+          path: design-report/
+          if-no-files-found: warn
+          retention-days: 14

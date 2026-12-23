@@ -1,0 +1,15 @@
+{
+  "name": "zxportfactory-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "design:audit": "impeccable detect docs/",
+    "design:audit:json": "impeccable detect --json docs/",
+    "design:audit:live": "impeccable detect https://supertilico2001.github.io/zxportfactory-web/",
+    "design:setup:codex": "impeccable install --providers=codex --scope=project --yes --no-hooks",
+    "design:setup:hermes": "impeccable install --providers=hermes --scope=project --yes --no-hooks"
+  },
+  "devDependencies": {
+    "impeccable": "4.13.20"
+  }
+}

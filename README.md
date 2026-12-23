@@ -26,3 +26,13 @@ Python standard library; no dependency installation required. Use `python3 tools
 
 ## AI Music
 The bilingual `music/` section uses `content/music.json`. Published records can link to credited music on its original website, or use a local `audio` path to a licensed/original MP3 served from `docs/assets/music/`. New entries require rights and credit review; no third-party tracks are copied.
+
+## Design quality: Impeccable
+The official [Impeccable](https://github.com/pbakaus/impeccable) CLI is pinned in the npm lockfile. Project-specific editorial and visual context is in `PRODUCT.md` and `DESIGN.md`.
+
+- Install dependencies: `npm ci --ignore-scripts --no-audit --no-fund`.
+- Scan generated HTML/CSS: `npm run design:audit`. Exit 2 means findings; exit 1 means an incomplete/error scan.
+- For a local agent, opt in to its project skills with `npm run design:setup:codex` or `npm run design:setup:hermes` from a real Git checkout. These commands do not install automatic hooks; downloaded skills are not versioned here. Review the external skill and any optional hook before enabling it.
+- Optional live-page scan: `npm run design:audit:live` (requires a supported browser runtime).
+- GitHub Actions runs the static scan for relevant changes and exposes the report under **Design audit (Impeccable)**. Findings do not block publication at this stage; operational scan failures do fail the audit. No automatic design edits or publishing are performed.
+- Review findings in context, fix shared source templates and CSS, rebuild, validate and audit again. A clean static report alone does not establish accessibility or responsive visual quality.

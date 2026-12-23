@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .env
 editorial/
+node_modules/
+design-report/
+.impeccable/
+.agents/skills/impeccable/
+.hermes/skills/impeccable/
+.codex/hooks.json
