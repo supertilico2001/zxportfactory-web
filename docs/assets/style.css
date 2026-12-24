@@ -438,3 +438,12 @@ h1,h2,h3{font-weight:400;line-height:1.2;letter-spacing:-.03em;text-wrap:pretty}
  .studio-links{align-items:stretch}
  .article-body{letter-spacing:-.10em}
 }
+
+/* Each story has its own reviewed visual. Preserve authentic artwork proportions. */
+.card-art.story-media{background:#24211d;border-color:var(--red)}
+.card-art.story-media img{width:100%;height:100%;object-fit:contain}
+.story-media .image-label{bottom:8px;right:8px;padding:5px 8px;font-size:10px;background:#1a1713ef;max-width:calc(100% - 16px)}
+.article-visual{display:block;position:relative}
+.article-photo .article-visual img{object-fit:contain;width:100%;height:clamp(210px,45vw,430px)}
+.image-unavailable{display:grid;place-items:center;min-height:110px;text-align:center;padding:18px;color:var(--accent);line-height:1.55}
+.story-media .image-unavailable{height:100%;width:100%}

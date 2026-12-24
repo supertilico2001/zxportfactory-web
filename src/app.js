@@ -1,4 +1,14 @@
 (() => {
+  // Never substitute a generic platform image if the source preview disappears.
+  for (const img of document.querySelectorAll('img[data-story-image]')) {
+    const failed = () => {
+      img.hidden = true;
+      const fallback = img.nextElementSibling;
+      if (fallback?.classList.contains('image-unavailable')) fallback.hidden = false;
+    };
+    img.addEventListener('error', failed, {once:true});
+    if (img.complete && !img.naturalWidth) failed();
+  }
   const q = document.querySelector('#news-search');
   const cards = [...document.querySelectorAll('.news-grid .card')];
   let filter = 'all';

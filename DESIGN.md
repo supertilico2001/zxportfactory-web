@@ -8,7 +8,7 @@ An original bilingual retro-computing magazine with the energy of the 1980s and 
 - Paper article surfaces: `#f0e9d8`, dark text `#27211b`, secondary text `#62594c`.
 - Spectrum-inspired accents: warm yellow `#f6db62` (primary interaction), red `#ee6555`, green `#a6d88c`, cyan `#7cdbdb`.
 - ZX Spectrum Unicode by Jorge Ferrer (Unlicense) throughout, including article text at 16px desktop / 15px mobile, compact headings and Latin accents. Locally hosted WOFF font with its license and IBM Plex Mono fallback under `docs/assets/fonts/`; no remote font calls.
-- Authentic atmosphere from generated editorial photographs (CRT retro workshop and music workstation). External news photographs are credited and visually labelled as archive photographs, not screenshots.
+- Authentic atmosphere from generated editorial photographs (CRT retro workshop and music workstation). Each story has a distinct, visually reviewed subject-specific image. Source-declared previews directly link to the original page; licensed related photos and editorial illustrations are labelled accurately. Art is contained without cropping.
 - Intentional hard offset ink shadows on cards, masthead emblem and prominent buttons echo print registration. They are advisory design findings, not a usability failure; keep restrained.
 - Content width 1320px, responsive breakpoints at 1100, 800 and 520px. Independently scrollable navigation with persistent search on small screens.
 

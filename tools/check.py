@@ -2,7 +2,8 @@
 """Check all HTML relative links and assets plus RSS syntax."""
 from html.parser import HTMLParser
 from pathlib import Path
-import re
+import re, json, posixpath
+from image_policy import validate_images
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]/'docs'
@@ -11,7 +12,10 @@ class Links(HTMLParser):
         super().__init__()
         self.links=[]
         self.ids=set()
+        self.story_visuals=[]
     def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='img' and 'data-story-image' in a:self.story_visuals.append(a.get('src'))
         for k,v in attrs:
             if k in ('href','src','action') and v:self.links.append(v)
             if k=='id' and v:self.ids.add(v)
@@ -20,7 +24,22 @@ def parse(path):
     p.feed(path.read_text())
     return p
 errors=[]
+stories=[a for a in json.loads((ROOT.parent/'content/news.json').read_text()) if a.get('status')=='published']
+images=json.loads((ROOT.parent/'content/images.json').read_text())
+validate_images(stories,images,ROOT.parent)
+def expected_visual(story,rel_page):
+    im=images[story['image']]
+    return posixpath.relpath(im['local'],str(rel_page.parent)) if im.get('local') else im['url']
 pages={page.resolve():parse(page) for page in ROOT.rglob('*.html')}
+for prefix in ('','en/'):
+    archive=Path(prefix+'news/index.html')
+    actual=pages[(ROOT/archive).resolve()].story_visuals
+    expected=[expected_visual(a,archive) for a in stories]
+    if sorted(actual)!=sorted(expected):errors.append((str(archive),'story visuals do not match reviewed manifest'))
+    for a in stories:
+        rel_page=Path(prefix+'news/'+a['slug']+'/index.html')
+        p=pages.get((ROOT/rel_page).resolve())
+        if not p or p.story_visuals!=[expected_visual(a,rel_page)]:errors.append((str(rel_page),'story visual missing or stale'))
 for page,p in pages.items():
     for href in p.links:
         u=urlsplit(href)

@@ -40,7 +40,16 @@ def parse(xml):
             links=[a for a in x if a.tag.split('}')[-1]=='link' and a.get('href') and a.get('rel','alternate')=='alternate']
             if links:link=links[0].get('href')
         if title and link and urllib.parse.urlparse(link).scheme=='https':
-            yield {'title':title[:250],'url':link,'source_date':val(x,'pubDate','published','updated','date') or None}
+            media=[]
+            for element in x.iter():
+                name=element.tag.split('}')[-1]
+                typ=element.get('type','')
+                uri=element.get('url') or element.get('href')
+                if name in ('thumbnail','content','enclosure') and uri and urllib.parse.urlparse(uri).scheme=='https' and (name=='thumbnail' or typ.startswith('image/') or element.get('medium')=='image'):
+                    if uri not in media:media.append(uri)
+            yield {'title':title[:250],'url':link,'source_date':val(x,'pubDate','published','updated','date') or None,
+                   'image_hints':media[:6],'image_search_query':title[:250]+' official screenshots press kit',
+                   'image_review_status':'needs_review'}
 def canonical(url):
     u=urllib.parse.urlsplit(url)
     q=urllib.parse.parse_qsl(u.query,keep_blank_values=True)

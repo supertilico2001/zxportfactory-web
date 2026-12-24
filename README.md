@@ -10,7 +10,7 @@ GitHub Pages serves the static `docs/` directory on `main`. Spanish at root, Eng
 - `tools/ingest.py`: deduplicates items by normalized source URL and produces an editorial inbox. It saves only candidate titles, links, source metadata and status, not full articles.
 - GitHub Actions runs discovery every six hours and saves a review artifact. It has read-only repository permissions and cannot publish.
 - `tools/draft.py`: optional OpenAI-compatible local LLM draft helper for Wolfman/Hermes/Ollama (configure URL/model in the local environment). It cannot publish; candidates are untrusted metadata. It must not be used as evidence of reading the original article.
-- Review each source and article manually; write a factual bilingual summary with primary sources when available and use licensed illustrations. Confirm that the image accurately represents the content. Keep `status: "published"` only after review.
+- Review each source and article manually; write a factual bilingual summary with primary sources when available and use a distinct verified visual for each story. Confirm exact subject relevance and permission/preview scope, never repeat a platform picture. Keep `status: "published"` only after review.
 - Edit `content/news.json`, with both languages, then run `python3 tools/build.py && python3 tools/check.py`. Commit the source and built pages after approval.
 
 ## Next stages
@@ -38,7 +38,7 @@ The official [Impeccable](https://github.com/pbakaus/impeccable) CLI is pinned i
 - Review findings in context, fix shared source templates and CSS, rebuild, validate and audit again. A clean static report alone does not establish accessibility or responsive visual quality.
 
 ## Retro magazine theme
-The 2026 editorial redesign uses original print-era styling, ZX Spectrum Unicode typography by Jorge Ferrer (Unlicense), including article text, with locally hosted fallback fonts and license texts. The two original AI-generated editorial photographs and credited archive photos are delivered as local optimized WebP files; original archive source URLs, credits and applicable license links remain in `content/images.json`. The photos are illustrations or archive photos rather than screenshots of the featured games. The mobile navigation is operable via the menu button, with search always visible. No new hosting service or paid runtime is required.
+The 2026 editorial redesign uses original print-era styling, ZX Spectrum Unicode typography by Jorge Ferrer (Unlicense), including article text, with locally hosted fallback fonts and license texts. The original AI-generated homepage/music photographs are local WebP files; news visuals are subject-specific source-declared previews linked to the origin or licensed local assets, with bilingual alt text, credits, review and provenance in `content/images.json`. The mobile navigation is operable via the menu button, with search always visible. No new hosting service or paid runtime is required.
 
 ## Link integrity
 `python3 tools/check.py` validates relative paths, anchor IDs, stylesheets and feeds. `python3 tools/check_links.py` checks unique published external URLs and saves a JSON report. Use `--include-site` to check the public canonical URLs after deployment. Confirmed 404/410 responses fail the audit; access blocks, server failures and network errors are marked inconclusive rather than reported as broken. The read-only GitHub Actions Link audit runs on changes and weekly. The Caviar Series profile is `https://caviarseries.itch.io/` and its catalogue is `https://caviarseries.itch.io/zx-port-factory`.
@@ -57,3 +57,7 @@ Use short descriptive subheadings, and do not invent facts to meet the word coun
 still produces review-only candidates; this writing standard applies to editorial review, not automatic publication.
 
 ZX Spectrum Unicode (Jorge Ferrer, Unlicense) is hosted locally for headings, navigation, metadata and article text, sized at 16px on desktop and 15px on mobile. Its original 8-bit forms include Spanish accents.
+
+## Editorial image gate
+
+See [AGENTS.md](AGENTS.md) for all editors, including Fede and Hermes. The build and static audit require a dedicated visual per story slug and reject reused IDs, image URLs, SHA-256 digests and local files between distinct stories. The gate checks recorded metadata and consistency; it cannot judge the rights or visual relevance automatically. Use the candidate discovery helper on verified source URLs, inspect actual art and confirm the reuse scope before approving. RSS hints and AI suggestions are never automatically approved. Linked Open Graph previews load from the source; if they disappear the page offers a link, never a recycled platform photo.
