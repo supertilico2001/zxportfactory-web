@@ -115,16 +115,20 @@
   .card:hover,.button:hover,.button:active{transform:none}
 }
 
-/* Workbench's glyphs are wider than the former condensed face. */
-.hero h1{font-size:clamp(36px,4.8vw,65px);line-height:1.04;text-wrap:balance}
-.brief-head h2{font-size:25px}
-.brief-item h3{font-size:21px;line-height:1.2}
-.section-head h2{font-size:clamp(24px,2.7vw,37px)}
-.card h3{font-size:clamp(20px,2vw,27px);line-height:1.24}
-@media(max-width:800px){.hero h1{font-size:clamp(38px,6.1vw,56px)}.card h3{font-size:24px}}
+/* Compact Spectrum typography for the cover. */
+.hero h1{font-size:clamp(30px,3.7vw,48px);line-height:1.12;text-wrap:balance}
+.hero p{font-size:15px;max-width:42ch}
+.brief-head h2{font-size:21px}
+.brief-item h3{font-size:17px;line-height:1.28}
+.section-head h2{font-size:clamp(20px,2.1vw,29px)}
+.section-head a{white-space:normal;font-size:12px}
+.card h3{font-size:clamp(18px,1.65vw,23px);line-height:1.32}
+@media(max-width:800px){.hero h1{font-size:clamp(30px,5.2vw,43px)}.card h3{font-size:20px}}
 @media(max-width:520px){
- .brand-title{font-size:clamp(19px,5.7vw,26px)}
- .hero h1{font-size:clamp(34px,9vw,45px);text-wrap:balance}
- .brief-item h3{font-size:22px}
- .section-head h2{font-size:24px}
+ .brand-title{font-size:clamp(15px,4.7vw,20px)}
+ .hero h1{font-size:clamp(27px,7vw,34px);text-wrap:balance}
+ .hero p{font-size:14px}
+ .brief-item h3{font-size:17px}
+ .section-head h2{font-size:20px}
+ .card h3{font-size:19px}
 }

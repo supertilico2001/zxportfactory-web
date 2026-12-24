@@ -38,7 +38,7 @@ The official [Impeccable](https://github.com/pbakaus/impeccable) CLI is pinned i
 - Review findings in context, fix shared source templates and CSS, rebuild, validate and audit again. A clean static report alone does not establish accessibility or responsive visual quality.
 
 ## Retro magazine theme
-The 2026 editorial redesign uses original print-era styling, Barlow Condensed headlines, IBM Plex Sans body text and IBM Plex Mono metadata. These fonts are served locally with their SIL Open Font License texts. The two original AI-generated editorial photographs and credited archive photos are delivered as local optimized WebP files; original archive source URLs, credits and applicable license links remain in `content/images.json`. The photos are illustrations or archive photos rather than screenshots of the featured games. The mobile navigation is operable via the menu button, with search always visible. No new hosting service or paid runtime is required.
+The 2026 editorial redesign uses original print-era styling, ZX Spectrum Unicode typography by Jorge Ferrer (Unlicense), including article text, with locally hosted fallback fonts and license texts. The two original AI-generated editorial photographs and credited archive photos are delivered as local optimized WebP files; original archive source URLs, credits and applicable license links remain in `content/images.json`. The photos are illustrations or archive photos rather than screenshots of the featured games. The mobile navigation is operable via the menu button, with search always visible. No new hosting service or paid runtime is required.
 
 ## Link integrity
 `python3 tools/check.py` validates relative paths, anchor IDs, stylesheets and feeds. `python3 tools/check_links.py` checks unique published external URLs and saves a JSON report. Use `--include-site` to check the public canonical URLs after deployment. Confirmed 404/410 responses fail the audit; access blocks, server failures and network errors are marked inconclusive rather than reported as broken. The read-only GitHub Actions Link audit runs on changes and weekly. The Caviar Series profile is `https://caviarseries.itch.io/` and its catalogue is `https://caviarseries.itch.io/zx-port-factory`.
@@ -56,5 +56,4 @@ claims from editorial analysis and real tests. Include original links and furthe
 Use short descriptive subheadings, and do not invent facts to meet the word count. The RSS collector
 still produces review-only candidates; this writing standard applies to editorial review, not automatic publication.
 
-Workbench (Jens Kutílek / Workbench Project Authors, SIL OFL 1.1) is hosted locally for headings,
-navigation and metadata. The proportional IBM Plex Sans remains the article reading face.
+ZX Spectrum Unicode (Jorge Ferrer, Unlicense) is hosted locally for headings, navigation, metadata and article text, sized at 16px on desktop and 15px on mobile. Its original 8-bit forms include Spanish accents.
