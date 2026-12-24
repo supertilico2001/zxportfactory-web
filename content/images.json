@@ -286,5 +286,23 @@
     "sha256": "31c4a91ce1bb24fdd10c6a6e30d32e6fb854a8099df65f92cc0d3ada4411589d",
     "width": 1231,
     "height": 924
+  },
+  "lakers-vs-celtics-amiga": {
+    "subject_slug": "lakers-vs-celtics-amiga",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://caviarseries.itch.io/lakers-vs-celtics-amiga",
+    "url": "https://img.itch.zone/aW1nLzM0NDgzODA5LnBuZw==/original/SUH3Xi.png",
+    "credit": "Caviar Series / ZX Port Factory · itch.io",
+    "alt_es": "Portada promocional de Lakers vs Celtics para Amiga A500 y A1200, creada con asistencia de IA (no es una captura de juego)",
+    "alt_en": "AI-assisted promotional cover for Lakers vs Celtics on Amiga A500 and A1200 (not a gameplay screenshot)",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-24",
+    "evidence": "Official Caviar Series itch.io Open Graph image, verified visually and linked directly to the project. Its AI-assisted promotional nature is disclosed on the source page.",
+    "sha256": "9e35e7253f9797d513cbdacb2119bfd320eb4138ec9aa008155183feafb88e04",
+    "width": 1408,
+    "height": 1117
   }
 }

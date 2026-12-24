@@ -784,5 +784,62 @@
     ],
     "ai_assisted": true,
     "modified_at": "2026-12-24"
+  },
+  {
+    "slug": "lakers-vs-celtics-amiga",
+    "date": "2026-12-22",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "ports",
+    "image": "lakers-vs-celtics-amiga",
+    "source": "Slider & Wolfman · r/amiga",
+    "url": "https://www.reddit.com/r/amiga/comments/1yqvrqq/lakers_vs_celtics_1989_on_the_commodore_amiga_our/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Caviar Series · itch.io · v2.4 (ADF, vídeos / videos, capturas / screenshots)",
+        "url": "https://caviarseries.itch.io/lakers-vs-celtics-amiga"
+      }
+    ],
+    "es": {
+      "title": "Lakers vs Celtics: el baloncesto de DOS llega al Amiga de la mano de Caviar Series",
+      "seo_title": "Lakers vs Celtics para Amiga A500 y A1200",
+      "summary": "Slider & Wolfman presentan su primer port para Amiga: el clásico de baloncesto de 1989, con ediciones A500 y A1200 y mejoras de control en la v2.4.",
+      "subheadings": {
+        "2": "Dos ediciones, dos configuraciones de memoria",
+        "4": "La comunidad ayuda a pulir los controles",
+        "6": "Descarga y pruebas en hardware real"
+      },
+      "body": [
+        "En Caviar Series, el equipo formado por Slider & Wolfman y vinculado a ZX Port Factory, nos hemos estrenado en Commodore Amiga con una conversión no oficial de Lakers vs Celtics and the NBA Playoffs. El original de Electronic Arts apareció para PC DOS en 1989. Nuestra intención ha sido trasladar su experiencia de baloncesto, desde la selección de equipos y quintetos hasta los partidos, a una plataforma que marcó aquella misma época. El proyecto se presentó el 22 de diciembre de 2026 en la comunidad r/amiga de Reddit.",
+        "Para llevar el juego a una arquitectura tan distinta de la del PC original, el equipo explica en su anuncio que realizó una conversión a C y compiló el resultado para el Motorola 68000, empleando los chips personalizados del Amiga para los sprites y el sonido. La intención es conservar la experiencia del original; el resultado sigue abierto a correcciones, especialmente en máquinas reales.",
+        "La edición A500 requiere al menos 1 MB de RAM. En el emulador PUAE se comprobó el salto inicial y las primeras posesiones con Kickstart 1.3, 512 KB de Chip RAM y 512 KB de ampliación. El A500 de serie con únicamente 512 KB queda por debajo de lo conseguido en estas pruebas. La ficha documenta también que, con la ROM de sustitución AROS, la configuración de 1 MB mostró una pantalla magenta y funcionó a partir de 1,5 MB.",
+        "Para el Amiga 1200 existe un ADF independiente, comprobado en PUAE con el chipset AGA, 2 MB de Chip RAM y AROS. Ambas ediciones están disponibles en la ficha de Caviar Series. Estas son configuraciones ensayadas hasta el inicio del partido, no una certificación de compatibilidad con todas las revisiones de hardware ni con todos los sistemas de almacenamiento.",
+        "El hilo de Reddit ya ha ofrecido información muy valiosa: un participante probó el port en un A500 con CPU 68010, 512 KB de Chip RAM, 1,8 MB de memoria lenta, Kickstart 2 y Gotek. Según su comentario, los gráficos y el sonido funcionaban y pudo jugar mediante el teclado, pero encontró problemas con el botón de disparo del joystick. Su aviso permitió identificar un problema de control que el equipo abordó con sucesivas actualizaciones.",
+        "La ficha oficial anuncia actualmente la versión 2.4. Además de los ajustes anteriores, ahora admite el joystick en cualquiera de los dos puertos y permite llegar al partido sin tocar el teclado. Con un mando de un botón, una pulsación breve sirve para pasar y una prolongada para tirar; con dos botones, el primero realiza el tiro y el segundo el pase. En partidas con dos joysticks, quien pulse Fire primero en la pantalla de título se convierte en JOYSTICK 1. La corrección aún requiere más pruebas en Amigas físicos.",
+        "Las dos imágenes de disco ADF de la versión 2.4 se ofrecen gratuitamente en itch.io, con una donación voluntaria para apoyar nuevas conversiones. Allí también pueden consultarse vídeos de juego y capturas de las pruebas anteriores. La portada promocional que acompaña este artículo es la de nuestra ficha de itch.io, creada con asistencia de IA; no es una captura del juego.",
+        "Nos gustaría que los propietarios de un A500 o A1200 compartieran sus resultados en el hilo original o en la comunidad de ZX Port Factory: modelo exacto, RAM, Kickstart, sistema de carga y comportamiento de los mandos. Cualquier fallo reproducible ayudará a mejorar el port. Se trata de una adaptación de aficionados, sin carácter oficial; las marcas y derechos del juego original corresponden a sus respectivos titulares."
+      ]
+    },
+    "en": {
+      "title": "Lakers vs Celtics: Caviar Series brings DOS basketball to the Amiga",
+      "seo_title": "Lakers vs Celtics for Amiga A500 & A1200",
+      "summary": "Slider & Wolfman introduce their first Amiga port: the 1989 basketball classic, with A500 and A1200 editions and improved controls in version 2.4.",
+      "subheadings": {
+        "2": "Two editions, two memory configurations",
+        "4": "Community feedback helps refine the controls",
+        "6": "Downloads and real hardware testing"
+      },
+      "body": [
+        "Caviar Series, the team of Slider & Wolfman behind ZX Port Factory, has made its Commodore Amiga debut with an unofficial conversion of Lakers vs Celtics and the NBA Playoffs. The original Electronic Arts game appeared on PC DOS in 1989. Our aim is to bring its basketball experience, from team and lineup selection to the games themselves, to another defining computer of that era. We introduced the project to the r/amiga Reddit community on December 22, 2026.",
+        "Bringing the game to an architecture so different from the original PC involved converting it to C and compiling it for the Motorola 68000, as explained in the team’s announcement. The Amiga’s custom chips are used for sprites and sound. Preserving the original experience remains the goal; the result is still open to fixes, particularly on physical machines.",
+        "The A500 edition requires at least 1 MB of RAM. In the PUAE emulator, we reached the opening tip and initial possessions using Kickstart 1.3 with 512 KB of Chip RAM and a 512 KB expansion. A stock 512 KB A500 falls below this tested configuration. The project page also documents a magenta screen with 1 MB under the replacement AROS ROM, where 1.5 MB proved sufficient.",
+        "The Amiga 1200 has a separate ADF, tested in PUAE with the AGA chipset, 2 MB of Chip RAM and AROS. Both editions are available on the Caviar Series project page. These are configurations tested through the beginning of a match, not a guarantee of compatibility with every hardware revision or storage device.",
+        "The Reddit discussion has already provided valuable feedback: a participant tried the port on an A500 with a 68010 CPU, 512 KB of Chip RAM, 1.8 MB of slow RAM, Kickstart 2 and a Gotek. According to the comment, the graphics and sound worked and keyboard play was possible, but the joystick fire button caused difficulties. This report helped identify a control issue addressed in subsequent updates.",
+        "The official project page now lists version 2.4. Alongside previous fixes, either joystick port is supported and players can reach the match without using the keyboard. With a one-button controller, a quick press passes and a longer press shoots; with two buttons, the first shoots and the second passes. In two-joystick games, the player who presses Fire first on the title screen becomes JOYSTICK 1. The fix still needs further testing on physical Amigas.",
+        "Both version 2.4 ADF disk images are available free of charge on itch.io, with an optional donation to support future conversions. The page also offers gameplay videos and screenshots from earlier tests. The promotional cover accompanying this article is our official itch.io artwork, made with AI assistance; it is not an in-game screenshot.",
+        "We would love A500 and A1200 owners to share their results in the original Reddit discussion or the ZX Port Factory community: exact model, RAM, Kickstart, loading method and controller behaviour. Reproducible issues will help us improve the port. This is an unofficial fan conversion; trademarks and copyrights in the original game belong to their respective holders."
+      ]
+    }
   }
 ]
