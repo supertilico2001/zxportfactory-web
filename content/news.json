@@ -29,6 +29,10 @@
       {
         "name": "Retro32 · AGS A1200 Edition (14 Dec)",
         "url": "https://www.retro32.com/blogs/articles/amiga-game-selector-for-the-a1200-is-out-now"
+      },
+      {
+        "name": "Retro Games Ltd · Workbench documentation",
+        "url": "https://retrogames.biz/support/thea1200/workbench/"
       }
     ],
     "featured": true,
@@ -39,9 +43,15 @@
         "El 15 de diciembre llegó THEA1200, una recreación moderna de la familia Commodore Amiga. Según el anuncio oficial de PLAION, incorpora teclado de tamaño completo, cuatro puertos USB, salida HDMI a 50 o 60 Hz y 25 juegos incluidos. Su emulación abarca A500, A600, A1200 y CD32, y ofrece un entorno Workbench 3.1. No es una reedición del chip original: es una máquina de emulación con una presentación inspirada en el ordenador de Commodore.",
         "El fabricante ya publica la actualización 1.0.5. Las notas oficiales indican mejoras de rendimiento en Proxima 3, una corrección que evita que la velocidad rápida predeterminada de CPU de Workbench baje a 7 MHz al abrir sus ajustes por primera vez, y ajustes para el uso de varias memorias USB. El soporte y las instrucciones deben consultarse en la página oficial antes de actualizar.",
         "Amiga Game Selector (AGS) 3.1 ya anuncia una edición para THEA1200. Sin embargo, Retro32 reprodujo el 14 de diciembre una explicación de Paul Vince: el cambio dinámico de ajustes de CPU, chipset y escalado mediante uae-configuration no funcionaba como en otras ediciones, y el autor estimaba que estos ajustes se empleaban en aproximadamente una cuarta parte de los juegos incluidos. No consta en las notas de la versión 1.0.5 que se haya resuelto este problema. Por tanto, no podemos confirmar todavía que AGS Full funcione íntegramente en el dispositivo.",
-        "Para los aficionados al desarrollo, el gran interés será comprobar cómo se comportan las nuevas conversiones AGA y OCS, así como las colecciones y entornos propios. La compatibilidad de una selección de juegos no implica que todos los proyectos funcionen. Todavía no hemos realizado una prueba propia de THEA1200; seguiremos las novedades del firmware y las experiencias documentadas de la comunidad. La imagen de archivo muestra un Amiga 1200 original, no el nuevo aparato."
+        "Para los aficionados al desarrollo, el gran interés será comprobar cómo se comportan las nuevas conversiones AGA y OCS, así como las colecciones y entornos propios. La compatibilidad de una selección de juegos no implica que todos los proyectos funcionen. Todavía no hemos realizado una prueba propia de THEA1200; seguiremos las novedades del firmware y las experiencias documentadas de la comunidad. La imagen de archivo muestra un Amiga 1200 original, no el nuevo aparato.",
+        "Una de las diferencias más importantes frente a THEA500 Mini es la posibilidad de trabajar con un teclado completo y utilizar el equipo como ordenador. La guía oficial explica que el Workbench integrado incluye Personal Paint y una herramienta System Manager. Su escritorio presenta una salida de 1280 × 720 mediante un controlador RTG propio. Es una opción particularmente atractiva para quienes desean recuperar el hábito de escribir, dibujar o programar delante de un Amiga, y no limitarse a seleccionar juegos.",
+        "La instalación del escritorio en una memoria USB crea imágenes de disco virtuales separadas para el sistema y el espacio de trabajo. Esto permite mantener entornos independientes y, según el fabricante, también trabajar con esas imágenes en un emulador de PC. Para un desarrollador, la posibilidad de separar el entorno de pruebas de la biblioteca de uso diario es interesante: facilita comparar configuraciones sin alterar las demás.",
+        "En nuestra opinión editorial, la auténtica prueba de este nuevo equipo no será reproducir una selección de títulos conocidos, sino documentar con qué configuraciones se ejecutan las novedades de la escena. Serán especialmente útiles las comparativas de A500 sin aceleración y A1200 AGA, guardado de partidas, mandos, temporización PAL y compatibilidad real de AGS. Hasta contar con ellas, recomendamos distinguir siempre las especificaciones del fabricante de resultados medidos."
       ],
-      "seo_title": "THEA1200: lanzamiento y firmware 1.0.5"
+      "seo_title": "THEA1200: lanzamiento y firmware 1.0.5",
+      "subheadings": {
+        "4": "Mucho más que un menú de juegos"
+      }
     },
     "en": {
       "title": "THEA1200: the new Amiga recreation is here",
@@ -50,10 +60,17 @@
         "THEA1200 arrived on December 15 as a modern recreation of the Commodore Amiga family. PLAION’s official announcement describes a full-size keyboard, four USB ports, 50 or 60 Hz HDMI output and 25 included games. Its emulation covers the A500, A600, A1200 and CD32, with a Workbench 3.1 environment. This is an emulation machine presented in a classic case, not a reproduction of the original chips.",
         "The manufacturer has already published firmware 1.0.5. Its notes identify improved Proxima 3 performance, a fix for Workbench’s default fast CPU speed dropping to 7 MHz when opening its settings for the first time, and refinements for multiple USB sticks. Check the official support page and instructions before updating.",
         "Amiga Game Selector (AGS) 3.1 already lists a THEA1200 edition. However, Retro32 relayed an explanation from Paul Vince on December 14: dynamic CPU, chipset and scaling adjustments through uae-configuration did not work as on other builds, and the author estimated these settings were used by roughly a quarter of the included games. Firmware 1.0.5’s notes do not identify a fix for this issue. We therefore cannot confirm full AGS compatibility on the device yet.",
-        "For developers, the interesting question is how new AGA and OCS ports, custom environments and collections behave. Compatibility with selected games does not guarantee every project will work. We have not conducted our own hardware test yet; we will follow firmware developments and documented community experiences. The archive photo depicts an original Amiga 1200, not the new device."
+        "For developers, the interesting question is how new AGA and OCS ports, custom environments and collections behave. Compatibility with selected games does not guarantee every project will work. We have not conducted our own hardware test yet; we will follow firmware developments and documented community experiences. The archive photo depicts an original Amiga 1200, not the new device.",
+        "A full keyboard and desktop mode are important differences from THEA500 Mini. The official guide says that the bundled Workbench installation includes Personal Paint and a System Manager utility. Its desktop uses a custom RTG driver to output a native 1280 × 720 screen. That will appeal to people interested in writing, drawing or programming on an Amiga-style computer as well as playing games.",
+        "Installing the desktop on a USB stick creates separate virtual hard disk images for system files and the work area. According to the manufacturer, those images can also be used with an emulator on a PC, and multiple sticks can host different environments. From a developer’s perspective, keeping a test setup separate from a daily-use collection is valuable when comparing machine settings.",
+        "Our editorial view is that the decisive test will be documenting how THEA1200 handles new scene releases rather than just the curated library. Comparisons between an unaccelerated A500 and AGA A1200 profiles, saved games, controller handling, PAL timing and actual AGS compatibility will be particularly useful. Until such results are available, manufacturer specifications and measured performance should remain distinct."
       ],
-      "seo_title": "THEA1200: launch and firmware 1.0.5"
-    }
+      "seo_title": "THEA1200: launch and firmware 1.0.5",
+      "subheadings": {
+        "4": "More than a game carousel"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "aircorgi-multiplataforma",
@@ -77,19 +94,32 @@
       "summary": "El juego de rescate y combate aéreo de CorgiMind suma versiones para Amiga AGA y Atari de 8 bits a las de C64 y Amstrad CPC.",
       "body": [
         "El proyecto Aircorgi combina exploración lateral, vuelo de helicóptero y rescates. La ficha de su autor recoge cuatro plataformas: Commodore 64, Amstrad CPC, Atari de 8 bits y Amiga AGA. Las versiones para Amiga y Atari se incorporaron el 23 de diciembre, pocos días después del lanzamiento inicial. El desarrollador también documenta una corrección de visualización en la versión 1.0.2.",
-        "CorgiMind atribuye el diseño y las pruebas de juego a su propio trabajo y declara asistencia de Claude para el código en ensamblador, además del uso de IA en recursos gráficos, musicales y textos. Es un caso interesante para observar cómo un mismo concepto se adapta a ordenadores con arquitecturas, vídeo y sonido diferentes. La declaración de IA procede del creador; no hemos auditado su código ni probado las cuatro versiones. Consulta su ficha para confirmar requisitos y archivos de cada máquina."
+        "CorgiMind atribuye el diseño y las pruebas de juego a su propio trabajo y declara asistencia de Claude para el código en ensamblador, además del uso de IA en recursos gráficos, musicales y textos. Es un caso interesante para observar cómo un mismo concepto se adapta a ordenadores con arquitecturas, vídeo y sonido diferentes. La declaración de IA procede del creador; no hemos auditado su código ni probado las cuatro versiones. Consulta su ficha para confirmar requisitos y archivos de cada máquina.",
+        "La estructura va más allá de disparar enemigos. Según la descripción del proyecto, en sus treinta habitaciones hay que localizar y recuperar trece animales, regresar a una zona de aterrizaje y gestionar los daños del helicóptero. Cada rescate y cada regreso a la base funcionan como puntos de control. Una representación cartográfica que se descubre al explorar ayuda a planificar el recorrido.",
+        "El detalle más interesante es el planteamiento del movimiento: el helicóptero puede frenar progresivamente hasta quedar suspendido, y los impactos a baja velocidad no tienen el mismo efecto que los choques rápidos. Para quienes prefieren una experiencia más exigente, el autor ha incluido un modo que obliga a compensar corrientes descendentes, además de niveles normal y fácil.",
+        "En materia de compatibilidad, CorgiMind documenta pruebas de C64 en modelos reales y en VICE con PAL y NTSC, mientras que las primeras pruebas de CPC incluyen MiSTer y Retro Virtual Machine. Esa transparencia es útil tanto para quien juega como para quien desarrolla. No debemos trasladar automáticamente el resultado de una máquina a las demás: diferentes implementaciones de vídeo, entrada y audio pueden dar lugar a problemas específicos incluso cuando el diseño del juego es común."
       ],
-      "seo_title": "Aircorgi llega a Amiga y Atari"
+      "seo_title": "Aircorgi llega a Amiga y Atari",
+      "subheadings": {
+        "2": "Exploración, rescate y control del vuelo"
+      }
     },
     "en": {
       "title": "Aircorgi expands to Amiga and Atari",
       "summary": "CorgiMind’s airborne rescue and combat game adds Amiga AGA and Atari 8-bit releases alongside the C64 and Amstrad CPC versions.",
       "body": [
         "Aircorgi blends side-scrolling exploration, helicopter flight and rescues. The creator’s page lists four platforms: Commodore 64, Amstrad CPC, Atari 8-bit and Amiga AGA. Amiga and Atari builds joined the initial release on December 23, just a few days after launch. The developer also documents a display fix in version 1.0.2.",
-        "CorgiMind credits their own design and playtesting, discloses Claude assistance with assembly code and identifies AI use in graphics, music and text. It is an interesting example of adapting a single game concept to machines with different architectures, displays and sound hardware. The AI disclosure comes from the creator; we have not audited the code or tested all four builds. Check the project page for version-specific requirements and files."
+        "CorgiMind credits their own design and playtesting, discloses Claude assistance with assembly code and identifies AI use in graphics, music and text. It is an interesting example of adapting a single game concept to machines with different architectures, displays and sound hardware. The AI disclosure comes from the creator; we have not audited the code or tested all four builds. Check the project page for version-specific requirements and files.",
+        "The project is about more than shooting enemies. Its description outlines thirty rooms containing thirteen animals to retrieve, a landing area to return to and a helicopter shield to manage. Rescues and landings create checkpoints. A map revealed through exploration helps the pilot plan a route around the base.",
+        "Flight mechanics are one of the most interesting decisions. The helicopter gradually slows to a hover, while a gentle collision is less costly than a high-speed impact. For players who prefer demanding controls, the old-school difficulty introduces downdrafts that require constant correction, alongside normal and easy settings.",
+        "CorgiMind documents C64 tests on real machines and in VICE with PAL and NTSC settings. Early CPC testing includes MiSTer and Retro Virtual Machine. That transparency is valuable for both players and developers. Results on one machine should not automatically be assumed for another: differences in video, input and sound implementations can introduce platform-specific problems even when the underlying game design is shared."
       ],
-      "seo_title": "Aircorgi arrives on Amiga and Atari"
-    }
+      "seo_title": "Aircorgi arrives on Amiga and Atari",
+      "subheadings": {
+        "2": "Exploration, rescue and flight control"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "christmas-defender-amiga",
@@ -113,19 +143,32 @@
       "summary": "El nuevo juego de qupe75 propone 40 fases en cinco mundos y una reinterpretación festiva del género Defender para Amiga AGA.",
       "body": [
         "Christmas Defender es una nueva propuesta de acción lateral para Amiga. El autor describe una campaña de 40 fases distribuidas en cinco mundos, con mecánicas inspiradas en Defender. Indie Retro News destacó su llegada el 23 de diciembre, justo a tiempo para Navidad.",
-        "La ficha de qupe75 especifica Amiga AGA, procesador 68020, 2 MB de Chip RAM y modo PAL. Por tanto, no debe confundirse con un juego pensado para el Amiga 500 OCS de serie. El creador también declara asistencia de IA en código y gráficos. Recomendamos comprobar la versión y los requisitos de la ficha original; no se trata de una prueba de rendimiento realizada por nuestra revista."
+        "La ficha de qupe75 especifica Amiga AGA, procesador 68020, 2 MB de Chip RAM y modo PAL. Por tanto, no debe confundirse con un juego pensado para el Amiga 500 OCS de serie. El creador también declara asistencia de IA en código y gráficos. Recomendamos comprobar la versión y los requisitos de la ficha original; no se trata de una prueba de rendimiento realizada por nuestra revista.",
+        "La particularidad de esta versión es que las tareas de entrega conviven con el combate. Los enemigos pueden robar los regalos, y la propia acción del jugador puede destruirlos accidentalmente. Por eso no basta con eliminar todo lo que aparece en pantalla: las prioridades cambian cuando tenemos que transportar mercancía o proteger el recorrido. La progresión añade mejoras de armamento, jefes y objetivos secundarios.",
+        "Los escenarios se organizan en grupos de ocho fases, con ambientes que van desde paisajes nevados hasta una ciudad victoriana. El autor anuncia 150 regalos repartidos por la campaña, dieciséis logros y dos desenlaces, además de una tabla de puntuaciones. Es contenido suficiente para que la comparación entre partidas se centre tanto en completar el recorrido como en no perder entregas.",
+        "La ficha afirma que está diseñado para funcionar con los 2 MB de Chip RAM de un A1200 de serie y sin Fast RAM adicional como requisito. Sin embargo, también especifica que sus pruebas en máquina física se realizaron con un A1200 equipado con 8 MB de Fast RAM. Este matiz importa: una cosa es el objetivo de diseño y otra la configuración de prueba. Hasta que existan más informes, conviene no dar por hecho el rendimiento en todas las variantes."
       ],
-      "seo_title": "Christmas Defender para Amiga AGA"
+      "seo_title": "Christmas Defender para Amiga AGA",
+      "subheadings": {
+        "2": "Cuarenta fases y una prueba para AGA"
+      }
     },
     "en": {
       "title": "Christmas Defender: festive Amiga AGA action",
       "summary": "qupe75’s new game offers 40 stages across five worlds in a festive take on the Defender genre for Amiga AGA.",
       "body": [
         "Christmas Defender brings fresh side-scrolling action to the Amiga. The creator describes a 40-stage campaign across five worlds, with mechanics inspired by Defender. Indie Retro News covered the title on December 23, just in time for Christmas.",
-        "qupe75 lists Amiga AGA, a 68020 processor, 2 MB of Chip RAM and PAL as requirements, so this is not intended for a stock OCS Amiga 500. The creator also discloses AI assistance in code and graphics. Check the original project page for version and hardware requirements; we have not performed our own performance tests."
+        "qupe75 lists Amiga AGA, a 68020 processor, 2 MB of Chip RAM and PAL as requirements, so this is not intended for a stock OCS Amiga 500. The creator also discloses AI assistance in code and graphics. Check the original project page for version and hardware requirements; we have not performed our own performance tests.",
+        "Delivery tasks coexist with combat. Enemies can steal presents and the player may accidentally destroy them while shooting. Clearing every enemy is therefore not the only priority: carrying cargo and protecting a delivery can change the best route. Weapon upgrades, bosses and additional objectives provide progression.",
+        "The game is organised into eight-stage groups, ranging from snowy landscapes to a Victorian city. The author lists 150 presents to deliver, sixteen achievements and two endings, as well as a high-score table. That makes successful deliveries as relevant to repeat play as merely reaching the end of the campaign.",
+        "The project targets a stock A1200 with 2 MB of Chip RAM and no additional Fast RAM requirement by design. However, the author also specifies that the genuine A1200 tested had 8 MB of Fast RAM installed. This distinction matters: a design target and the configuration used to test it are not identical. Broader performance claims should await more hardware reports."
       ],
-      "seo_title": "Christmas Defender for Amiga AGA"
-    }
+      "seo_title": "Christmas Defender for Amiga AGA",
+      "subheadings": {
+        "2": "Forty stages and an AGA challenge"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "serena-os-amiga-beta",
@@ -137,25 +180,43 @@
     "source": "amiga-news.de",
     "url": "https://www.amiga-news.de/en/news/AN-2026-12-00156-EN.html",
     "status": "published",
-    "related_sources": [],
+    "related_sources": [
+      {
+        "name": "Serena OS · source repository",
+        "url": "https://github.com/dplanitzer/Serena"
+      }
+    ],
     "es": {
       "title": "Serena OS estrena su primera beta para Amiga",
       "summary": "Dietmar Planitzer publica Serena OS 0.10.0 beta: mejoras de almacenamiento, compatibilidad con el 68060 y soporte Unicode UTF-8.",
       "body": [
         "La escena Amiga no solo vive de los juegos. El 23 de diciembre amiga-news.de informó de la primera beta de Serena OS, la versión 0.10.0 del sistema operativo desarrollado por Dietmar Planitzer. El proyecto busca mejorar el uso cotidiano de ordenadores Amiga mediante un entorno propio.",
-        "Entre las novedades comunicadas por el desarrollador están la revisión del controlador de disquetes, soporte para el 68060 real, Unicode UTF-8 en la consola y bibliotecas, mejoras en SerenaFS y un sistema de compilación renovado que también debería funcionar en Linux. Resulta especialmente interesante para quienes siguen creando herramientas nativas. Es una beta, no una versión final: las mejoras están documentadas por su autor y no verificadas en nuestro laboratorio."
+        "Entre las novedades comunicadas por el desarrollador están la revisión del controlador de disquetes, soporte para el 68060 real, Unicode UTF-8 en la consola y bibliotecas, mejoras en SerenaFS y un sistema de compilación renovado que también debería funcionar en Linux. Resulta especialmente interesante para quienes siguen creando herramientas nativas. Es una beta, no una versión final: las mejoras están documentadas por su autor y no verificadas en nuestro laboratorio.",
+        "En comparación con la anterior versión 0.9.0, centrada en preparar infraestructura gráfica y funciones de terminal, el nuevo trabajo pone el almacenamiento y la estabilidad del entorno en primer plano. El controlador renovado es capaz de trabajar con disquetes de alta densidad y el sistema de archivos propio amplía el tamaño de fichero admitido hasta 129 GB, según la comunicación del desarrollador.",
+        "El soporte UTF-8 tiene especial interés para una comunidad internacional: permite representar textos con caracteres que van más allá de las primeras páginas de códigos. Por su parte, una biblioteca C más completa facilita portar herramientas que esperan funciones normalizadas del lenguaje. El proyecto informa de compatibilidad con C99 y determinados elementos de estándares más recientes, sin que eso signifique que cualquier programa moderno pueda compilarse sin modificaciones.",
+        "Serena se desarrolla públicamente en GitHub. Quien tenga experiencia con un emulador o un Amiga ampliado puede seguir el código, las incidencias y la documentación para conocer qué configuraciones están soportadas. No se debe asumir que este sistema operativo sea un sustituto compatible con todos los programas originales de AmigaOS; es un proyecto independiente cuyo alcance debe evaluarse versión a versión."
       ],
-      "seo_title": "Serena OS: primera beta para Amiga"
+      "seo_title": "Serena OS: primera beta para Amiga",
+      "subheadings": {
+        "2": "Qué cambia para usuarios y programadores"
+      }
     },
     "en": {
       "title": "Serena OS enters beta on Amiga",
       "summary": "Dietmar Planitzer releases Serena OS 0.10.0 beta with storage improvements, 68060 compatibility and UTF-8 Unicode support.",
       "body": [
         "The Amiga scene extends beyond games. On December 23, amiga-news.de reported the first beta of Serena OS, version 0.10.0 of Dietmar Planitzer’s operating system. The project aims to improve everyday use of Amiga computers through its own system environment.",
-        "Changes reported by the developer include an overhauled floppy driver, support for real 68060 processors, UTF-8 Unicode in the console and libraries, SerenaFS improvements and a rebuilt system that should also build on Linux. It is particularly interesting for programmers developing native tools. This is a beta, not a final release: its features are documented by the developer, not tested in our own lab."
+        "Changes reported by the developer include an overhauled floppy driver, support for real 68060 processors, UTF-8 Unicode in the console and libraries, SerenaFS improvements and a rebuilt system that should also build on Linux. It is particularly interesting for programmers developing native tools. This is a beta, not a final release: its features are documented by the developer, not tested in our own lab.",
+        "Compared with version 0.9.0, which laid groundwork for graphics and terminal services, this update prioritises storage and a more stable working environment. The revised floppy driver supports high-density media and the developer reports that the native filesystem now accommodates files up to 129 GB.",
+        "UTF-8 matters to an international community because it enables text beyond early character sets. A more complete C library may also ease the porting of tools that rely on standard language functions. The project reports C99 compatibility and selected features from newer standards, but that does not mean every modern program will compile unchanged.",
+        "Serena is developed publicly on GitHub. Anyone with an emulator or expanded Amiga can follow source code, issue reports and documentation to determine supported configurations. It should not be assumed to replace AmigaOS with universal compatibility for original applications: it is an independent operating-system project whose capabilities need to be evaluated release by release."
       ],
-      "seo_title": "Serena OS: first Amiga beta"
-    }
+      "seo_title": "Serena OS: first Amiga beta",
+      "subheadings": {
+        "2": "What changes for users and programmers"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "road-fighter-a500",
@@ -167,26 +228,48 @@
     "source": "Modern Vintage Gamer · itch.io",
     "url": "https://modernvintagegamer.itch.io/road-fighter-a500-edition",
     "status": "published",
-    "related_sources": [],
+    "related_sources": [
+      {
+        "name": "Indie Retro News · Road Fighter",
+        "url": "https://www.indieretronews.com/2026/12/road-fighter-konamis-1984-arcade-racer.html"
+      },
+      {
+        "name": "Retro Gameforce · development coverage",
+        "url": "https://www.retrogameforce.com/news/konami-s-road-fighter-brings-high-speed-arcade-traffic-problems-to-the-amiga-500-news-2026-12-22-05/"
+      }
+    ],
     "ai_assisted": true,
     "es": {
       "title": "Road Fighter: el clásico de recreativa llega al Amiga 500",
       "summary": "Una conversión de aficionados lleva la carrera de carretera de Konami al Amiga 500 con una configuración de memoria muy habitual.",
       "body": [
         "Road Fighter A500 Edition recupera el concepto del arcade de Konami de 1984 en una adaptación de aficionados para Commodore Amiga. La cobertura de Indie Retro News del 21 de diciembre lo sitúa entre los nuevos ports de la escena. El proyecto tiene su propia ficha con información y archivos publicados por el creador.",
-        "Según esa ficha, la configuración prevista es 512 KB de Chip RAM más 512 KB de memoria lenta en la expansión del A500. Es una distinción importante frente a los juegos que requieren AGA o aceleradora. La prensa especializada también señala asistencia de IA en el desarrollo. No hemos realizado pruebas propias de velocidad o fidelidad al original; consultaremos las siguientes revisiones y los informes de hardware real."
+        "Según esa ficha, la configuración prevista es 512 KB de Chip RAM más 512 KB de memoria lenta en la expansión del A500. Es una distinción importante frente a los juegos que requieren AGA o aceleradora. La prensa especializada también señala asistencia de IA en el desarrollo. No hemos realizado pruebas propias de velocidad o fidelidad al original; consultaremos las siguientes revisiones y los informes de hardware real.",
+        "La carrera original combina tráfico, velocidad y una reserva de combustible que reduce el margen de error. Hay que evitar colisiones, aprovechar vehículos que permiten repostar y alcanzar la siguiente etapa. Su sencillez aparente exige una respuesta rápida: el conductor debe elegir una trayectoria mientras observa el espacio libre que queda por delante.",
+        "La adaptación de Dimitris Giannakis, conocido como Modern Vintage Gamer, incluye versiones en disquete ADF y WHDLoad. El autor afirma haber probado WHDLoad con 512 KB de Chip RAM y 4 MB Fast RAM, mientras que la edición de disquete apunta a la configuración de 1 MB repartido entre Chip y memoria lenta. La ficha admite PAL y NTSC, teclado y distintos mandos, además de guardar marcas y tiempos. Su estado aún figura como en desarrollo.",
+        "El A500 con chipset OCS obliga a repartir memoria y tiempo de procesamiento entre los gráficos, el desplazamiento del escenario, la lógica del tráfico y el sonido. Una conversión fiel no se mide únicamente por lo parecido que parezca un fotograma al arcade. También importan la cadencia del desplazamiento, la respuesta de los controles y la estabilidad cuando coinciden numerosos coches. Son aspectos que merece la pena contrastar en hardware real, no resultados que hayamos medido nosotros."
       ],
-      "seo_title": "Road Fighter llega al Amiga 500"
+      "seo_title": "Road Fighter llega al Amiga 500",
+      "subheadings": {
+        "2": "El reto de llevar una recreativa al OCS"
+      }
     },
     "en": {
       "title": "Road Fighter: a classic arcade racer comes to Amiga 500",
       "summary": "A fan port brings Konami’s classic road racing game to the Amiga 500 with a familiar memory configuration.",
       "body": [
         "Road Fighter A500 Edition revisits the concept of Konami’s 1984 arcade game in a fan adaptation for Commodore Amiga. Indie Retro News covered it on December 21 as one of the retro scene’s new ports. The project has its own page with information and files published by the creator.",
-        "The project page targets 512 KB of Chip RAM plus 512 KB of slow expansion RAM on the A500. That is an important distinction from games requiring AGA or an accelerator. Specialist coverage also attributes AI assistance to the development process. We have not conducted our own speed or arcade-fidelity tests; we will follow later revisions and real-hardware reports."
+        "The project page targets 512 KB of Chip RAM plus 512 KB of slow expansion RAM on the A500. That is an important distinction from games requiring AGA or an accelerator. Specialist coverage also attributes AI assistance to the development process. We have not conducted our own speed or arcade-fidelity tests; we will follow later revisions and real-hardware reports.",
+        "The original racer combines traffic, speed and a fuel reserve that steadily reduces the margin for error. Players avoid collisions, use special cars to replenish their fuel and reach the next stage. Its apparently simple rules demand quick reactions: drivers must choose a route while judging the space ahead.",
+        "Dimitris Giannakis, better known as Modern Vintage Gamer, provides an ADF floppy edition and a WHDLoad edition. The author reports testing WHDLoad with 512 KB of Chip RAM and 4 MB of Fast RAM; the floppy targets the 1 MB machine split between Chip and slow expansion RAM. The page lists PAL and NTSC support, keyboard and different controllers, and saved records and times. It still lists the project as in development.",
+        "The A500’s OCS chipset makes developers balance memory and processing time between graphics, scrolling, traffic logic and sound. Fidelity is not just about how closely a single frame resembles the cabinet. Scrolling cadence, control response and stability when several cars appear simultaneously also matter. These are worthwhile real-hardware test criteria, not results measured by us."
       ],
-      "seo_title": "Road Fighter on Amiga 500"
-    }
+      "seo_title": "Road Fighter on Amiga 500",
+      "subheadings": {
+        "2": "The challenge of bringing an arcade game to OCS"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "project-genesis-spectrum-next",
@@ -205,19 +288,32 @@
       "summary": "El primer episodio de Drexler Designs ofrece 12 niveles para Spectrum Next con 2 MB y combina trabajo artístico manual con asistencia de IA.",
       "body": [
         "Project Genesis Episode 1 es una nueva publicación para ZX Spectrum Next. La ficha del desarrollador describe una aventura de 12 niveles y fija como requisito un Next con 2 MB de RAM, sin necesidad de Raspberry Pi. No es software destinado al Spectrum 48K o 128K original.",
-        "Drexler Designs explica que la historia, gráficos y animaciones fueron realizados manualmente y declara ayuda de IA para programación y melodías AY. Esta separación de tareas permite conocer en qué parte de un proyecto se emplea cada herramienta. El autor advierte de destellos en el nivel final; conviene leer la descripción antes de jugar. No hemos probado esta versión."
+        "Drexler Designs explica que la historia, gráficos y animaciones fueron realizados manualmente y declara ayuda de IA para programación y melodías AY. Esta separación de tareas permite conocer en qué parte de un proyecto se emplea cada herramienta. El autor advierte de destellos en el nivel final; conviene leer la descripción antes de jugar. No hemos probado esta versión.",
+        "El argumento sigue a Miller Reed, que investiga una trama financiera y una red de satélites que no existe. La campaña avanza desde zonas corporativas y centros de datos hasta situaciones fuera del entorno urbano. Su protagonista alterna disparos, saltos y combate cuerpo a cuerpo; cuando se agota la munición, debe seguir avanzando con otros recursos.",
+        "Los niveles no comparten únicamente un esquema de plataformas: el creador destaca también secuencias de caída libre y combate sobre un tren, así como elementos del escenario que pueden destruirse. Añade opciones de dificultad, controles configurables y puntos de guardado, características que permiten afrontar una campaña extensa sin depender de completar todo de una sola vez.",
+        "Frente al Spectrum de los ochenta, el Next permite trabajar con más memoria y recursos de vídeo. Drexler Designs aprovecha esa diferencia mediante gráficos a todo color en tres capas. No obstante, la identidad de la plataforma permanece visible en el uso de sonido AY y en el formato de distribución específico del Next. La edición se instala en la tarjeta SD y se inicia mediante un fichero NEX; la ficha ofrece los detalles de compra y requisitos."
       ],
-      "seo_title": "Project Genesis para ZX Spectrum Next"
+      "seo_title": "Project Genesis para ZX Spectrum Next",
+      "subheadings": {
+        "2": "Un plataformas con ambición narrativa"
+      }
     },
     "en": {
       "title": "Project Genesis: a new Spectrum Next adventure",
       "summary": "Drexler Designs’ first episode offers 12 levels for a 2 MB Spectrum Next, combining handmade artwork with disclosed AI assistance.",
       "body": [
         "Project Genesis Episode 1 is a new ZX Spectrum Next release. The developer’s page describes a 12-level adventure requiring a Next with 2 MB of RAM and no Raspberry Pi. It is not software intended for the original 48K or 128K Spectrum.",
-        "Drexler Designs describes the story, graphics and animation as handmade and discloses AI assistance for programming and AY tunes. This distinction helps readers understand how different tools contribute to a project. The creator warns of flashing effects in the final level; read the description before playing. We have not tested this release."
+        "Drexler Designs describes the story, graphics and animation as handmade and discloses AI assistance for programming and AY tunes. This distinction helps readers understand how different tools contribute to a project. The creator warns of flashing effects in the final level; read the description before playing. We have not tested this release.",
+        "The story follows Miller Reed as he investigates a financial scandal and a satellite network that never existed. The campaign moves through corporate offices and data centres and then beyond the city. Reed alternates shooting, jumping and close combat; whenever ammunition runs out, other tactics are needed.",
+        "The developer also highlights changes of pace beyond conventional platforming, including a freefall sequence and combat on top of a train, as well as breakable scenery. Difficulty options, configurable controls and save points make it possible to approach a longer campaign without finishing everything in one sitting.",
+        "Compared with the original eighties Spectrum, the Next offers expanded memory and additional graphics resources. Drexler Designs makes use of full-colour graphics across three layers, while the platform’s character remains visible in AY audio and its native distribution format. The game installs to an SD card and launches from a NEX file; its project page provides purchase and hardware details."
       ],
-      "seo_title": "Project Genesis for Spectrum Next"
-    }
+      "seo_title": "Project Genesis for Spectrum Next",
+      "subheadings": {
+        "2": "An action platformer with narrative ambition"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "volt-fox-spectrum",
@@ -232,23 +328,36 @@
     "related_sources": [],
     "ai_assisted": true,
     "es": {
-      "title": "VOLT FOX: circuitos de carreras en Spectrum 48K y 128K",
-      "summary": "Last Token Games publica un juego de carreras con ocho circuitos para 48K, dieciséis para 128K y una demo con dos trazados.",
+      "title": "VOLT FOX: laberintos de neón en Spectrum 48K y 128K",
+      "summary": "Last Token Games presenta un juego de laberintos y puntuación: ocho circuitos en 48K, dieciséis en 128K y una demo con dos escenarios.",
       "body": [
-        "VOLT FOX apuesta por los circuitos y la conducción en el ZX Spectrum clásico. La ficha del equipo distingue las ediciones de 48K y 128K: ocho pistas en la primera, dieciséis en la segunda y dos en la demostración. Es una nueva ocasión para comparar las decisiones de diseño que permite la memoria adicional del Spectrum.",
-        "Last Token Games declara el uso de IA en código, arte, audio y documentación, con intervención del equipo en el diseño y pruebas. La información de requisitos y contenidos procede directamente de la publicación del creador. No hemos verificado tiempos de carga, rendimiento ni compatibilidad en máquinas originales."
+        "En VOLT FOX no competimos en una carrera de coches, sino que guiamos a un personaje por laberintos de neón en busca de pequeñas fuentes de energía. Last Token Games publicó el juego el 21 de diciembre e incluye dos versiones pensadas específicamente para las máquinas ZX Spectrum de 48K y 128K.",
+        "La mecánica se centra en decidir qué camino seguir para recoger energía y cuándo aprovechar los objetos especiales. Los insectos que persiguen al protagonista se convierten en objetivos durante las cargas de energía. La descripción del autor destaca recompensas crecientes por encadenar capturas, además de una bonificación al reunir los dos rayos de un mismo circuito. El reto no consiste solo en salir del laberinto, sino también en maximizar la puntuación.",
+        "La edición de 48K contiene ocho circuitos; la de 128K amplía esa cifra a dieciséis y añade música AY durante la carga desde cinta. La demo incluye Neon Bay y Amethyst, dos escenarios ofrecidos gratuitamente antes de adquirir la versión completa. Se puede acceder mediante una instantánea Z80 o mediante la imagen TZX para conservar la experiencia de carga de una cinta.",
+        "El equipo enumera controles QAOP, joystick Kempston y teclado redefinible. El juego está en inglés; se incluye un manual en inglés y portugués. Last Token Games ha declarado asistencia de IA en programación, gráficos, sonido y documentación, mientras que las decisiones de diseño y las pruebas corresponden al equipo.",
+        "Nos interesa la comparación de ambas versiones porque el salto de memoria no se limita a añadir pantallas: también permite estudiar qué recursos se reservan para sonido y experiencia de carga. No hemos verificado tiempos ni rendimiento en máquinas reales. La demo ofrece un buen punto de partida para que cada lector evalúe la respuesta de control en su Spectrum."
       ],
-      "seo_title": "VOLT FOX para ZX Spectrum 48K y 128K"
+      "seo_title": "VOLT FOX: laberintos para ZX Spectrum",
+      "subheadings": {
+        "2": "Dos ediciones, un planteamiento común"
+      }
     },
     "en": {
-      "title": "VOLT FOX brings racing tracks to 48K and 128K Spectrum",
-      "summary": "Last Token Games publishes a racer with eight tracks for 48K, sixteen for 128K and a two-track demo.",
+      "title": "VOLT FOX: neon mazes for 48K and 128K Spectrum",
+      "summary": "Last Token Games presents a maze-based score chase: eight circuits on 48K, sixteen on 128K, plus a two-stage demo.",
       "body": [
-        "VOLT FOX centres on racing and track design on the classic ZX Spectrum. The developer’s page distinguishes the 48K and 128K editions: eight courses in the former, sixteen in the latter, and two in the demonstration. It is another opportunity to compare the creative choices enabled by the Spectrum’s extra memory.",
-        "Last Token Games discloses AI use in code, art, audio and documentation, with the team handling design and testing. Requirements and content details come directly from the creator’s publication. We have not verified loading times, performance or compatibility on original machines."
+        "VOLT FOX is not a racing game: it sends a character through neon mazes to collect energy. Last Token Games released it on December 21 and includes two editions built specifically for the 48K and 128K ZX Spectrum.",
+        "The central decision is which route to take and when to collect special items. Insects chasing the protagonist become targets during energy charges. The developer describes increasing rewards when captures are chained, plus a bonus for collecting both lightning bolts in a circuit. The challenge is not simply to clear the maze but to maximise the score.",
+        "The 48K edition has eight circuits; the 128K version doubles the number to sixteen and includes AY music during tape loading. The free demo features Neon Bay and Amethyst before purchase of the complete game. Players can use a Z80 snapshot or a TZX image for the full tape-loading experience.",
+        "The team lists QAOP controls, Kempston joystick support and redefinable keys. The game is in English and includes an English and Portuguese manual. Last Token Games discloses AI assistance in code, graphics, audio and documentation, while design decisions and testing remain with the team.",
+        "Comparing the two editions is interesting because extra memory does more than provide additional stages: it offers space for audio and loading presentation. We have not verified loading time or performance on original machines. The demo gives readers a practical starting point for judging control response on their own Spectrum."
       ],
-      "seo_title": "VOLT FOX for ZX Spectrum 48K and 128K"
-    }
+      "seo_title": "VOLT FOX: mazes for ZX Spectrum",
+      "subheadings": {
+        "2": "Two editions, one core concept"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "dare-driller-spectrum",
@@ -266,19 +375,32 @@
       "summary": "ZXKerl propone un juego en BASIC donde controlar un propulsor y recoger diamantes en Marte mediante una única tecla.",
       "body": [
         "La idea de Dare Driller es sencilla: un viaje marciano en el que hay que buscar diamantes y gestionar un propulsor. Su autor ZXKerl lo presenta como un juego de una sola tecla realizado en BASIC, con acciones que dependen de pulsar, mantener o soltar el control.",
-        "El interés para la escena Spectrum está en construir una mecánica completa con pocos recursos y una interfaz mínima. La ficha ofrece una versión en formato TAP. No hemos comprobado su funcionamiento en diferentes modelos ni realizado una evaluación jugable; consulta las indicaciones del creador para conocer su funcionamiento."
+        "El interés para la escena Spectrum está en construir una mecánica completa con pocos recursos y una interfaz mínima. La ficha ofrece una versión en formato TAP. No hemos comprobado su funcionamiento en diferentes modelos ni realizado una evaluación jugable; consulta las indicaciones del creador para conocer su funcionamiento.",
+        "El interés consiste en que la tecla no equivale sencillamente a saltar. Una pulsación breve hace ascender al personaje y cambiar de lado; mantenerla conserva la orientación, mientras que al soltarla se cae. El chorro del propulsor también sirve para excavar, de modo que manejar el movimiento significa al mismo tiempo modificar el escenario.",
+        "Los diamantes son el objetivo de la partida, pero una criatura alienígena obliga a buscar rutas de escape. En los comentarios de su ficha, ZXKerl explica que una solución puede ser excavar para abrir espacio y aprovechar la caída desde cierta altura para alejarse del perseguidor. Así, la amenaza da sentido a la interacción con el terreno y evita que recoger minerales sea una tarea puramente mecánica.",
+        "El autor distribuye un TAP de aproximadamente 3,2 kB, un tamaño que llama la atención incluso para un juego de 8 bits. Sinclair BASIC tiene una tradición muy distinta de los motores gráficos en ensamblador: permite expresar ideas con pocas instrucciones, aunque su rendimiento depende del modo de representar cada elemento. Aquí el reto creativo está en ajustar la mecánica al lenguaje elegido. No hay motivo para atribuir asistencia de IA al proyecto porque la ficha consultada no la declara."
       ],
-      "seo_title": "Dare Driller: juego BASIC para Spectrum"
+      "seo_title": "Dare Driller: juego BASIC para Spectrum",
+      "subheadings": {
+        "2": "Un diseño que comprime los controles"
+      }
     },
     "en": {
       "title": "Dare Driller: a one-key Spectrum adventure",
       "summary": "ZXKerl offers a BASIC game about controlling a jetpack and collecting diamonds on Mars with a single key.",
       "body": [
         "Dare Driller has a simple premise: a trip to Mars to search for diamonds and manage a jetpack. Creator ZXKerl describes it as a one-key BASIC game where actions depend on tapping, holding or releasing the control.",
-        "For the Spectrum scene, the appeal is building an entire mechanic around limited resources and a minimal interface. The project page offers a TAP version. We have not tested its behaviour on different models or reviewed the gameplay; see the creator’s instructions to learn how it works."
+        "For the Spectrum scene, the appeal is building an entire mechanic around limited resources and a minimal interface. The project page offers a TAP version. We have not tested its behaviour on different models or reviewed the gameplay; see the creator’s instructions to learn how it works.",
+        "The single key is not simply a jump button. A brief tap lifts the character and reverses the side; holding keeps the orientation, while releasing causes a fall. The jetpack exhaust also digs, so controlling movement simultaneously changes the terrain.",
+        "Diamonds are the goal, but an alien forces the player to find escape routes. In comments on the project page, ZXKerl suggests digging to create space and using a long fall to escape the pursuer. The threat gives the destructible terrain a purpose beyond collecting items.",
+        "The author distributes a TAP file of about 3.2 kB, a strikingly compact size even for an 8-bit project. Sinclair BASIC has a very different tradition from assembly-based graphics engines: it expresses ideas with relatively few statements, while performance depends on how objects are represented. The creative challenge here is fitting the mechanic to the language. There is no reason to infer AI involvement because the project page does not disclose it."
       ],
-      "seo_title": "Dare Driller: a Spectrum BASIC game"
-    }
+      "seo_title": "Dare Driller: a Spectrum BASIC game",
+      "subheadings": {
+        "2": "A design built around minimal controls"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "hyper-valley-master-system",
@@ -301,19 +423,32 @@
       "summary": "BadComputer presenta un shoot ’em up de puntuación para la consola de 8 bits de Sega, con partidas cronometradas de dos y cinco minutos.",
       "body": [
         "Hyper Valley es una nueva propuesta de disparos para Sega Master System con formato de competición por puntuación, inspirado en los matamarcianos caravan. Su creador ofrece dos modalidades cronometradas: sesiones de dos y cinco minutos, pensadas para repetir partidas y mejorar marcas.",
-        "La ficha documenta el objetivo de ejecución a 60 Hz (NTSC). Es una aclaración relevante para quienes utilizan consolas PAL o emuladores con distintas configuraciones regionales. Time Extension también ha recogido el lanzamiento. No hemos realizado pruebas en hardware y no atribuimos compatibilidad con todos los modelos. El enlace original permite consultar las instrucciones y el material del autor."
+        "La ficha documenta el objetivo de ejecución a 60 Hz (NTSC). Es una aclaración relevante para quienes utilizan consolas PAL o emuladores con distintas configuraciones regionales. Time Extension también ha recogido el lanzamiento. No hemos realizado pruebas en hardware y no atribuimos compatibilidad con todos los modelos. El enlace original permite consultar las instrucciones y el material del autor.",
+        "El diseño toma como referencia la serie Soldier de PC Engine y apuesta por el formato de puntuación contra el reloj. Los botones permiten disparar hacia delante y hacia atrás, mientras que determinados edificios liberan mejoras de potencia. El nivel conseguido también representa el margen de daño de la nave: cuando el último nivel de protección se pierde, termina la partida.",
+        "Además de destruir enemigos, la descripción destaca bonificaciones por disparos a corta distancia, eliminar determinadas oleadas, cancelar proyectiles y descubrir objetos ocultos. Esto favorece aprender rutas y patrones: el mejor recorrido será aquel que produzca más puntos, no necesariamente el que permita sobrevivir empleando menos riesgos. Las dos modalidades temporales permiten probar estrategias diferentes.",
+        "Hay un dato técnico especialmente atractivo: el juego cabe en el espacio de una Sega Card de 32 KB. Como el soporte no tiene memoria de guardado, la puntuación se pierde al apagar la consola. El creador indica que también funciona en PAL, aunque a menor velocidad que a 60 Hz. Es importante indicar la región al compartir récords para evitar comparaciones engañosas. Bad Computer declara que no empleó IA generativa; créditos y herramientas de desarrollo están detallados en su ficha."
       ],
-      "seo_title": "Hyper Valley para Sega Master System"
+      "seo_title": "Hyper Valley para Sega Master System",
+      "subheadings": {
+        "2": "La filosofía de las partidas Caravan"
+      }
     },
     "en": {
       "title": "Hyper Valley: a new Master System shoot ’em up",
       "summary": "BadComputer offers a score-focused shooter for Sega’s 8-bit console, with timed two-minute and five-minute sessions.",
       "body": [
         "Hyper Valley is a new Sega Master System shooter built around score competition, inspired by caravan shooters. Its creator offers two timed modes: two-minute and five-minute sessions intended for repeat runs and improving scores.",
-        "The project page identifies 60 Hz (NTSC) as its target. That matters for players using PAL consoles or emulators with different regional settings. Time Extension has also covered the release. We have not tested it on hardware or established compatibility with all models. Follow the original link for the creator’s instructions and material."
+        "The project page identifies 60 Hz (NTSC) as its target. That matters for players using PAL consoles or emulators with different regional settings. Time Extension has also covered the release. We have not tested it on hardware or established compatibility with all models. Follow the original link for the creator’s instructions and material.",
+        "The design draws on the PC Engine Soldier series and embraces the classic timed score-attack format. The buttons fire forwards or backwards, while certain buildings release power upgrades. The current power level doubles as a damage buffer: a hit at the lowest level ends the run.",
+        "Beyond destroying enemies, the description highlights bonuses for close-range attacks, clearing waves, cancelling projectiles and finding hidden objects. That encourages learning efficient routes and patterns. A high-scoring run may involve more risk than one aimed only at survival, and the two time limits support different approaches.",
+        "One especially appealing technical detail is that the game fits into a 32 KB Sega Card. Because that medium lacks save memory, high scores disappear when power is switched off. The developer says PAL runs at a slower speed than 60 Hz, so region should be recorded when comparing scores. Bad Computer explicitly states that no generative AI was used; development tools and credits are listed on the project page."
       ],
-      "seo_title": "Hyper Valley for Sega Master System"
-    }
+      "seo_title": "Hyper Valley for Sega Master System",
+      "subheadings": {
+        "2": "The philosophy of Caravan score attacks"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "marble-madness-2-amiga-alpha",
@@ -325,26 +460,44 @@
     "source": "Indie Retro News",
     "url": "https://www.indieretronews.com/2026/12/marble-madness-2-cancelled-arcade-game.html",
     "status": "published",
-    "related_sources": [],
+    "related_sources": [
+      {
+        "name": "JOTD · project page",
+        "url": "https://jotd666.itch.io/marble-madness-2"
+      }
+    ],
     "ai_assisted": true,
     "es": {
       "title": "Marble Madness 2: una conversión en desarrollo para Amiga",
       "summary": "JOTD trabaja en una adaptación del arcade cancelado de Atari. La versión mostrada es una alpha para Amiga A1200, no una edición final.",
       "body": [
         "El proyecto de JOTD lleva a la escena Amiga Marble Madness 2, el arcade de Atari que no llegó a una distribución comercial general. Indie Retro News informó el 15 de diciembre de una alpha de la conversión para Amiga A1200. Se trata de un proyecto en desarrollo, no de un lanzamiento terminado.",
-        "La noticia describe avances realizados con asistencia de Claude. Todavía hay aspectos técnicos pendientes, de modo que conviene separar las funciones mostradas en la alpha de las que terminarán llegando a una versión estable. La adaptación interesa por las dificultades de trasladar a otro hardware las reglas, gráficos y sonido de una recreativa. Seguiremos los avances del desarrollador sin dar por demostrada la compatibilidad hasta contar con pruebas."
+        "La noticia describe avances realizados con asistencia de Claude. Todavía hay aspectos técnicos pendientes, de modo que conviene separar las funciones mostradas en la alpha de las que terminarán llegando a una versión estable. La adaptación interesa por las dificultades de trasladar a otro hardware las reglas, gráficos y sonido de una recreativa. Seguiremos los avances del desarrollador sin dar por demostrada la compatibilidad hasta contar con pruebas.",
+        "La dificultad de adaptar este juego está relacionada con el sistema de vídeo de la recreativa, muy diferente del repertorio de recursos gráficos que un A1200 ofrece a los programadores. Según Indie Retro News, JOTD llevaba tiempo interesado en el proyecto, pero los problemas de reproducción del desplazamiento del escenario lo habían llevado a aplazarlo.",
+        "La publicación explica que en este caso se experimentó con adaptación del programa original y referencias de trabajos anteriores de JOTD, en lugar de partir de una implementación en C. La demostración descrita utilizaba una presentación de 64 colores en un Amiga 1200 sin Fast RAM adicional. Por ahora hablamos del prototipo mencionado por su creador, no de una garantía de que toda la campaña funcione con esa configuración.",
+        "El trabajo pendiente incluye sonido, prioridades de sprites y distribución de gráficos para acomodar todos los niveles en memoria. JOTD también consideraba mover determinadas partes del código a Fast RAM para mejorar el rendimiento. Es una muestra de que el valor de una herramienta automática no se mide por generar rápidamente una imagen jugable, sino por superar después los problemas de integración y optimización que separan una alpha de un producto terminado."
       ],
-      "seo_title": "Marble Madness 2: alpha para Amiga"
+      "seo_title": "Marble Madness 2: alpha para Amiga",
+      "subheadings": {
+        "2": "Del hardware Atari al Amiga AGA"
+      }
     },
     "en": {
       "title": "Marble Madness 2: an Amiga port in development",
       "summary": "JOTD is adapting Atari’s cancelled arcade game. The reported Amiga A1200 build is an alpha, not a finished release.",
       "body": [
         "JOTD’s project brings Marble Madness 2, Atari’s arcade game that never received a general commercial release, to the Amiga scene. Indie Retro News reported an alpha of the Amiga A1200 adaptation on December 15. This is a work in progress, not a finished launch.",
-        "The report describes development with Claude assistance. Technical work remains, so the features demonstrated in the alpha should be distinguished from those that eventually reach a stable version. The adaptation is interesting for the challenges of transferring arcade mechanics, graphics and sound to different hardware. We will follow the developer’s progress without treating compatibility as established before testing."
+        "The report describes development with Claude assistance. Technical work remains, so the features demonstrated in the alpha should be distinguished from those that eventually reach a stable version. The adaptation is interesting for the challenges of transferring arcade mechanics, graphics and sound to different hardware. We will follow the developer’s progress without treating compatibility as established before testing.",
+        "Porting the game is complicated by the arcade board’s display hardware, which differs substantially from the graphics resources available on an A1200. Indie Retro News reports that JOTD had been interested in the project for some time but had postponed it because reproducing the scrolling was difficult.",
+        "The report describes an experiment adapting the existing program with references from JOTD’s earlier work rather than starting from a C implementation. The prototype was said to use 64 colours on an Amiga 1200 without additional Fast RAM. That is a description of the prototype, not a guarantee that the entire game works on that configuration.",
+        "Remaining work includes sound, sprite priorities and splitting graphics to fit all levels into memory. JOTD also considered moving parts of the code into Fast RAM to improve performance. This illustrates why the value of an automated tool cannot be judged solely by producing a playable image quickly: integration and optimisation are what distinguish an alpha from a finished release."
       ],
-      "seo_title": "Marble Madness 2: Amiga alpha"
-    }
+      "seo_title": "Marble Madness 2: Amiga alpha",
+      "subheadings": {
+        "2": "From Atari hardware to Amiga AGA"
+      }
+    },
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "alex-kidd-gx",
@@ -359,18 +512,38 @@
       "title": "Alex Kidd da el salto a Amstrad GX4000",
       "summary": "Overange completa una adaptación nativa en Z80 del clásico de Master System con ayuda de IA.",
       "body": [
-        "Según Indie Retro News, el proyecto Alex Kidd GX ha alcanzado los 17 niveles del original y se ha desarrollado sobre el motor Sonic GX, con código nativo para las limitaciones de CPC Plus y GX4000.",
-        "La noticia destaca la combinación de herramientas de IA, programación nativa y pruebas en emuladores y hardware real. Un interesante caso para seguir de cerca el futuro de las conversiones de 8 bits."
-      ]
+        "Overange ha publicado su conversión experimental de Alex Kidd in Miracle World para Amstrad GX4000 y la familia CPC Plus. El autor indica que se trata de un proyecto independiente, no comercial y sin relación oficial con Sega. La ficha de itch.io confirma que el juego está publicado desde el 21 de diciembre de 2026.",
+        "Uno de los mayores atractivos es la adaptación de los diecisiete niveles de la aventura original. La base técnica parte del motor Sonic GX, de NoRecess464 y el equipo Condense, y utiliza ensamblador Z80. La Master System y GX4000 pertenecen a la misma generación de 8 bits y comparten una familia de procesador, pero sus sistemas de visualización, sprites, memoria y sonido no son intercambiables.",
+        "El desarrollador declara que recurrió a Claude para tareas de programación y depuración, con ayuda de herramientas adicionales de IA. La lista abarca el comportamiento de enemigos, pantallas de pausa, tiendas y secuencias de presentación. También trabajó con herramientas de conversión de recursos gráficos y sonoros. En su ficha aclara que esos recursos proceden del juego original, no de una nueva creación generativa, y que muchos gráficos necesitaron redibujado manual.",
+        "Indie Retro News describe un proceso de pruebas que incluye WinAPE y hardware GX4000 mediante cartuchos de pruebas. Esta combinación permite tratar incidencias de compatibilidad que pueden pasar desapercibidas en un emulador. El formato distribuido es un archivo CPR de 512 kB, que no debe confundirse con la versión para Master System ni con una edición para el CPC clásico sin hardware Plus.",
+        "Nuestro interés editorial está en cómo se reparte el trabajo entre el motor preexistente, la dirección humana y las herramientas que aceleran la programación. En una conversión comercial u oficial existirían otras obligaciones sobre recursos y licencias; en este caso, la naturaleza de proyecto de aficionados está expresamente indicada por Overange. No hemos realizado nuestras propias pruebas ni evaluado la fidelidad de todos los niveles."
+      ],
+      "subheadings": {
+        "2": "Conversión nativa y papel de la IA"
+      }
     },
     "en": {
       "title": "Alex Kidd makes the leap to Amstrad GX4000",
       "summary": "Overange completes a native Z80 adaptation of the Master System classic with AI-assisted development.",
       "body": [
-        "Indie Retro News reports that Alex Kidd GX has reached all 17 levels of the original, using the Sonic GX engine and native code suited to the constraints of the CPC Plus and GX4000.",
-        "The project combines AI-assisted tools, native programming and testing on emulators and real hardware, making it an interesting case in the evolution of 8-bit ports."
-      ]
-    }
+        "Overange has published an experimental conversion of Alex Kidd in Miracle World for the Amstrad GX4000 and CPC Plus family. The creator describes it as an independent, non-commercial project with no official Sega affiliation. Its itch.io listing confirms that it was released on December 21, 2026.",
+        "One major attraction is the adaptation of all seventeen levels of the original adventure. It builds on the Sonic GX engine by NoRecess464 and the Condense team and uses Z80 assembly. Although Master System and GX4000 belong to the same 8-bit generation and share a processor family, their graphics, sprites, memory organisation and audio are not interchangeable.",
+        "The developer declares that Claude helped with programming and debugging alongside other AI tools. Tasks included enemy behaviours, pause screens, shops and presentation sequences, as well as resource-conversion tools. The project page clarifies that graphics and sound are converted from the original rather than newly generated, and that many graphics needed manual redrawing.",
+        "Indie Retro News describes testing through WinAPE and real GX4000 hardware with cartridge-based tools. Combining both can uncover compatibility problems that a single emulator may miss. The distributed file is a 512 kB CPR, not a Master System build or an edition for a classic CPC without Plus hardware.",
+        "Our editorial interest lies in the division of labour between the existing engine, human direction and tools that accelerate programming. Commercial or official conversions have further obligations concerning resources and licences; Overange explicitly identifies this as a fan project. We have not conducted our own tests or assessed every level’s fidelity."
+      ],
+      "subheadings": {
+        "2": "Native conversion and the role of AI"
+      }
+    },
+    "related_sources": [
+      {
+        "name": "Overange · project page",
+        "url": "https://overange.itch.io/alex-kidd-gx"
+      }
+    ],
+    "ai_assisted": true,
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "sonic-r-playstation",
@@ -383,22 +556,42 @@
     "status": "published",
     "es": {
       "title": "Dos proyectos homebrew llevan Sonic R a PlayStation",
-      "summary": "La escena de desarrollo aficionado sigue explorando los límites de las consolas de 32 bits.",
+      "summary": "Dos conversiones independientes llevan el juego de carreras de Saturn a PS1, con resultados y enfoques de desarrollo diferentes.",
       "body": [
-        "Retro Game Wire informa de dos proyectos independientes que adaptan Sonic R, el singular juego de carreras de Sega Saturn, a la primera PlayStation.",
-        "Más allá de la nostalgia, el interés técnico reside en cómo dos equipos diferentes afrontan una adaptación entre arquitecturas de la misma generación. Consulta la fuente para conocer los avances concretos de cada proyecto."
+        "Retro Game Wire recogió el 21 de diciembre la aparición de dos conversiones de aficionados de Sonic R para PlayStation. El original debutó en Sega Saturn en la segunda mitad de los noventa, cuando las dos compañías competían por el mercado de 32 bits. Que ahora exista una adaptación para la consola rival es una curiosidad histórica y un reto de ingeniería.",
+        "PSX Homebrew Games explica que uno de los desarrollos, realizado por Pinheiro, se apoya en el trabajo de jnmartin84 para reconstruir y recompilar en C la versión de PC. La adaptación comenzó a mediados de noviembre empleando psyqo, un entorno orientado al desarrollo para PlayStation. El reportaje destaca la conservación de cinco circuitos, diez personajes, los modos de juego y guardado, y cinco idiomas.",
+        "La misma fuente describe una ejecución a 320 × 240 y hasta 30 imágenes por segundo, con momentos de menor fluidez. Son observaciones de ese medio, no mediciones de ZX Port Factory. Tampoco equivalen a afirmar que cualquier revisión de consola, emulador o modo funcione de manera idéntica.",
+        "El segundo proyecto inició su recorrido por fechas similares, pero su autor anunció el 13 de diciembre que no continuaría, al existir alternativas más avanzadas. La publicación atribuye asistencia de IA a ambos desarrollos, con resultados distintos. Ese contraste muestra la importancia de una base técnica sólida, de escoger las herramientas adecuadas y de probar la adaptación completa.",
+        "Una comparación seria entre Saturn y PlayStation tendría que observar no solo apariencia y resolución, sino también estabilidad de la tasa de imágenes, respuesta del mando, transparencias, tiempos de carga y comportamiento de las partidas guardadas. Seguiremos las revisiones públicas sin presentar estas conversiones independientes como una edición autorizada por Sega."
       ],
-      "seo_title": "Sonic R para PlayStation: dos ports"
+      "seo_title": "Sonic R para PlayStation: dos ports",
+      "subheadings": {
+        "2": "Dos enfoques y resultados diferentes"
+      }
     },
     "en": {
       "title": "Two homebrew projects bring Sonic R to PlayStation",
-      "summary": "The enthusiast development scene continues to explore the limits of 32-bit consoles.",
+      "summary": "Two independent homebrew ports bring the Saturn racer to PS1 with different development approaches and results.",
       "body": [
-        "Retro Game Wire reports on two independent projects adapting Sonic R, Sega Saturn's unusual racing game, to the original PlayStation.",
-        "Beyond nostalgia, the technical appeal is seeing how different teams approach a port between two architectures of the same generation. Consult the source for specific progress on each project."
+        "Retro Game Wire reported two fan conversions of Sonic R for PlayStation on December 21. The original debuted on Sega Saturn in the latter half of the 1990s, when the two companies competed in the 32-bit console market. A conversion for the former rival system is both a historical curiosity and an engineering challenge.",
+        "PSX Homebrew Games explains that Pinheiro’s project builds on jnmartin84’s reconstruction and C recompilation of the PC edition. The adaptation began in mid-November using psyqo, an environment intended for PlayStation development. The report lists five tracks, ten characters, game modes and saving, and five languages.",
+        "The same report describes a 320 × 240 image and up to 30 frames per second with occasional drops. These are observations by that outlet, not measurements conducted by ZX Port Factory. They do not establish identical behaviour across every console revision, emulator or mode.",
+        "The second project began around the same time, but the author announced on December 13 that development would cease because more advanced alternatives existed. The report attributes AI assistance to both projects, with different outcomes. That contrast underlines the importance of a sound technical foundation, appropriate tools and testing the entire adaptation.",
+        "A meaningful comparison between Saturn and PlayStation would look beyond appearance and resolution to frame pacing, controller response, transparency, loading times and saved-game behaviour. We will follow public revisions without presenting either independent conversion as an official Sega release."
       ],
-      "seo_title": "Sonic R on PlayStation: two homebrew ports"
-    }
+      "seo_title": "Sonic R on PlayStation: two homebrew ports",
+      "subheadings": {
+        "2": "Two approaches, different results"
+      }
+    },
+    "ai_assisted": true,
+    "related_sources": [
+      {
+        "name": "PSX Homebrew Games · original report",
+        "url": "https://www.psxhomebrewgames.com/2026/12/two-sonic-r-ports-for-ps1-two-very.html"
+      }
+    ],
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "fluxdrive-amiga",
@@ -411,23 +604,45 @@
     "status": "published",
     "es": {
       "title": "FluxDrive explora una nueva disquetera para Amiga 500",
-      "summary": "Un ESP32-S3 es la base del emulador de disquetera de Dimitri Hilverda.",
+      "summary": "El emulador de disquetera ESP32-S3 añade escritura en DF1, un panel OLED y una revisión que permite conservar la unidad original.",
       "body": [
-        "El proyecto FluxDrive, de Dimitri Hilverda, utiliza un único microcontrolador ESP32-S3 para emular la unidad de disquete del Amiga 500. Según la actualización recogida por Retro Game Wire, trabaja con imágenes ADF y genera el flujo de datos necesario para la interfaz original.",
-        "La actualización añade funciones de escritura y opciones de control mediante un panel y una interfaz web. Nos interesa especialmente su evolución en máquinas reales: todavía conviene consultar el estado del proyecto antes de plantearse sustituir una disquetera."
+        "El tercer diario de desarrollo de FluxDrive, publicado el 18 de diciembre por Dimitri Hilverda, documenta nuevos progresos de este emulador de disquetera para Amiga 500. Retro Game Wire y amiga-news.de han cubierto la actualización. El proyecto se basa en un único ESP32-S3 y se conecta a la interfaz que utilizaba la unidad interna del ordenador.",
+        "A diferencia de almacenar una colección de imágenes en un dispositivo externo y acceder a ellas mediante software específico, FluxDrive presenta al Amiga una unidad equivalente a una disquetera. Conserva la imagen ADF en memoria y emite la señal de datos codificada en MFM que espera el controlador. Las imágenes pueden llegar desde una memoria USB o mediante una biblioteca conectada por Wi-Fi.",
+        "La principal novedad de la tercera fase es la escritura en DF1. Hilverda describe una prueba con el disquete secundario de Pinball Dreams: las puntuaciones pueden conservarse al volver a guardar los cambios en el archivo ADF. El autor precisa que la escritura necesita la señal del motor correspondiente; sin ella, DF1 permanece protegido contra escritura.",
+        "Una placa de revisión B está instalada en el A500 del desarrollador. En el denominado modo 4, FluxDrive sustituye lógicamente a DF0 para arrancar y la unidad original se mantiene accesible como DF1. Otra placa anterior ha funcionado junto a la disquetera de un A3000. No obstante, la siguiente revisión B2 solo estaba diseñada, no fabricada, en el momento del último diario.",
+        "También evoluciona la interfaz de uso: se ha incorporado una pantalla OLED con menú, mando giratorio y botones, y una aplicación web centraliza las unidades y la biblioteca de discos. El manual y los diarios permiten comprobar qué funciones se han probado. Para preservar discos personales, valorar sustituciones de hardware o planificar un montaje, recomendamos revisar la revisión exacta y conservar copias de seguridad de las imágenes antes de probar escrituras."
       ],
-      "seo_title": "FluxDrive: disquetera para Amiga 500"
+      "seo_title": "FluxDrive: disquetera para Amiga 500",
+      "subheadings": {
+        "2": "Escritura de discos y revisiones de hardware"
+      }
     },
     "en": {
       "title": "FluxDrive explores a new floppy drive for the Amiga 500",
-      "summary": "An ESP32-S3 powers Dimitri Hilverda's floppy-drive emulator.",
+      "summary": "The ESP32-S3 floppy emulator adds DF1 write support, an OLED panel and a board revision that retains the original drive.",
       "body": [
-        "Dimitri Hilverda's FluxDrive project uses a single ESP32-S3 microcontroller to emulate the Amiga 500's floppy drive. According to the update reported by Retro Game Wire, it handles ADF disk images and generates the data stream for the original interface.",
-        "The update adds writing features and control options through a front panel and web interface. Its development on real hardware is worth watching; check the current project status before considering a drive replacement."
+        "The third FluxDrive development log, published by Dimitri Hilverda on December 18, documents new progress on this Amiga 500 floppy-drive emulator. Retro Game Wire and amiga-news.de have covered the update. The design uses a single ESP32-S3 and connects to the interface originally used by the internal floppy drive.",
+        "Rather than merely storing a collection of images on an external device and accessing them with dedicated software, FluxDrive presents a drive-like interface to the Amiga. It keeps an ADF image in memory and generates the MFM-encoded data expected by the controller. Images can arrive from a USB stick or a Wi-Fi-connected library.",
+        "The main addition in part three is writing to DF1. Hilverda describes testing the secondary Pinball Dreams disk, with scores retained when changes are saved back into its ADF file. The developer specifies that write support requires the relevant motor signal; without it, DF1 remains write-protected.",
+        "A revision B board is installed in the developer’s A500. In mode 4, FluxDrive acts logically as the boot drive DF0 while retaining access to the original drive as DF1. An earlier board also worked next to the drive in an A3000. The proposed B2 board, however, was designed but not yet manufactured at the time of the log.",
+        "The interface is evolving too: an OLED menu, rotary control and buttons accompany a web app that centralises the drives and disk library. The project manual and logs distinguish tested features. For preservation or a planned hardware installation, consult the specific board revision and retain backups of disk images before experimenting with write support."
       ],
       "seo_title": "FluxDrive: Amiga 500 floppy emulator",
-      "seo_description": "FluxDrive uses an ESP32-S3 to emulate the Amiga 500 floppy drive, handle ADF images and add writing and control options."
-    }
+      "subheadings": {
+        "2": "Disk writing and board revisions"
+      }
+    },
+    "related_sources": [
+      {
+        "name": "Dimitri Hilverda · build log part 3",
+        "url": "https://retroshop.hilverda.eu/en/project/fluxdrive-build-log-part-3-a-df1-that-keeps-its-scores-a-front-panel-rev-b-and-mode-4"
+      },
+      {
+        "name": "amiga-news.de · FluxDrive",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00134-EN.html"
+      }
+    ],
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "space-pizza-next",
@@ -440,22 +655,39 @@
     "status": "published",
     "es": {
       "title": "Space Pizza llega al ZX Spectrum Next",
-      "summary": "Un nuevo lanzamiento arcade para la escena homebrew del Next.",
+      "summary": "Atomic Windmill publica una aventura de pilotaje con 40 niveles, dos dificultades y clasificación en línea para Spectrum Next de 1 MB.",
       "body": [
-        "Retro Game Wire recoge el lanzamiento de Space Pizza para ZX Spectrum Next, una plataforma que continúa recibiendo juegos de nueva creación.",
-        "La comunidad del Next es un magnífico ejemplo de cómo una tradición informática puede mantenerse viva a través de hardware moderno, nuevos desarrollos y una escena de creadores independiente."
+        "Atomic Windmill ha publicado Space Pizza, un arcade para ZX Spectrum Next con una premisa poco habitual: atravesar un complejo oculto en un asteroide y entregar pizzas a sus trabajadores. En lugar de limitarse a recorrer el espacio, el piloto debe navegar por corredores estrechos, obstáculos móviles y mecanismos que comunican distintas zonas.",
+        "El juego propone cuarenta niveles, con una batalla al final de la campaña. Una entrega consiste en llegar a su plataforma de destino y realizar un aterrizaje preciso. La puntuación depende, entre otras cosas, del estado del escudo y de la calidad del aterrizaje. Esta combinación hace que llegar rápidamente no siempre sea lo más eficaz: arriesgar la carga o chocar perjudica el resultado.",
+        "Según la web oficial, hay modalidades Normal y Expert, con diferentes exigencias de pilotaje, y Time Attack permite comparar los tiempos de treinta y nueve niveles. Las clasificaciones en línea separan los modos de dificultad y permiten sincronizar resultados obtenidos sin conexión. Es un planteamiento que acerca el clásico reto de puntuación de los salones recreativos a una comunidad conectada.",
+        "El requisito publicado es un ZX Spectrum Next con 1 MB de RAM y compatibilidad con KS1, KS2 y KS3. Gary Pinkett desarrolló código, gráficos, niveles y manual utilizando herramientas propias para preparar recursos, y acredita el uso de NextBuild Studio. El autor destaca que CSpect fue su emulador de desarrollo, aunque no da por comprobados todos los equipos compatibles.",
+        "La versión completa se distribuye comercialmente y existe una demo oficial. Para los usuarios del Spectrum original es importante aclarar que este título emplea un Next y su conjunto ampliado de recursos. La publicación evidencia cómo el ordenador moderno puede sostener una escena de nuevos juegos con herramientas, música y artistas propios sin depender exclusivamente de conversiones clásicas."
       ],
-      "seo_description": "Space Pizza es un nuevo juego arcade para ZX Spectrum Next. Descubre el lanzamiento y la actualidad de la escena homebrew del Next."
+      "subheadings": {
+        "2": "Pilotaje, puntuación y plataforma"
+      }
     },
     "en": {
       "title": "Space Pizza arrives on ZX Spectrum Next",
-      "summary": "A new arcade release for the Next homebrew scene.",
+      "summary": "Atomic Windmill releases a flight challenge with 40 levels, two difficulties and online leaderboards for the 1 MB Spectrum Next.",
       "body": [
-        "Retro Game Wire reports the release of Space Pizza for ZX Spectrum Next, a platform that continues to receive newly developed games.",
-        "The Next community is a great example of how a computing tradition can remain alive through modern hardware, new development and independent creators."
+        "Atomic Windmill has released Space Pizza, a ZX Spectrum Next arcade game with an unusual premise: traverse a hidden complex inside an asteroid and deliver pizzas to its workers. Instead of simply travelling through space, the pilot must navigate tight passages, moving obstacles and mechanisms that connect different areas.",
+        "The campaign contains forty levels, including a final encounter. Deliveries require reaching a landing platform and touching down accurately. Scoring depends in part on shield condition and landing precision. As a result, simply going faster is not always optimal: risking cargo or colliding can reduce the score.",
+        "According to the official website, Normal and Expert modes offer different flying demands, while Time Attack tracks times for thirty-nine levels. Online leaderboards separate the difficulty modes and allow results achieved offline to be synced later. It brings the arcade tradition of score-chasing into a connected community.",
+        "The published requirement is a ZX Spectrum Next with 1 MB of RAM and support for KS1, KS2 and KS3. Gary Pinkett created code, graphics, levels and manual using his own resource-building tools and credits NextBuild Studio. The author identifies CSpect as the development emulator, without establishing compatibility with every clone.",
+        "The full edition is sold commercially and an official demo is available. Owners of original Spectrums should know that this is a Next title using the modern system’s expanded resources. It illustrates how a current machine can sustain its own new games, tools, musicians and artists rather than depend entirely on ports of older releases."
       ],
-      "seo_description": "Space Pizza is a new arcade game for ZX Spectrum Next. Discover the release and the latest from the Next homebrew development scene."
-    }
+      "subheadings": {
+        "2": "Piloting, scoring and platform"
+      }
+    },
+    "related_sources": [
+      {
+        "name": "Space Pizza · official site",
+        "url": "https://spacepizza.co.uk/"
+      }
+    ],
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "radical-radial-arcade",
@@ -468,21 +700,44 @@
     "status": "published",
     "es": {
       "title": "Radical Radial regresa desde los salones recreativos",
-      "summary": "El título de Nichibutsu de 1982 recibe una edición actualizada en Arcade Archives.",
+      "summary": "Hamster recupera el juego de acción de Nichibutsu con una nueva edición de Arcade Archives 2 para sistemas actuales.",
       "body": [
-        "Según Retro Game Wire, Hamster ha publicado una edición de Radical Radial para PlayStation 5 y Nintendo Switch 2 dentro de Arcade Archives. El juego original de Nichibutsu apareció en 1982.",
-        "La reedición continúa un esfuerzo de preservación comercial que vuelve a poner en circulación clásicos de recreativa en consolas actuales. La fuente original recoge los detalles del lanzamiento."
+        "Arcade Archives 2 vuelve a poner en circulación Radical Radial, un juego de Nichibutsu protagonizado por un singular vehículo con forma de rueda. Hamster anunció esta nueva edición el 17 de diciembre de 2026. La prensa recogió el lanzamiento días después para consolas de nueva generación, entre ellas PlayStation 5 y Nintendo Switch 2.",
+        "Hay una discrepancia histórica que merece aclaración: la cobertura de Time Extension y Retro Game Wire menciona 1982, mientras que la ficha oficial de Hamster cataloga el estreno original como 1983. Utilizamos el dato del editor en la descripción histórica, sin dar por resuelta la diferencia entre registros y fuentes. La edición anterior estaba disponible en Switch y PS4 desde mayo de 2020.",
+        "El concepto del juego combina desplazamiento vertical, conducción y disparos. Al controlar el vehículo debemos alterar la velocidad, saltar obstáculos y atacar enemigos que aparecen en la carretera. Esta mezcla muestra la experimentación de los primeros ochenta con reglas sencillas capaces de ofrecer partidas breves y exigentes.",
+        "La ficha oficial incluye un nuevo modo Time Attack, que mide el tiempo necesario para terminar, junto a los modos original, de puntuación y Caravan. También recoge ajustes de controles y pantalla, guardado y rebobinado. Hamster aclara que el soporte VRR aún se encuentra en desarrollo. La potencia de las plataformas actuales no prueba por sí sola mejoras en emulación o latencia; eso requeriría comparar las versiones en igualdad de condiciones.",
+        "El papel de Arcade Archives es facilitar el acceso oficial a parte de una historia de los videojuegos que no siempre se conserva en las máquinas domésticas. Para los aficionados interesados en preservar la sensación del mueble original, importarían también los modos de pantalla, los controles y las tablas de puntuaciones. Consulta el catálogo de Hamster para confirmar disponibilidad y plataformas en tu región."
       ],
-      "seo_title": "Radical Radial vuelve en Arcade Archives"
+      "seo_title": "Radical Radial vuelve en Arcade Archives",
+      "subheadings": {
+        "2": "Una reedición y su contexto histórico"
+      }
     },
     "en": {
-      "title": "Radical Radial returns from the arcade",
-      "summary": "Nichibutsu's 1982 coin-op receives an updated Arcade Archives release.",
+      "title": "Radical Radial returns from the arcades",
+      "summary": "Hamster revives Nichibutsu’s action shooter in a new Arcade Archives 2 edition for modern systems.",
       "body": [
-        "Retro Game Wire reports that Hamster has released Radical Radial for PlayStation 5 and Nintendo Switch 2 as part of Arcade Archives. Nichibutsu's original coin-op dates from 1982.",
-        "The rerelease continues a commercial preservation effort that brings arcade classics back to modern consoles. The original source has the details of the release."
-      ]
-    }
+        "Arcade Archives 2 brings Radical Radial back into circulation, a Nichibutsu game starring an unusual tyre-shaped vehicle. Hamster announced the new edition on December 17, 2026. Specialist coverage followed a few days later, highlighting newer consoles including PlayStation 5 and Nintendo Switch 2.",
+        "One historical discrepancy deserves clarification: Time Extension and Retro Game Wire refer to 1982, while Hamster’s official listing gives 1983 as the original release year. We use the publisher’s date for the historical description without claiming to have resolved the disagreement between records. The earlier edition appeared on Switch and PS4 in May 2020.",
+        "The concept merges vertical scrolling, driving and shooting. Players change speed, jump over hazards and attack enemies on the road. It illustrates early-eighties experimentation with straightforward rules that can produce short but demanding sessions.",
+        "The official listing describes a new Time Attack mode, measuring completion time, alongside original, high-score and Caravan modes. It also lists controls and display settings, saves and rewind. Hamster notes that VRR support is still in development. Modern platform performance does not itself establish improved emulation or latency; that would require controlled comparisons.",
+        "Arcade Archives provides an official way to access a portion of gaming history that is not always preserved in home releases. For enthusiasts seeking the original cabinet experience, screen modes, control options and leaderboards are also relevant. Consult Hamster’s catalogue for regional availability and supported systems."
+      ],
+      "subheadings": {
+        "2": "A reissue and its historical context"
+      }
+    },
+    "related_sources": [
+      {
+        "name": "HAMSTER · official game catalogue",
+        "url": "https://www.arcadearchives.com/en/title/aca-115/"
+      },
+      {
+        "name": "Time Extension · Arcade Archives 2 coverage",
+        "url": "https://www.timeextension.com/news/2026/12/nichibutsus-1982-arcade-release-radical-radial-gets-the-ps5-update-it-sorely-needs"
+      }
+    ],
+    "modified_at": "2026-12-24"
   },
   {
     "slug": "guardirock-spectrum",
@@ -495,19 +750,39 @@
     "status": "published",
     "es": {
       "title": "GuardiRock renueva clásicos de ZX Spectrum",
-      "summary": "Green Beret y Rygar reciben mejoras audiovisuales en ediciones 128K Deluxe.",
+      "summary": "GuardiRock presenta ediciones 128K Deluxe de Green Beret y Rygar, Out Ran y nuevas propuestas desarrolladas con ayuda de IA.",
       "body": [
-        "El Mundo del Spectrum informa de nuevas adaptaciones y ediciones mejoradas de GuardiRock. Green Beret 128K Deluxe incorpora música AY y cambios visuales manteniendo la base original del juego.",
-        "Rygar 128K Deluxe también renueva sprites, animaciones, color y sonido. El proyecto muestra el potencial de revisitar conversiones clásicas y sacar partido a las posibilidades de los modelos de 128K."
-      ]
+        "La actividad de GuardiRock Software vuelve a situar las conversiones de recreativas en el centro de la actualidad de ZX Spectrum. El Mundo del Spectrum ha recogido varias iniciativas del desarrollador, entre ellas ediciones con mejoras de juegos conocidos, nuevas adaptaciones para 48K y 128K y una interpretación de un proyecto español que nunca llegó al mercado.",
+        "Green Beret 128K Deluxe parte de la adaptación clásica de Jonathan Smith y conserva el motor y sus cuatro fases. El trabajo se orienta hacia la presentación y el audio: añade acompañamiento mediante el AY, nuevas secuencias, cambios cromáticos y una modalidad con créditos que recuerda al funcionamiento de las recreativas. Es una forma de ampliar la experiencia original sin rehacer necesariamente toda su lógica.",
+        "Rygar 128K Deluxe toma una vía parecida, aunque modifica más elementos de la presentación y de la estructura de fases. El reportaje destaca nuevas animaciones y variedad de colores, música AY, créditos de continuación y trece niveles después de eliminar repeticiones. Es importante diferenciar una restauración o mejora de la conversión existente de la reproducción exacta del programa de la recreativa.",
+        "El catálogo también incluye Out Ran, una interpretación del juego de conducción con rutas alternativas y diferentes finales; Choo Choo Rocket, un puzle disponible en 48K y 128K con cien desafíos nuevos; y Zero Degrees Kelvin, inspirado en un proyecto no publicado de Topo Soft. Este último no recupera código perdido: imagina un nuevo juego a partir de aquella idea histórica.",
+        "El creador declara que utiliza IA como herramienta de desarrollo, junto con su propia dirección creativa, diseño y pruebas. Resulta relevante para nuestra revista observar cómo se aprovechan los recursos adicionales de los 128K sin abandonar los ordenadores clásicos, y qué parte de las mejoras cambia realmente la experiencia. Los proyectos son accesibles desde el perfil original de GuardiRock; no hemos comprobado cada versión ni su funcionamiento en todas las variantes de Spectrum."
+      ],
+      "subheadings": {
+        "2": "Distintos caminos para volver a los clásicos"
+      }
     },
     "en": {
       "title": "GuardiRock revisits ZX Spectrum classics",
-      "summary": "Green Beret and Rygar receive audiovisual improvements in 128K Deluxe releases.",
+      "summary": "GuardiRock presents Green Beret and Rygar 128K Deluxe editions, Out Ran and new projects built with disclosed AI assistance.",
       "body": [
-        "El Mundo del Spectrum reports on new adaptations and enhanced editions by GuardiRock. Green Beret 128K Deluxe adds AY music and visual changes while retaining the original game foundation.",
-        "Rygar 128K Deluxe also updates its sprites, animations, colour and sound. These projects showcase the potential of revisiting classic conversions and taking advantage of the 128K machines."
-      ]
-    }
+        "GuardiRock Software’s activity puts arcade conversions back at the heart of ZX Spectrum news. El Mundo del Spectrum covered several initiatives by the developer, including enhanced editions of familiar games, new 48K and 128K adaptations and an interpretation of a Spanish project that never reached the market.",
+        "Green Beret 128K Deluxe builds on Jonathan Smith’s classic adaptation and retains its engine and four stages. Its work focuses on presentation and audio, adding AY accompaniment, new sequences, colour changes and a credit-based mode reminiscent of an arcade cabinet. This extends the original experience without necessarily rebuilding the game logic.",
+        "Rygar 128K Deluxe takes a similar route but changes more of the presentation and stage structure. The report highlights new animations, more varied colours, AY music, credits for continuing and thirteen stages after repeated ones were removed. Improving an existing conversion is not the same as reproducing the original cabinet program.",
+        "The catalogue also contains Out Ran, a driving-game interpretation with alternate routes and endings; Choo Choo Rocket, a 48K and 128K puzzle game featuring one hundred new challenges; and Zero Degrees Kelvin, inspired by an unreleased Topo Soft project. The latter is not recovered lost code: it imagines a new game from an historical idea.",
+        "The creator discloses AI as a development tool alongside human creative direction, design and testing. Our editorial interest is in how extra 128K resources can revitalise old titles without abandoning the original computers, and which enhancements genuinely change the experience. Projects are accessible through GuardiRock’s creator profile; we have not tested every release or Spectrum variant."
+      ],
+      "subheadings": {
+        "2": "Different ways of revisiting classics"
+      }
+    },
+    "related_sources": [
+      {
+        "name": "GuardiRock · official creator profile",
+        "url": "https://elguardi.itch.io/"
+      }
+    ],
+    "ai_assisted": true,
+    "modified_at": "2026-12-24"
   }
 ]

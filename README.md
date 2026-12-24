@@ -45,3 +45,16 @@ The 2026 editorial redesign uses original print-era styling, Barlow Condensed he
 
 ## SEO and OpenSEO
 See [SEO.md](SEO.md) for the bilingual project scope, official OpenSEO/Hermes connection process, seed keyword hypotheses and Search Console setup. The free `python3 tools/seo_audit.py` check validates generated SEO metadata and sitemap via GitHub Actions. This local audit is not an OpenSEO API report. Remote metric requests, rank tracking and paid research require a configured account and budget approval; no secrets are committed.
+
+### Long-form editorial standard (24 December 2026)
+
+A news card remains a compact abstract; its linked article should normally aim for 250–400 words
+in Spanish (and a complete equivalent in English), or longer when primary sources justify it.
+This is a target, not a requirement to add padding. Explain the release, hardware requirements,
+verified features, historical/technical context and current development status; distinguish reported
+claims from editorial analysis and real tests. Include original links and further sources where useful.
+Use short descriptive subheadings, and do not invent facts to meet the word count. The RSS collector
+still produces review-only candidates; this writing standard applies to editorial review, not automatic publication.
+
+Workbench (Jens Kutílek / Workbench Project Authors, SIL OFL 1.1) is hosted locally for headings,
+navigation and metadata. The proportional IBM Plex Sans remains the article reading face.
