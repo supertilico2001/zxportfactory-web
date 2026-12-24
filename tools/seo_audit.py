@@ -104,7 +104,9 @@ def audit():
             news_count+=1
             require(d.meta.get("og:type")==["article"],"article-og",label,"Article open graph type")
             article=[node for node in graph if node.get("@type")=="NewsArticle"]
-            require(len(article)==1 and bool(article[0].get("citation","").startswith("https://")),"news-schema",label,"NewsArticle with credited source URL")
+            citations=article[0].get("citation",[]) if len(article)==1 else []
+            if isinstance(citations,str):citations=[citations]
+            require(len(article)==1 and bool(citations) and all(isinstance(c,str) and c.startswith("https://") for c in citations),"news-schema",label,"NewsArticle with credited source URLs")
     for title,paths in title_pages.items():
         if len(paths)>1:issue("error","duplicate-title",", ".join(paths),title)
     for desc,paths in descriptions.items():

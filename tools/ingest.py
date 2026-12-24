@@ -48,12 +48,16 @@ def canonical(url):
     return urllib.parse.urlunsplit((u.scheme.lower(),u.netloc.lower(),u.path.rstrip('/'),urllib.parse.urlencode(q),''))
 def collect(sources,published):
     seen={canonical(a['url']) for a in published}
-    now=datetime.now(timezone.utc).isoformat();result=[];errors=[]
+    seen.update(canonical(q['url']) for a in published for q in a.get('related_sources',[]))
+    now=datetime.now(timezone.utc).isoformat();result=[];errors=[];manual=[]
     for src in sources:
-        endpoints=[src['feed']]
+        if src.get('mode')=='manual' or not src.get('feed'):
+            manual.append({'source':src['name'],'url':src['homepage'],'status':'manual_review'})
+            continue
         try:
             try:rows=list(parse(fetch(src['feed'])))
             except Exception:
+                if 'forumids=' in src['feed']:raise
                 parser=FeedLinks();parser.feed(fetch(src['homepage']).decode('utf-8','replace'))
                 urls=[urllib.parse.urljoin(src['homepage'],x) for x in parser.urls]
                 if not urls:raise
@@ -64,11 +68,11 @@ def collect(sources,published):
                 seen.add(url)
                 result.append({**item,'id':hashlib.sha256(url.encode()).hexdigest()[:16],'source':src['name'],'language':src['lang'],'discovered_at':now,'status':'needs_review'})
         except Exception as e:errors.append({'source':src['name'],'error':str(e)[:250]})
-    return {'generated_at':now,'mode':'review_only','candidates':result,'errors':errors}
+    return {'generated_at':now,'mode':'review_only','candidates':result,'errors':errors,'manual_sources':manual}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--output',default='editorial/inbox.json');args=p.parse_args()
     s=json.loads((ROOT/'content/sources.json').read_text());a=json.loads((ROOT/'content/news.json').read_text())
     out=collect(s,a);path=Path(args.output);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(out,ensure_ascii=False,indent=2))
-    print(f"{len(out['candidates'])} candidates; {len(out['errors'])} source errors. Nothing published.")
+    print(f"{len(out['candidates'])} candidates; {len(out['errors'])} source errors; {len(out['manual_sources'])} manual sources. Nothing published.")
     for err in out['errors']:print(err['source']+': '+err['error'],file=sys.stderr)
 if __name__=='__main__':main()

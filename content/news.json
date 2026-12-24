@@ -1,5 +1,352 @@
 [
   {
+    "slug": "thea1200-lanzamiento-firmware",
+    "date": "2026-12-19",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "hardware",
+    "image": "amiga",
+    "source": "PLAION / Retro Games Ltd",
+    "url": "https://presse.plaion.com/WHEN-GAMING-MUSIC-AND-CREATIVITY-COLLIDED-THEA1200-LAUNCHES-TODAY",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Retro Games Ltd · firmware 1.0.5",
+        "url": "https://retrogames.biz/support/thea1200/upgrade/"
+      },
+      {
+        "name": "Retro Games Ltd · THEA1200 support",
+        "url": "https://retrogames.biz/downloads/thea1200/"
+      },
+      {
+        "name": "Generation Amiga · 19 Dec",
+        "url": "https://www.generationamiga.com/2026/12/19/thea1200-receives-new-firmware-update-with-performance-improvements/"
+      },
+      {
+        "name": "Amiga Game Selector · 3.1",
+        "url": "https://www.amigagameselector.co.uk/"
+      },
+      {
+        "name": "Retro32 · AGS A1200 Edition (14 Dec)",
+        "url": "https://www.retro32.com/blogs/articles/amiga-game-selector-for-the-a1200-is-out-now"
+      }
+    ],
+    "featured": true,
+    "es": {
+      "title": "THEA1200: el nuevo Amiga recreado ya está aquí",
+      "summary": "Retro Games Ltd recupera el formato del Amiga 1200 con teclado completo, HDMI y 25 juegos. El firmware 1.0.5 corrige problemas de lanzamiento.",
+      "body": [
+        "El 15 de diciembre llegó THEA1200, una recreación moderna de la familia Commodore Amiga. Según el anuncio oficial de PLAION, incorpora teclado de tamaño completo, cuatro puertos USB, salida HDMI a 50 o 60 Hz y 25 juegos incluidos. Su emulación abarca A500, A600, A1200 y CD32, y ofrece un entorno Workbench 3.1. No es una reedición del chip original: es una máquina de emulación con una presentación inspirada en el ordenador de Commodore.",
+        "El fabricante ya publica la actualización 1.0.5. Las notas oficiales indican mejoras de rendimiento en Proxima 3, una corrección que evita que la velocidad rápida predeterminada de CPU de Workbench baje a 7 MHz al abrir sus ajustes por primera vez, y ajustes para el uso de varias memorias USB. El soporte y las instrucciones deben consultarse en la página oficial antes de actualizar.",
+        "Amiga Game Selector (AGS) 3.1 ya anuncia una edición para THEA1200. Sin embargo, Retro32 reprodujo el 14 de diciembre una explicación de Paul Vince: el cambio dinámico de ajustes de CPU, chipset y escalado mediante uae-configuration no funcionaba como en otras ediciones, y el autor estimaba que estos ajustes se empleaban en aproximadamente una cuarta parte de los juegos incluidos. No consta en las notas de la versión 1.0.5 que se haya resuelto este problema. Por tanto, no podemos confirmar todavía que AGS Full funcione íntegramente en el dispositivo.",
+        "Para los aficionados al desarrollo, el gran interés será comprobar cómo se comportan las nuevas conversiones AGA y OCS, así como las colecciones y entornos propios. La compatibilidad de una selección de juegos no implica que todos los proyectos funcionen. Todavía no hemos realizado una prueba propia de THEA1200; seguiremos las novedades del firmware y las experiencias documentadas de la comunidad. La imagen de archivo muestra un Amiga 500 original, no el nuevo aparato."
+      ],
+      "seo_title": "THEA1200: lanzamiento y firmware 1.0.5"
+    },
+    "en": {
+      "title": "THEA1200: the new Amiga recreation is here",
+      "summary": "Retro Games Ltd revives the Amiga 1200 form factor with a full-size keyboard, HDMI and 25 games. Firmware 1.0.5 addresses launch issues.",
+      "body": [
+        "THEA1200 arrived on December 15 as a modern recreation of the Commodore Amiga family. PLAION’s official announcement describes a full-size keyboard, four USB ports, 50 or 60 Hz HDMI output and 25 included games. Its emulation covers the A500, A600, A1200 and CD32, with a Workbench 3.1 environment. This is an emulation machine presented in a classic case, not a reproduction of the original chips.",
+        "The manufacturer has already published firmware 1.0.5. Its notes identify improved Proxima 3 performance, a fix for Workbench’s default fast CPU speed dropping to 7 MHz when opening its settings for the first time, and refinements for multiple USB sticks. Check the official support page and instructions before updating.",
+        "Amiga Game Selector (AGS) 3.1 already lists a THEA1200 edition. However, Retro32 relayed an explanation from Paul Vince on December 14: dynamic CPU, chipset and scaling adjustments through uae-configuration did not work as on other builds, and the author estimated these settings were used by roughly a quarter of the included games. Firmware 1.0.5’s notes do not identify a fix for this issue. We therefore cannot confirm full AGS compatibility on the device yet.",
+        "For developers, the interesting question is how new AGA and OCS ports, custom environments and collections behave. Compatibility with selected games does not guarantee every project will work. We have not conducted our own hardware test yet; we will follow firmware developments and documented community experiences. The archive photo depicts an original Amiga 500, not the new device."
+      ],
+      "seo_title": "THEA1200: launch and firmware 1.0.5"
+    }
+  },
+  {
+    "slug": "aircorgi-multiplataforma",
+    "date": "2026-12-23",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga · Atari 8-bit · C64 · Amstrad CPC",
+    "category": "homebrew",
+    "image": "amiga",
+    "source": "CorgiMind · itch.io",
+    "url": "https://corgimind.itch.io/aircorgi",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Indie Retro News",
+        "url": "https://www.indieretronews.com/2026/12/aircorgi-fort-apocalypse-meets-airwolf.html"
+      }
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Aircorgi amplía su aventura a Amiga y Atari",
+      "summary": "El juego de rescate y combate aéreo de CorgiMind suma versiones para Amiga AGA y Atari de 8 bits a las de C64 y Amstrad CPC.",
+      "body": [
+        "El proyecto Aircorgi combina exploración lateral, vuelo de helicóptero y rescates. La ficha de su autor recoge cuatro plataformas: Commodore 64, Amstrad CPC, Atari de 8 bits y Amiga AGA. Las versiones para Amiga y Atari se incorporaron el 23 de diciembre, pocos días después del lanzamiento inicial. El desarrollador también documenta una corrección de visualización en la versión 1.0.2.",
+        "CorgiMind atribuye el diseño y las pruebas de juego a su propio trabajo y declara asistencia de Claude para el código en ensamblador, además del uso de IA en recursos gráficos, musicales y textos. Es un caso interesante para observar cómo un mismo concepto se adapta a ordenadores con arquitecturas, vídeo y sonido diferentes. La declaración de IA procede del creador; no hemos auditado su código ni probado las cuatro versiones. Consulta su ficha para confirmar requisitos y archivos de cada máquina."
+      ],
+      "seo_title": "Aircorgi llega a Amiga y Atari"
+    },
+    "en": {
+      "title": "Aircorgi expands to Amiga and Atari",
+      "summary": "CorgiMind’s airborne rescue and combat game adds Amiga AGA and Atari 8-bit releases alongside the C64 and Amstrad CPC versions.",
+      "body": [
+        "Aircorgi blends side-scrolling exploration, helicopter flight and rescues. The creator’s page lists four platforms: Commodore 64, Amstrad CPC, Atari 8-bit and Amiga AGA. Amiga and Atari builds joined the initial release on December 23, just a few days after launch. The developer also documents a display fix in version 1.0.2.",
+        "CorgiMind credits their own design and playtesting, discloses Claude assistance with assembly code and identifies AI use in graphics, music and text. It is an interesting example of adapting a single game concept to machines with different architectures, displays and sound hardware. The AI disclosure comes from the creator; we have not audited the code or tested all four builds. Check the project page for version-specific requirements and files."
+      ],
+      "seo_title": "Aircorgi arrives on Amiga and Atari"
+    }
+  },
+  {
+    "slug": "christmas-defender-amiga",
+    "date": "2026-12-23",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "homebrew",
+    "image": "amiga",
+    "source": "qupe75 · itch.io",
+    "url": "https://qupe75.itch.io/christmas-defender",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Indie Retro News",
+        "url": "https://www.indieretronews.com/2026/12/christmas-defender-defender-inspired.html"
+      }
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Christmas Defender: acción navideña para Amiga AGA",
+      "summary": "El nuevo juego de qupe75 propone 40 fases en cinco mundos y una reinterpretación festiva del género Defender para Amiga AGA.",
+      "body": [
+        "Christmas Defender es una nueva propuesta de acción lateral para Amiga. El autor describe una campaña de 40 fases distribuidas en cinco mundos, con mecánicas inspiradas en Defender. Indie Retro News destacó su llegada el 23 de diciembre, justo a tiempo para Navidad.",
+        "La ficha de qupe75 especifica Amiga AGA, procesador 68020, 2 MB de Chip RAM y modo PAL. Por tanto, no debe confundirse con un juego pensado para el Amiga 500 OCS de serie. El creador también declara asistencia de IA en código y gráficos. Recomendamos comprobar la versión y los requisitos de la ficha original; no se trata de una prueba de rendimiento realizada por nuestra revista."
+      ],
+      "seo_title": "Christmas Defender para Amiga AGA"
+    },
+    "en": {
+      "title": "Christmas Defender: festive Amiga AGA action",
+      "summary": "qupe75’s new game offers 40 stages across five worlds in a festive take on the Defender genre for Amiga AGA.",
+      "body": [
+        "Christmas Defender brings fresh side-scrolling action to the Amiga. The creator describes a 40-stage campaign across five worlds, with mechanics inspired by Defender. Indie Retro News covered the title on December 23, just in time for Christmas.",
+        "qupe75 lists Amiga AGA, a 68020 processor, 2 MB of Chip RAM and PAL as requirements, so this is not intended for a stock OCS Amiga 500. The creator also discloses AI assistance in code and graphics. Check the original project page for version and hardware requirements; we have not performed our own performance tests."
+      ],
+      "seo_title": "Christmas Defender for Amiga AGA"
+    }
+  },
+  {
+    "slug": "serena-os-amiga-beta",
+    "date": "2026-12-23",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "news",
+    "image": "amiga",
+    "source": "amiga-news.de",
+    "url": "https://www.amiga-news.de/en/news/AN-2026-12-00156-EN.html",
+    "status": "published",
+    "related_sources": [],
+    "es": {
+      "title": "Serena OS estrena su primera beta para Amiga",
+      "summary": "Dietmar Planitzer publica Serena OS 0.10.0 beta: mejoras de almacenamiento, compatibilidad con el 68060 y soporte Unicode UTF-8.",
+      "body": [
+        "La escena Amiga no solo vive de los juegos. El 23 de diciembre amiga-news.de informó de la primera beta de Serena OS, la versión 0.10.0 del sistema operativo desarrollado por Dietmar Planitzer. El proyecto busca mejorar el uso cotidiano de ordenadores Amiga mediante un entorno propio.",
+        "Entre las novedades comunicadas por el desarrollador están la revisión del controlador de disquetes, soporte para el 68060 real, Unicode UTF-8 en la consola y bibliotecas, mejoras en SerenaFS y un sistema de compilación renovado que también debería funcionar en Linux. Resulta especialmente interesante para quienes siguen creando herramientas nativas. Es una beta, no una versión final: las mejoras están documentadas por su autor y no verificadas en nuestro laboratorio."
+      ],
+      "seo_title": "Serena OS: primera beta para Amiga"
+    },
+    "en": {
+      "title": "Serena OS enters beta on Amiga",
+      "summary": "Dietmar Planitzer releases Serena OS 0.10.0 beta with storage improvements, 68060 compatibility and UTF-8 Unicode support.",
+      "body": [
+        "The Amiga scene extends beyond games. On December 23, amiga-news.de reported the first beta of Serena OS, version 0.10.0 of Dietmar Planitzer’s operating system. The project aims to improve everyday use of Amiga computers through its own system environment.",
+        "Changes reported by the developer include an overhauled floppy driver, support for real 68060 processors, UTF-8 Unicode in the console and libraries, SerenaFS improvements and a rebuilt system that should also build on Linux. It is particularly interesting for programmers developing native tools. This is a beta, not a final release: its features are documented by the developer, not tested in our own lab."
+      ],
+      "seo_title": "Serena OS: first Amiga beta"
+    }
+  },
+  {
+    "slug": "road-fighter-a500",
+    "date": "2026-12-21",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "ports",
+    "image": "amiga",
+    "source": "Modern Vintage Gamer · itch.io",
+    "url": "https://modernvintagegamer.itch.io/road-fighter-a500-edition",
+    "status": "published",
+    "related_sources": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Road Fighter: el clásico de recreativa llega al Amiga 500",
+      "summary": "Una conversión de aficionados lleva la carrera de carretera de Konami al Amiga 500 con una configuración de memoria muy habitual.",
+      "body": [
+        "Road Fighter A500 Edition recupera el concepto del arcade de Konami de 1984 en una adaptación de aficionados para Commodore Amiga. La cobertura de Indie Retro News del 21 de diciembre lo sitúa entre los nuevos ports de la escena. El proyecto tiene su propia ficha con información y archivos publicados por el creador.",
+        "Según esa ficha, la configuración prevista es 512 KB de Chip RAM más 512 KB de memoria lenta en la expansión del A500. Es una distinción importante frente a los juegos que requieren AGA o aceleradora. La prensa especializada también señala asistencia de IA en el desarrollo. No hemos realizado pruebas propias de velocidad o fidelidad al original; consultaremos las siguientes revisiones y los informes de hardware real."
+      ],
+      "seo_title": "Road Fighter llega al Amiga 500"
+    },
+    "en": {
+      "title": "Road Fighter: a classic arcade racer comes to Amiga 500",
+      "summary": "A fan port brings Konami’s classic road racing game to the Amiga 500 with a familiar memory configuration.",
+      "body": [
+        "Road Fighter A500 Edition revisits the concept of Konami’s 1984 arcade game in a fan adaptation for Commodore Amiga. Indie Retro News covered it on December 21 as one of the retro scene’s new ports. The project has its own page with information and files published by the creator.",
+        "The project page targets 512 KB of Chip RAM plus 512 KB of slow expansion RAM on the A500. That is an important distinction from games requiring AGA or an accelerator. Specialist coverage also attributes AI assistance to the development process. We have not conducted our own speed or arcade-fidelity tests; we will follow later revisions and real-hardware reports."
+      ],
+      "seo_title": "Road Fighter on Amiga 500"
+    }
+  },
+  {
+    "slug": "project-genesis-spectrum-next",
+    "date": "2026-12-21",
+    "published_at": "2026-12-24",
+    "platform": "ZX Spectrum Next",
+    "category": "homebrew",
+    "image": "spectrum",
+    "source": "Drexler Designs · itch.io",
+    "url": "https://drexlerdesigns.itch.io/project-genesis-episode-1",
+    "status": "published",
+    "related_sources": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Project Genesis: una nueva aventura para Spectrum Next",
+      "summary": "El primer episodio de Drexler Designs ofrece 12 niveles para Spectrum Next con 2 MB y combina trabajo artístico manual con asistencia de IA.",
+      "body": [
+        "Project Genesis Episode 1 es una nueva publicación para ZX Spectrum Next. La ficha del desarrollador describe una aventura de 12 niveles y fija como requisito un Next con 2 MB de RAM, sin necesidad de Raspberry Pi. No es software destinado al Spectrum 48K o 128K original.",
+        "Drexler Designs explica que la historia, gráficos y animaciones fueron realizados manualmente y declara ayuda de IA para programación y melodías AY. Esta separación de tareas permite conocer en qué parte de un proyecto se emplea cada herramienta. El autor advierte de destellos en el nivel final; conviene leer la descripción antes de jugar. No hemos probado esta versión."
+      ],
+      "seo_title": "Project Genesis para ZX Spectrum Next"
+    },
+    "en": {
+      "title": "Project Genesis: a new Spectrum Next adventure",
+      "summary": "Drexler Designs’ first episode offers 12 levels for a 2 MB Spectrum Next, combining handmade artwork with disclosed AI assistance.",
+      "body": [
+        "Project Genesis Episode 1 is a new ZX Spectrum Next release. The developer’s page describes a 12-level adventure requiring a Next with 2 MB of RAM and no Raspberry Pi. It is not software intended for the original 48K or 128K Spectrum.",
+        "Drexler Designs describes the story, graphics and animation as handmade and discloses AI assistance for programming and AY tunes. This distinction helps readers understand how different tools contribute to a project. The creator warns of flashing effects in the final level; read the description before playing. We have not tested this release."
+      ],
+      "seo_title": "Project Genesis for Spectrum Next"
+    }
+  },
+  {
+    "slug": "volt-fox-spectrum",
+    "date": "2026-12-21",
+    "published_at": "2026-12-24",
+    "platform": "ZX Spectrum 48K/128K",
+    "category": "homebrew",
+    "image": "spectrum",
+    "source": "Last Token Games · itch.io",
+    "url": "https://lasttokengames.itch.io/volt-fox-zx-spectrum-48k-128k",
+    "status": "published",
+    "related_sources": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "VOLT FOX: circuitos de carreras en Spectrum 48K y 128K",
+      "summary": "Last Token Games publica un juego de carreras con ocho circuitos para 48K, dieciséis para 128K y una demo con dos trazados.",
+      "body": [
+        "VOLT FOX apuesta por los circuitos y la conducción en el ZX Spectrum clásico. La ficha del equipo distingue las ediciones de 48K y 128K: ocho pistas en la primera, dieciséis en la segunda y dos en la demostración. Es una nueva ocasión para comparar las decisiones de diseño que permite la memoria adicional del Spectrum.",
+        "Last Token Games declara el uso de IA en código, arte, audio y documentación, con intervención del equipo en el diseño y pruebas. La información de requisitos y contenidos procede directamente de la publicación del creador. No hemos verificado tiempos de carga, rendimiento ni compatibilidad en máquinas originales."
+      ],
+      "seo_title": "VOLT FOX para ZX Spectrum 48K y 128K"
+    },
+    "en": {
+      "title": "VOLT FOX brings racing tracks to 48K and 128K Spectrum",
+      "summary": "Last Token Games publishes a racer with eight tracks for 48K, sixteen for 128K and a two-track demo.",
+      "body": [
+        "VOLT FOX centres on racing and track design on the classic ZX Spectrum. The developer’s page distinguishes the 48K and 128K editions: eight courses in the former, sixteen in the latter, and two in the demonstration. It is another opportunity to compare the creative choices enabled by the Spectrum’s extra memory.",
+        "Last Token Games discloses AI use in code, art, audio and documentation, with the team handling design and testing. Requirements and content details come directly from the creator’s publication. We have not verified loading times, performance or compatibility on original machines."
+      ],
+      "seo_title": "VOLT FOX for ZX Spectrum 48K and 128K"
+    }
+  },
+  {
+    "slug": "dare-driller-spectrum",
+    "date": "2026-12-21",
+    "published_at": "2026-12-24",
+    "platform": "ZX Spectrum",
+    "category": "homebrew",
+    "image": "spectrum",
+    "source": "ZXKerl · itch.io",
+    "url": "https://zxkerl.itch.io/dare-driller",
+    "status": "published",
+    "related_sources": [],
+    "es": {
+      "title": "Dare Driller: una aventura con una sola tecla en Spectrum",
+      "summary": "ZXKerl propone un juego en BASIC donde controlar un propulsor y recoger diamantes en Marte mediante una única tecla.",
+      "body": [
+        "La idea de Dare Driller es sencilla: un viaje marciano en el que hay que buscar diamantes y gestionar un propulsor. Su autor ZXKerl lo presenta como un juego de una sola tecla realizado en BASIC, con acciones que dependen de pulsar, mantener o soltar el control.",
+        "El interés para la escena Spectrum está en construir una mecánica completa con pocos recursos y una interfaz mínima. La ficha ofrece una versión en formato TAP. No hemos comprobado su funcionamiento en diferentes modelos ni realizado una evaluación jugable; consulta las indicaciones del creador para conocer su funcionamiento."
+      ],
+      "seo_title": "Dare Driller: juego BASIC para Spectrum"
+    },
+    "en": {
+      "title": "Dare Driller: a one-key Spectrum adventure",
+      "summary": "ZXKerl offers a BASIC game about controlling a jetpack and collecting diamonds on Mars with a single key.",
+      "body": [
+        "Dare Driller has a simple premise: a trip to Mars to search for diamonds and manage a jetpack. Creator ZXKerl describes it as a one-key BASIC game where actions depend on tapping, holding or releasing the control.",
+        "For the Spectrum scene, the appeal is building an entire mechanic around limited resources and a minimal interface. The project page offers a TAP version. We have not tested its behaviour on different models or reviewed the gameplay; see the creator’s instructions to learn how it works."
+      ],
+      "seo_title": "Dare Driller: a Spectrum BASIC game"
+    }
+  },
+  {
+    "slug": "hyper-valley-master-system",
+    "date": "2026-12-17",
+    "published_at": "2026-12-24",
+    "platform": "Sega Master System",
+    "category": "homebrew",
+    "image": "arcade",
+    "source": "BadComputer · itch.io",
+    "url": "https://badcomputer0.itch.io/hyper-valley",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/hyper-valley-is-a-new-caravan-like-shmup-for-the-sega-master-system-inspired-by-hudson-softs-final-soldier"
+      }
+    ],
+    "es": {
+      "title": "Hyper Valley: nuevo matamarcianos para Master System",
+      "summary": "BadComputer presenta un shoot ’em up de puntuación para la consola de 8 bits de Sega, con partidas cronometradas de dos y cinco minutos.",
+      "body": [
+        "Hyper Valley es una nueva propuesta de disparos para Sega Master System con formato de competición por puntuación, inspirado en los matamarcianos caravan. Su creador ofrece dos modalidades cronometradas: sesiones de dos y cinco minutos, pensadas para repetir partidas y mejorar marcas.",
+        "La ficha documenta el objetivo de ejecución a 60 Hz (NTSC). Es una aclaración relevante para quienes utilizan consolas PAL o emuladores con distintas configuraciones regionales. Time Extension también ha recogido el lanzamiento. No hemos realizado pruebas en hardware y no atribuimos compatibilidad con todos los modelos. El enlace original permite consultar las instrucciones y el material del autor."
+      ],
+      "seo_title": "Hyper Valley para Sega Master System"
+    },
+    "en": {
+      "title": "Hyper Valley: a new Master System shoot ’em up",
+      "summary": "BadComputer offers a score-focused shooter for Sega’s 8-bit console, with timed two-minute and five-minute sessions.",
+      "body": [
+        "Hyper Valley is a new Sega Master System shooter built around score competition, inspired by caravan shooters. Its creator offers two timed modes: two-minute and five-minute sessions intended for repeat runs and improving scores.",
+        "The project page identifies 60 Hz (NTSC) as its target. That matters for players using PAL consoles or emulators with different regional settings. Time Extension has also covered the release. We have not tested it on hardware or established compatibility with all models. Follow the original link for the creator’s instructions and material."
+      ],
+      "seo_title": "Hyper Valley for Sega Master System"
+    }
+  },
+  {
+    "slug": "marble-madness-2-amiga-alpha",
+    "date": "2026-12-15",
+    "published_at": "2026-12-24",
+    "platform": "Commodore Amiga",
+    "category": "ports",
+    "image": "amiga",
+    "source": "Indie Retro News",
+    "url": "https://www.indieretronews.com/2026/12/marble-madness-2-cancelled-arcade-game.html",
+    "status": "published",
+    "related_sources": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Marble Madness 2: una conversión en desarrollo para Amiga",
+      "summary": "JOTD trabaja en una adaptación del arcade cancelado de Atari. La versión mostrada es una alpha para Amiga A1200, no una edición final.",
+      "body": [
+        "El proyecto de JOTD lleva a la escena Amiga Marble Madness 2, el arcade de Atari que no llegó a una distribución comercial general. Indie Retro News informó el 15 de diciembre de una alpha de la conversión para Amiga A1200. Se trata de un proyecto en desarrollo, no de un lanzamiento terminado.",
+        "La noticia describe avances realizados con asistencia de Claude. Todavía hay aspectos técnicos pendientes, de modo que conviene separar las funciones mostradas en la alpha de las que terminarán llegando a una versión estable. La adaptación interesa por las dificultades de trasladar a otro hardware las reglas, gráficos y sonido de una recreativa. Seguiremos los avances del desarrollador sin dar por demostrada la compatibilidad hasta contar con pruebas."
+      ],
+      "seo_title": "Marble Madness 2: alpha para Amiga"
+    },
+    "en": {
+      "title": "Marble Madness 2: an Amiga port in development",
+      "summary": "JOTD is adapting Atari’s cancelled arcade game. The reported Amiga A1200 build is an alpha, not a finished release.",
+      "body": [
+        "JOTD’s project brings Marble Madness 2, Atari’s arcade game that never received a general commercial release, to the Amiga scene. Indie Retro News reported an alpha of the Amiga A1200 adaptation on December 15. This is a work in progress, not a finished launch.",
+        "The report describes development with Claude assistance. Technical work remains, so the features demonstrated in the alpha should be distinguished from those that eventually reach a stable version. The adaptation is interesting for the challenges of transferring arcade mechanics, graphics and sound to different hardware. We will follow the developer’s progress without treating compatibility as established before testing."
+      ],
+      "seo_title": "Marble Madness 2: Amiga alpha"
+    }
+  },
+  {
     "slug": "alex-kidd-gx",
     "date": "2026-12-22",
     "platform": "Amstrad GX4000 / CPC Plus",

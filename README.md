@@ -6,7 +6,7 @@ Independent bilingual magazine about retro gaming and development. Caviar Series
 GitHub Pages serves the static `docs/` directory on `main`. Spanish at root, English at `en/`. Each story has its own page, source attribution and paired language alternative. The public website uses no server-side secrets.
 
 ## Editorial workflow (initial supervision)
-- `content/sources.json`: proposed RSS feeds; the discovery job tries RSS/Atom and falls back to homepage feed discovery. Failed feeds are reported in the artifact, never silently treated as successful.
+- `content/sources.json`: RSS/Atom feeds and a manually reviewed directory of specialist sites and forums; the discovery job tries configured feeds and generally falls back to homepage feed discovery. Manual-only sources are identified separately. Failed feeds are reported in the artifact, never silently treated as successful.
 - `tools/ingest.py`: deduplicates items by normalized source URL and produces an editorial inbox. It saves only candidate titles, links, source metadata and status, not full articles.
 - GitHub Actions runs discovery every six hours and saves a review artifact. It has read-only repository permissions and cannot publish.
 - `tools/draft.py`: optional OpenAI-compatible local LLM draft helper for Wolfman/Hermes/Ollama (configure URL/model in the local environment). It cannot publish; candidates are untrusted metadata. It must not be used as evidence of reading the original article.

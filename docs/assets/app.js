@@ -11,7 +11,7 @@
     for (const card of cards) {
       const platform=normalize(card.dataset.platform || '');
       const isConsole=/playstation|sega|nintendo|xbox|game boy|neo geo|switch|console/.test(platform);
-      const match = (filter === 'all' || card.dataset.category === filter || (filter === 'console' && isConsole) || platform.includes(normalize(filter))) && normalize(card.innerText+' '+card.dataset.platform).includes(term);
+      const match = (filter === 'all' || (filter === 'ai' && card.dataset.ai === 'true') || card.dataset.category === filter || (filter === 'console' && isConsole) || platform.includes(normalize(filter))) && normalize(card.innerText+' '+card.dataset.platform).includes(term);
       card.hidden=!match; if(match) visible++;
     }
     const empty=document.querySelector('#empty-results');

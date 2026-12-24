@@ -1,5 +1,176 @@
 [
- {"name":"Indie Retro News","homepage":"https://www.indieretronews.com/","feed":"https://www.indieretronews.com/feeds/posts/default?alt=rss","lang":"en"},
- {"name":"El Mundo del Spectrum","homepage":"https://www.elmundodelspectrum.com/","feed":"https://www.elmundodelspectrum.com/feed/","lang":"es"},
- {"name":"Retro Game Wire","homepage":"https://retrogamewire.com/","feed":"https://retrogamewire.com/feed/","lang":"en"}
+  {
+    "name": "Indie Retro News",
+    "homepage": "https://www.indieretronews.com/",
+    "feed": "https://www.indieretronews.com/feeds/posts/default?alt=rss",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Noticias internacionales, juegos nuevos y conversiones.",
+    "description_en": "International news, games and ports."
+  },
+  {
+    "name": "El Mundo del Spectrum",
+    "homepage": "https://www.elmundodelspectrum.com/",
+    "feed": "https://www.elmundodelspectrum.com/feed/",
+    "lang": "es",
+    "mode": "rss",
+    "description_es": "En español: actualidad, entrevistas y cultura Spectrum.",
+    "description_en": "Spanish-language Spectrum news, interviews and culture."
+  },
+  {
+    "name": "Retro Game Wire",
+    "homepage": "https://retrogamewire.com/",
+    "feed": "https://retrogamewire.com/feed/",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Lanzamientos de juegos, consolas y microordenadores.",
+    "description_en": "Game releases, consoles and microcomputers."
+  },
+  {
+    "name": "Indie Retro News · AI",
+    "homepage": "https://www.indieretronews.com/search/label/AI",
+    "lang": "en",
+    "description_es": "Etiqueta específica de proyectos con IA; revisión editorial.",
+    "description_en": "Dedicated AI project label; editorial review.",
+    "mode": "manual"
+  },
+  {
+    "name": "English Amiga Board · Project AI Factory",
+    "homepage": "https://eab.abime.net/forumdisplay.php?f=146",
+    "lang": "en",
+    "description_es": "Foro dedicado a proyectos con IA; el acceso directo puede estar protegido. RSS candidato, pendiente de comprobar en el recolector.",
+    "description_en": "Dedicated AI project forum; direct access may be restricted. Candidate RSS feed, pending collector verification.",
+    "mode": "rss",
+    "feed": "https://eab.abime.net/external.php?forumids=146&type=RSS2"
+  },
+  {
+    "name": "Future Retro Fusion · índice de Project AI Factory",
+    "homepage": "https://www.futureretrofusion.com/frf/eab-project-ai-factory-index.html",
+    "lang": "en",
+    "description_es": "Índice alternativo de los hilos de EAB; útil si el foro limita el acceso.",
+    "description_en": "Alternative EAB thread index; useful if direct access is restricted.",
+    "mode": "manual"
+  },
+  {
+    "name": "Future Retro Fusion",
+    "homepage": "https://www.futureretrofusion.com/",
+    "lang": "en",
+    "description_es": "Desarrollo, conversiones y experimentación retro; RSS candidato.",
+    "description_en": "Development, ports and retro experimentation; candidate RSS feed.",
+    "mode": "rss",
+    "feed": "https://www.futureretrofusion.com/?x=feed%3Arss2"
+  },
+  {
+    "name": "New Retro Calendar",
+    "homepage": "https://newretrocalendar.com/",
+    "lang": "en",
+    "description_es": "Calendario multiplataforma de lanzamientos con etiquetas de IA; RSS candidato.",
+    "description_en": "Multiplatform release calendar with AI labels; candidate RSS feed.",
+    "mode": "rss",
+    "feed": "https://newretrocalendar.com/feed.xml"
+  },
+  {
+    "name": "amiga-news.de",
+    "homepage": "https://www.amiga-news.de/en/",
+    "lang": "en",
+    "description_es": "Noticias de Amiga, sistemas, hardware y software.",
+    "description_en": "Amiga news, systems, hardware and software.",
+    "mode": "manual"
+  },
+  {
+    "name": "foro.speccy.org · Programación y nuevos desarrollos",
+    "homepage": "https://foro.speccy.org/viewforum.php?f=6",
+    "lang": "es",
+    "description_es": "Foro de nuevos proyectos para Spectrum; no es una sección exclusiva de IA.",
+    "description_en": "Spectrum development forum; not an AI-only section.",
+    "mode": "manual"
+  },
+  {
+    "name": "Spectrum Computing · forums",
+    "homepage": "https://spectrumcomputing.co.uk/forums/",
+    "lang": "en",
+    "description_es": "Foro de Spectrum; acceso directo no confirmado durante esta revisión.",
+    "description_en": "Spectrum forum; direct access not confirmed during this review.",
+    "mode": "manual"
+  },
+  {
+    "name": "World of Spectrum",
+    "homepage": "https://worldofspectrum.org/",
+    "lang": "en",
+    "description_es": "Archivo y comunidad histórica de Spectrum.",
+    "description_en": "Long-running Spectrum archive and community.",
+    "mode": "manual"
+  },
+  {
+    "name": "itch.io · AI-assisted ZX Spectrum",
+    "homepage": "https://itch.io/games/ai-assisted/tag-zx-spectrum",
+    "lang": "en",
+    "description_es": "Catálogo de juegos Spectrum etiquetados con IA por sus autores; no es un foro.",
+    "description_en": "Catalogue of Spectrum games labelled AI-assisted by their creators; not a forum.",
+    "mode": "manual"
+  },
+  {
+    "name": "ZX Spectrum Next Database",
+    "homepage": "https://leonisx.itch.io/zx-spectrum-next-db/devlog/1715478/crash-live-2026-the-next-team-talks",
+    "lang": "en",
+    "description_es": "Crónica de Crash Live 2026 con referencia a la comunidad Next dedicada a IA.",
+    "description_en": "Crash Live 2026 report mentioning the Next AI community.",
+    "mode": "manual"
+  },
+  {
+    "name": "Lemon Amiga · debate sobre IA",
+    "homepage": "https://www.lemonamiga.com/forum/viewtopic.php?f=9&p=194039&t=20848",
+    "lang": "en",
+    "description_es": "Hilo de debate sobre IA y Amiga, no sección independiente.",
+    "description_en": "Discussion thread about AI and Amiga, not a separate section.",
+    "mode": "manual"
+  },
+  {
+    "name": "Lemon64 · AI & C64",
+    "homepage": "https://www.lemon64.com/forum/viewforum.php?f=27",
+    "lang": "en",
+    "description_es": "Foro especializado en IA y Commodore 64; revisión editorial.",
+    "description_en": "AI and Commodore 64 forum; editorial review.",
+    "mode": "manual"
+  },
+  {
+    "name": "Retro Games Ltd · THEA1200",
+    "homepage": "https://retrogames.biz/downloads/thea1200/",
+    "lang": "en",
+    "description_es": "Documentación oficial y nuevos firmwares del dispositivo.",
+    "description_en": "Official device documentation and firmware updates.",
+    "mode": "manual"
+  },
+  {
+    "name": "Amiga Game Selector",
+    "homepage": "https://www.amigagameselector.co.uk/",
+    "lang": "en",
+    "description_es": "Fuente del proyecto AGS para seguir compatibilidad y nuevas versiones.",
+    "description_en": "AGS project source for compatibility and new versions.",
+    "mode": "manual"
+  },
+  {
+    "name": "Time Extension",
+    "homepage": "https://www.timeextension.com/",
+    "lang": "en",
+    "description_es": "Actualidad de consolas, recreativas, preservación y nuevas producciones.",
+    "description_en": "Console, arcade, preservation and new release coverage.",
+    "mode": "manual"
+  },
+  {
+    "name": "Retro32",
+    "homepage": "https://www.retro32.com/",
+    "lang": "en",
+    "description_es": "Hardware Amiga, guías y pruebas de la comunidad.",
+    "description_en": "Amiga hardware, guides and community tests.",
+    "mode": "manual"
+  },
+  {
+    "name": "PDRoms",
+    "homepage": "https://pdroms.de/",
+    "lang": "en",
+    "description_es": "Noticias de juegos homebrew y software para consolas clásicas.",
+    "description_en": "Homebrew and classic console software news.",
+    "mode": "manual"
+  }
 ]
