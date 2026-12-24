@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a static, bilingual editorial website. Only published records are rendered."""
 from pathlib import Path
-import json, html, shutil, posixpath
+import json, html, shutil, posixpath, hashlib
 from datetime import date
 from xml.etree import ElementTree as ET
 from email.utils import formatdate
@@ -37,6 +37,9 @@ def tr(lang,es,en):return es if lang=='es' else en
 def cat(lang,key):return CATS.get(key,CATS['news'])[0 if lang=='es' else 1]
 def route(lang,r=''):return ('en/' if lang=='en' else '')+r
 def link(fromdir,target):return posixpath.relpath(target or '.',fromdir or '.')+('/' if target.endswith('/') or target=='' else '')
+def versioned_asset(fd,name):
+    version=hashlib.sha256((ROOT/'src'/name).read_bytes()).hexdigest()[:12]
+    return link(fd,'assets/'+name)+'?v='+version
 def lr(lang,fromdir,r=''):return link(fromdir,route(lang,r))
 def write(path,content):
     p=OUT/path
@@ -113,8 +116,8 @@ def page(lang,r,title,desc,body,story=None):
     schema=schema_json(lang,r,title,desc,story,share_image)
     # Public Google Search Console URL-prefix ownership tag. Keep on the root homepage.
     verification='<meta name="google-site-verification" content="O1ypfQi3pZvRfkGQRT2_fcWFxoH1zM2W9P3YWhlCb0k" />' if lang=="es" and not r else ""
-    home_style=f'<link rel="stylesheet" href="{link(fd,"assets/home.css")}">' if not r else ''
-    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#161513"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="ZX Port Factory"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{link(fd,"assets/favicon.png")}"><link rel="preload" href="{link(fd,"assets/fonts/workbench-latin.woff2")}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{link(fd,"assets/style.css")}">{home_style}<script src="{link(fd,"assets/app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
+    home_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"home.css")}">' if not r else ''
+    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#161513"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="ZX Port Factory"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{link(fd,"assets/favicon.png")}"><link rel="preload" href="{link(fd,"assets/fonts/workbench-latin.woff2")}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}<script src="{versioned_asset(fd,"app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
     write(path,doc)
 def image_src(im,fd):
     return link(fd,im['local']) if im.get('local') else im['url']
