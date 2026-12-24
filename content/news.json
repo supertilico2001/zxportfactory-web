@@ -5,7 +5,7 @@
     "published_at": "2026-12-24",
     "platform": "Commodore Amiga",
     "category": "hardware",
-    "image": "amiga",
+    "image": "amiga1200",
     "source": "PLAION / Retro Games Ltd",
     "url": "https://presse.plaion.com/WHEN-GAMING-MUSIC-AND-CREATIVITY-COLLIDED-THEA1200-LAUNCHES-TODAY",
     "status": "published",
@@ -39,7 +39,7 @@
         "El 15 de diciembre llegó THEA1200, una recreación moderna de la familia Commodore Amiga. Según el anuncio oficial de PLAION, incorpora teclado de tamaño completo, cuatro puertos USB, salida HDMI a 50 o 60 Hz y 25 juegos incluidos. Su emulación abarca A500, A600, A1200 y CD32, y ofrece un entorno Workbench 3.1. No es una reedición del chip original: es una máquina de emulación con una presentación inspirada en el ordenador de Commodore.",
         "El fabricante ya publica la actualización 1.0.5. Las notas oficiales indican mejoras de rendimiento en Proxima 3, una corrección que evita que la velocidad rápida predeterminada de CPU de Workbench baje a 7 MHz al abrir sus ajustes por primera vez, y ajustes para el uso de varias memorias USB. El soporte y las instrucciones deben consultarse en la página oficial antes de actualizar.",
         "Amiga Game Selector (AGS) 3.1 ya anuncia una edición para THEA1200. Sin embargo, Retro32 reprodujo el 14 de diciembre una explicación de Paul Vince: el cambio dinámico de ajustes de CPU, chipset y escalado mediante uae-configuration no funcionaba como en otras ediciones, y el autor estimaba que estos ajustes se empleaban en aproximadamente una cuarta parte de los juegos incluidos. No consta en las notas de la versión 1.0.5 que se haya resuelto este problema. Por tanto, no podemos confirmar todavía que AGS Full funcione íntegramente en el dispositivo.",
-        "Para los aficionados al desarrollo, el gran interés será comprobar cómo se comportan las nuevas conversiones AGA y OCS, así como las colecciones y entornos propios. La compatibilidad de una selección de juegos no implica que todos los proyectos funcionen. Todavía no hemos realizado una prueba propia de THEA1200; seguiremos las novedades del firmware y las experiencias documentadas de la comunidad. La imagen de archivo muestra un Amiga 500 original, no el nuevo aparato."
+        "Para los aficionados al desarrollo, el gran interés será comprobar cómo se comportan las nuevas conversiones AGA y OCS, así como las colecciones y entornos propios. La compatibilidad de una selección de juegos no implica que todos los proyectos funcionen. Todavía no hemos realizado una prueba propia de THEA1200; seguiremos las novedades del firmware y las experiencias documentadas de la comunidad. La imagen de archivo muestra un Amiga 1200 original, no el nuevo aparato."
       ],
       "seo_title": "THEA1200: lanzamiento y firmware 1.0.5"
     },
@@ -50,7 +50,7 @@
         "THEA1200 arrived on December 15 as a modern recreation of the Commodore Amiga family. PLAION’s official announcement describes a full-size keyboard, four USB ports, 50 or 60 Hz HDMI output and 25 included games. Its emulation covers the A500, A600, A1200 and CD32, with a Workbench 3.1 environment. This is an emulation machine presented in a classic case, not a reproduction of the original chips.",
         "The manufacturer has already published firmware 1.0.5. Its notes identify improved Proxima 3 performance, a fix for Workbench’s default fast CPU speed dropping to 7 MHz when opening its settings for the first time, and refinements for multiple USB sticks. Check the official support page and instructions before updating.",
         "Amiga Game Selector (AGS) 3.1 already lists a THEA1200 edition. However, Retro32 relayed an explanation from Paul Vince on December 14: dynamic CPU, chipset and scaling adjustments through uae-configuration did not work as on other builds, and the author estimated these settings were used by roughly a quarter of the included games. Firmware 1.0.5’s notes do not identify a fix for this issue. We therefore cannot confirm full AGS compatibility on the device yet.",
-        "For developers, the interesting question is how new AGA and OCS ports, custom environments and collections behave. Compatibility with selected games does not guarantee every project will work. We have not conducted our own hardware test yet; we will follow firmware developments and documented community experiences. The archive photo depicts an original Amiga 500, not the new device."
+        "For developers, the interesting question is how new AGA and OCS ports, custom environments and collections behave. Compatibility with selected games does not guarantee every project will work. We have not conducted our own hardware test yet; we will follow firmware developments and documented community experiences. The archive photo depicts an original Amiga 1200, not the new device."
       ],
       "seo_title": "THEA1200: launch and firmware 1.0.5"
     }
@@ -97,7 +97,7 @@
     "published_at": "2026-12-24",
     "platform": "Commodore Amiga",
     "category": "homebrew",
-    "image": "amiga",
+    "image": "amiga1200",
     "source": "qupe75 · itch.io",
     "url": "https://qupe75.itch.io/christmas-defender",
     "status": "published",
@@ -286,7 +286,7 @@
     "published_at": "2026-12-24",
     "platform": "Sega Master System",
     "category": "homebrew",
-    "image": "arcade",
+    "image": "master-system",
     "source": "BadComputer · itch.io",
     "url": "https://badcomputer0.itch.io/hyper-valley",
     "status": "published",
@@ -321,7 +321,7 @@
     "published_at": "2026-12-24",
     "platform": "Commodore Amiga",
     "category": "ports",
-    "image": "amiga",
+    "image": "amiga1200",
     "source": "Indie Retro News",
     "url": "https://www.indieretronews.com/2026/12/marble-madness-2-cancelled-arcade-game.html",
     "status": "published",

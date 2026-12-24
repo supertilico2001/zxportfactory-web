@@ -38,8 +38,8 @@
     "name": "English Amiga Board · Project AI Factory",
     "homepage": "https://eab.abime.net/forumdisplay.php?f=146",
     "lang": "en",
-    "description_es": "Foro dedicado a proyectos con IA; el acceso directo puede estar protegido. RSS candidato, pendiente de comprobar en el recolector.",
-    "description_en": "Dedicated AI project forum; direct access may be restricted. Candidate RSS feed, pending collector verification.",
+    "description_es": "Foro dedicado a proyectos con IA. RSS comprobado el 24/12/2026; acceso web directo puede estar protegido.",
+    "description_en": "Dedicated AI project forum. RSS verified on 24 Dec 2026; direct web access may be restricted.",
     "mode": "rss",
     "feed": "https://eab.abime.net/external.php?forumids=146&type=RSS2"
   },
@@ -55,8 +55,8 @@
     "name": "Future Retro Fusion",
     "homepage": "https://www.futureretrofusion.com/",
     "lang": "en",
-    "description_es": "Desarrollo, conversiones y experimentación retro; RSS candidato.",
-    "description_en": "Development, ports and retro experimentation; candidate RSS feed.",
+    "description_es": "Desarrollo, conversiones y experimentación retro.",
+    "description_en": "Development, ports and retro experimentation.",
     "mode": "rss",
     "feed": "https://www.futureretrofusion.com/?x=feed%3Arss2"
   },
@@ -64,8 +64,8 @@
     "name": "New Retro Calendar",
     "homepage": "https://newretrocalendar.com/",
     "lang": "en",
-    "description_es": "Calendario multiplataforma de lanzamientos con etiquetas de IA; RSS candidato.",
-    "description_en": "Multiplatform release calendar with AI labels; candidate RSS feed.",
+    "description_es": "Calendario multiplataforma de lanzamientos con etiquetas de IA.",
+    "description_en": "Multiplatform release calendar with AI labels.",
     "mode": "rss",
     "feed": "https://newretrocalendar.com/feed.xml"
   },
@@ -75,7 +75,8 @@
     "lang": "en",
     "description_es": "Noticias de Amiga, sistemas, hardware y software.",
     "description_en": "Amiga news, systems, hardware and software.",
-    "mode": "manual"
+    "mode": "rss",
+    "feed": "https://www.amiga-news.de/en/backends/news/rss20.xml"
   },
   {
     "name": "foro.speccy.org · Programación y nuevos desarrollos",
@@ -171,6 +172,7 @@
     "lang": "en",
     "description_es": "Noticias de juegos homebrew y software para consolas clásicas.",
     "description_en": "Homebrew and classic console software news.",
-    "mode": "manual"
+    "mode": "rss",
+    "feed": "https://pdroms.de/rss/all/"
   }
 ]

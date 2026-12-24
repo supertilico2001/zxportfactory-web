@@ -98,8 +98,8 @@ h1,h2,h3,a,p,span{overflow-wrap:break-word}
 .card:hover{transform:translateY(-3px);box-shadow:4px 7px 0 #837050}
 .card-art{aspect-ratio:16/9;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#d6c7ad;border-bottom:4px solid var(--red)}
 .card-art img{width:100%;height:100%;object-fit:contain;display:block;color:#222}
-.card-art.amstrad,.card-art.ps1{background:#dedbd2;border-color:#e2664b}
-.card-art.amiga{background:#c9b99b;border-color:#c69047}
+.card-art.amstrad,.card-art.ps1,.card-art.master-system{background:#dedbd2;border-color:#e2664b}
+.card-art.amiga,.card-art.amiga1200{background:#c9b99b;border-color:#c69047}
 .card-art.spectrum{background:#b3b0a7;border-color:#559f98}
 .card-art.arcade{background:#b9c3bd;border-color:#71aa62}
 .card-body{padding:21px;display:flex;flex-direction:column;flex:1;gap:12px}

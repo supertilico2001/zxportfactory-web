@@ -34,5 +34,19 @@
     "page": "https://commons.wikimedia.org/wiki/File:EZ2DJ_Cabinet.jpg",
     "alt": "Arcade cabinet (archive photo)",
     "local": "assets/archive/arcade.webp"
+  },
+  "amiga1200": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Commodore_Amiga_1200_Tietokonemuseo.JPG",
+    "credit": "MKFI / Wikimedia Commons · Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Commodore_Amiga_1200_Tietokonemuseo.JPG",
+    "alt": "Commodore Amiga 1200 (archive photo)",
+    "local": "assets/archive/amiga1200.webp"
+  },
+  "master-system": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sega-Master-System-Console-FL.jpg",
+    "credit": "Evan-Amos / Wikimedia Commons · Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Console-FL.jpg",
+    "alt": "Sega Master System (archive photo)",
+    "local": "assets/archive/master-system.webp"
   }
 }
