@@ -1,0 +1,257 @@
+[
+  {
+    "id": "ai-retro",
+    "icon": "AI",
+    "color": "cyan",
+    "es": {
+      "title": "IA aplicada al retro",
+      "description": "Herramientas, experimentos y proyectos que unen la inteligencia artificial con máquinas clásicas.",
+      "topics": [
+        "Desarrollo asistido por IA",
+        "Agentes y modelos locales",
+        "IA para gráficos, sonido y código",
+        "Experimentos y comparativas"
+      ]
+    },
+    "en": {
+      "title": "AI meets retro",
+      "description": "Tools, experiments and projects connecting artificial intelligence with classic machines.",
+      "topics": [
+        "AI-assisted development",
+        "Agents and local models",
+        "AI for art, sound and code",
+        "Experiments and comparisons"
+      ]
+    },
+    "github_slug": "ai-retro",
+    "subforums": [
+      {
+        "github_slug": "ai-projects-in-progress",
+        "es": "Proyectos en desarrollo",
+        "en": "Work in progress",
+        "description_es": "Diarios de desarrollo y pruebas.",
+        "description_en": "Development diaries and testing."
+      },
+      {
+        "github_slug": "ai-releases",
+        "es": "Lanzamientos con IA",
+        "en": "AI releases",
+        "description_es": "Nuevos juegos, demos y herramientas.",
+        "description_en": "New games, demos and tools."
+      },
+      {
+        "github_slug": "ai-coding-tools",
+        "es": "Programación, agentes y modelos",
+        "en": "Coding, agents and models",
+        "description_es": "Herramientas, modelos locales y técnicas.",
+        "description_en": "Tools, local models and techniques."
+      }
+    ]
+  },
+  {
+    "id": "microcomputers",
+    "icon": "8/16",
+    "color": "yellow",
+    "es": {
+      "title": "Microordenadores clásicos",
+      "description": "La escena de los micros de 8 y 16 bits, sus juegos y sus comunidades.",
+      "topics": [
+        "ZX Spectrum / Next",
+        "Commodore Amiga",
+        "Commodore 64 / VIC-20",
+        "Amstrad CPC / MSX",
+        "Atari y otros micros"
+      ]
+    },
+    "en": {
+      "title": "Classic microcomputers",
+      "description": "The 8- and 16-bit computer scene, games and communities.",
+      "topics": [
+        "ZX Spectrum / Next",
+        "Commodore Amiga",
+        "Commodore 64 / VIC-20",
+        "Amstrad CPC / MSX",
+        "Atari and other micros"
+      ]
+    },
+    "github_slug": "classic-microcomputers",
+    "subforums": [
+      {
+        "github_slug": "zx-spectrum-next",
+        "es": "ZX Spectrum y Next",
+        "en": "ZX Spectrum & Next",
+        "description_es": "48K, 128K, Next y Sinclair.",
+        "description_en": "48K, 128K, Next and Sinclair."
+      },
+      {
+        "github_slug": "commodore-amiga",
+        "es": "Commodore Amiga",
+        "en": "Commodore Amiga",
+        "description_es": "OCS, ECS, AGA y todas las generaciones.",
+        "description_en": "OCS, ECS, AGA and all generations."
+      }
+    ]
+  },
+  {
+    "id": "arcade-consoles",
+    "icon": "JOY",
+    "color": "red",
+    "es": {
+      "title": "Consolas y recreativas",
+      "description": "Debates, descubrimientos y nuevos juegos para sistemas clásicos.",
+      "topics": [
+        "Nintendo / Sega",
+        "PlayStation y otras consolas",
+        "Neo Geo y arcade",
+        "Lanzamientos y curiosidades"
+      ]
+    },
+    "en": {
+      "title": "Consoles & arcade",
+      "description": "Discussions, discoveries and new games for classic systems.",
+      "topics": [
+        "Nintendo / Sega",
+        "PlayStation and other consoles",
+        "Neo Geo and arcade",
+        "Releases and discoveries"
+      ]
+    },
+    "github_slug": "consoles-arcade",
+    "subforums": []
+  },
+  {
+    "id": "development",
+    "icon": "CODE",
+    "color": "green",
+    "es": {
+      "title": "Laboratorio de desarrollo",
+      "description": "Comparte tus avances, preguntas técnicas y resultados de pruebas.",
+      "topics": [
+        "Programación y ensamblador",
+        "Homebrew y ports",
+        "Herramientas y documentación",
+        "Pruebas, optimización y depuración"
+      ]
+    },
+    "en": {
+      "title": "Development lab",
+      "description": "Share progress, technical questions and testing results.",
+      "topics": [
+        "Programming and assembly",
+        "Homebrew and ports",
+        "Tools and documentation",
+        "Testing, optimisation and debugging"
+      ]
+    },
+    "github_slug": "development-lab",
+    "subforums": []
+  },
+  {
+    "id": "hardware",
+    "icon": "HW",
+    "color": "cyan",
+    "es": {
+      "title": "Hardware y emulación",
+      "description": "Máquinas reales, recreaciones modernas, reparaciones y preservación digital.",
+      "topics": [
+        "THEA1200 y sistemas modernos",
+        "FPGA y aceleradoras",
+        "Restauración y periféricos",
+        "Emuladores y preservación"
+      ]
+    },
+    "en": {
+      "title": "Hardware & emulation",
+      "description": "Real hardware, modern recreations, repairs and digital preservation.",
+      "topics": [
+        "THEA1200 and modern systems",
+        "FPGA and accelerators",
+        "Restoration and peripherals",
+        "Emulators and preservation"
+      ]
+    },
+    "github_slug": "hardware-emulation",
+    "subforums": []
+  },
+  {
+    "id": "culture",
+    "icon": "MOD",
+    "color": "red",
+    "es": {
+      "title": "Cultura retro",
+      "description": "La música, las historias y las personas detrás de la escena.",
+      "topics": [
+        "Música IA / chiptune",
+        "Demos y arte pixelado",
+        "Podcast y Retro TV",
+        "Coleccionismo e historia"
+      ]
+    },
+    "en": {
+      "title": "Retro culture",
+      "description": "Music, stories and people behind the scene.",
+      "topics": [
+        "AI music / chiptune",
+        "Demos and pixel art",
+        "Podcast and Retro TV",
+        "Collecting and history"
+      ]
+    },
+    "github_slug": "retro-culture",
+    "subforums": []
+  },
+  {
+    "id": "caviar",
+    "icon": "CX",
+    "color": "yellow",
+    "es": {
+      "title": "Caviar Series",
+      "description": "El taller de Slider & Wolfman: comparte pruebas, ideas y comentarios sobre nuestros proyectos.",
+      "topics": [
+        "Proyectos y novedades",
+        "Versiones beta",
+        "Errores y compatibilidad",
+        "Propuestas de la comunidad"
+      ]
+    },
+    "en": {
+      "title": "Caviar Series",
+      "description": "Slider & Wolfman's workshop: share tests, ideas and feedback about our projects.",
+      "topics": [
+        "Projects and updates",
+        "Beta releases",
+        "Bugs and compatibility",
+        "Community suggestions"
+      ]
+    },
+    "github_slug": "caviar-series",
+    "subforums": []
+  },
+  {
+    "id": "community",
+    "icon": "ZX",
+    "color": "green",
+    "es": {
+      "title": "Comunidad",
+      "description": "Conoce a otros aficionados, propón noticias y ayuda a mejorar la revista.",
+      "topics": [
+        "Presentaciones",
+        "Noticias y debates",
+        "Sugerencias y correcciones",
+        "Normas y ayuda"
+      ]
+    },
+    "en": {
+      "title": "Community",
+      "description": "Meet other enthusiasts, suggest news and help improve the magazine.",
+      "topics": [
+        "Introductions",
+        "News and discussion",
+        "Suggestions and corrections",
+        "Rules and help"
+      ]
+    },
+    "github_slug": "retro-community",
+    "subforums": []
+  }
+]

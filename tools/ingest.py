@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Collect RSS/Atom candidates for human review; never edits the public website."""
 from pathlib import Path
-import argparse, json, re, hashlib, sys, urllib.request, urllib.parse
-from datetime import datetime, timezone
+import argparse, json, re, hashlib, sys, urllib.request, urllib.parse, urllib.error
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+from concurrent.futures import ThreadPoolExecutor
 from xml.etree import ElementTree as ET
 from html.parser import HTMLParser
 ROOT=Path(__file__).resolve().parents[1]
@@ -55,33 +57,82 @@ def canonical(url):
     q=urllib.parse.parse_qsl(u.query,keep_blank_values=True)
     q=[(k,v) for k,v in q if not k.lower().startswith(('utm_','fbclid','gclid'))]
     return urllib.parse.urlunsplit((u.scheme.lower(),u.netloc.lower(),u.path.rstrip('/'),urllib.parse.urlencode(q),''))
-def collect(sources,published):
+def source_time(value):
+    """Parse feed timestamps without treating unknown dates as fresh verified dates."""
+    if not value:return None
+    try:
+        try:d=parsedate_to_datetime(value)
+        except (ValueError,TypeError):d=datetime.fromisoformat(value.replace('Z','+00:00'))
+        return d.astimezone(timezone.utc) if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (ValueError,TypeError,OverflowError):return None
+def read_source(src):
+    if src.get('mode')=='manual' or not src.get('feed'):
+        return (src,None,None)
+    try:
+        try:rows=list(parse(fetch(src['feed'])))
+        except Exception as exc:
+            if isinstance(exc,urllib.error.HTTPError) and exc.code in (403,429):raise
+            if 'forumids=' in src['feed']:raise
+            parser=FeedLinks();parser.feed(fetch(src['homepage']).decode('utf-8','replace'))
+            urls=[urllib.parse.urljoin(src['homepage'],x) for x in parser.urls]
+            if not urls:raise
+            rows=list(parse(fetch(urls[0])))
+        return (src,rows,None)
+    except Exception as e:return (src,[],str(e)[:250])
+def collect(sources,published,now=None):
     seen={canonical(a['url']) for a in published}
     seen.update(canonical(q['url']) for a in published for q in a.get('related_sources',[]))
-    now=datetime.now(timezone.utc).isoformat();result=[];errors=[];manual=[]
-    for src in sources:
-        if src.get('mode')=='manual' or not src.get('feed'):
+    now=now or datetime.now(timezone.utc);result=[];errors=[];manual=[];byurl={};stale=0
+    # Prefer primary/project feeds, use bounded concurrency so slow sources cannot block the whole radar.
+    ordered=sorted(sources,key=lambda src:src.get('priority',1))
+    # Sequential within an origin, concurrent across origins. Stop an origin's
+    # run on rate limiting, rather than trying alternate URLs or bypassing it.
+    origins={}
+    for i,src in enumerate(ordered):
+        origin=urllib.parse.urlsplit(src.get('feed') or src['homepage']).netloc
+        origins.setdefault(origin,[]).append((i,src))
+    def read_origin(group):
+        out=[];limited=False
+        for i,src in group:
+            if limited and src.get('mode')=='rss':
+                out.append((i,(src,[],'Origin rate limited earlier in this run; deferred')))
+                continue
+            batch=read_source(src)
+            limited=limited or bool(batch[2] and '429' in batch[2])
+            out.append((i,batch))
+        return out
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        batches=[b for _,b in sorted([row for group in pool.map(read_origin,origins.values()) for row in group],key=lambda x:x[0])]
+    for src,rows,error in batches:
+        if rows is None:
             manual.append({'source':src['name'],'url':src['homepage'],'status':'manual_review'})
             continue
-        try:
-            try:rows=list(parse(fetch(src['feed'])))
-            except Exception:
-                if 'forumids=' in src['feed']:raise
-                parser=FeedLinks();parser.feed(fetch(src['homepage']).decode('utf-8','replace'))
-                urls=[urllib.parse.urljoin(src['homepage'],x) for x in parser.urls]
-                if not urls:raise
-                rows=list(parse(fetch(urls[0])))
-            for item in rows:
-                url=canonical(item['url'])
-                if url in seen:continue
-                seen.add(url)
-                result.append({**item,'id':hashlib.sha256(url.encode()).hexdigest()[:16],'source':src['name'],'language':src['lang'],'discovered_at':now,'status':'needs_review'})
-        except Exception as e:errors.append({'source':src['name'],'error':str(e)[:250]})
-    return {'generated_at':now,'mode':'review_only','candidates':result,'errors':errors,'manual_sources':manual}
+        if error:errors.append({'source':src['name'],'error':error});continue
+        for item in rows:
+            url=canonical(item['url'])
+            if url in seen:continue
+            dt=source_time(item.get('source_date'))
+            if dt and dt < now-timedelta(days=60):
+                stale+=1;continue
+            if url in byurl:
+                prior=byurl[url]
+                if src['name'] not in prior['other_discovery_sources']:prior['other_discovery_sources'].append(src['name'])
+                continue
+            candidate={**item,'id':hashlib.sha256(url.encode()).hexdigest()[:16],
+                'source':src['name'],'source_kind':src.get('source_kind','editorial'),
+                'language':src['lang'],'discovered_at':now.isoformat(),'status':'needs_review',
+                'other_discovery_sources':[],'date_review_required':dt is None or dt>now+timedelta(days=1)}
+            byurl[url]=candidate;result.append(candidate)
+    # Freshest reliably dated candidates first; unknown/future dates remain for review.
+    def sort_key(c):
+        dt=source_time(c.get('source_date'))
+        return (not c['date_review_required'],dt.timestamp() if dt and not c['date_review_required'] else 0)
+    result.sort(key=sort_key,reverse=True)
+    return {'generated_at':now.isoformat(),'mode':'review_only','candidates':result,'errors':errors,'manual_sources':manual,'stale_entries_skipped':stale}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--output',default='editorial/inbox.json');args=p.parse_args()
     s=json.loads((ROOT/'content/sources.json').read_text());a=json.loads((ROOT/'content/news.json').read_text())
     out=collect(s,a);path=Path(args.output);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(out,ensure_ascii=False,indent=2))
-    print(f"{len(out['candidates'])} candidates; {len(out['errors'])} source errors; {len(out['manual_sources'])} manual sources. Nothing published.")
+    print(f"{len(out['candidates'])} candidates; {len(out['errors'])} source errors; {len(out['manual_sources'])} manual sources; {out['stale_entries_skipped']} old entries skipped. Nothing published.")
     for err in out['errors']:print(err['source']+': '+err['error'],file=sys.stderr)
 if __name__=='__main__':main()

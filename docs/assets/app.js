@@ -37,6 +37,21 @@
   buttons.forEach(b=>b.addEventListener('click',()=>select(b.dataset.filter)));
   if(q){q.value=params.get('q')||'';q.addEventListener('input',update);}
   if(params.get('filter')) select(params.get('filter')); else update();
+  const forumSearch=document.querySelector('#forum-search');
+  if(forumSearch){
+    const categories=[...document.querySelectorAll('[data-forum-category]')];
+    const sections=[...document.querySelectorAll('[data-forum-section]')];
+    const filterForum=()=>{
+      const term=normalize(forumSearch.value.trim());
+      let visible=0;
+      for(const row of categories){const match=normalize(row.dataset.search||'').includes(term);row.hidden=!match;if(match)visible++;}
+      for(const section of sections)section.hidden=!Array.from(section.querySelectorAll('[data-forum-category]')).some(row=>!row.hidden);
+      document.querySelector('#forum-count').textContent=String(visible);
+      document.querySelector('#forum-empty').hidden=visible!==0;
+    };
+    forumSearch.addEventListener('input',filterForum);
+    filterForum();
+  }
   const nav=document.querySelector('.nav');
   const menu=nav?.querySelector('.menu-open');
   function closeMenu() {
