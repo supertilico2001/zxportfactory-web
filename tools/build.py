@@ -94,7 +94,7 @@ def header(lang,r,fd):
         if '?' in p:
             a,b=p.split('?',1);return lr(lang,fd,a)+'?'+b
         return lr(lang,fd,p)
-    section_route={"downloads/":"emulation/","podcast/":"tv/"}.get(r,r)
+    section_route = "" if r.startswith("page/") else {"downloads/":"emulation/","podcast/":"tv/"}.get(r,r)
     def navlink(p,x,y):
         active=p==section_route or (p=='news/' and r.startswith('news/') and r!='news/')
         return f'<a href="{esc(nhref(p))}"'+(' class="active"'+(' aria-current="page"' if p==r else '') if active else '')+f'>{tr(lang,x,y)}</a>'
@@ -227,11 +227,18 @@ def newsfeed(lang,fd,rows,heading="h3"):
     for day in dict.fromkeys(pubday(a) for a in rows):
         groups.append(f'<section class="date-group"><h2 class="feed-date"><time datetime="{day}">{date_fmt(lang,day)}</time></h2>'+''.join(card(lang,a,fd,heading) for a in rows if pubday(a)==day)+'</section>')
     return '<div class="news-grid news-feed">'+''.join(groups)+'</div><p id="empty-results" class="empty" hidden>'+tr(lang,'No se han encontrado noticias para esta búsqueda.','No stories match this search.')+'</p>'
-def archive_pagination(lang,fd,n,total):
+def home_route(n):
+    return "" if n == 1 else f"page/{n}/"
+
+def archive_pagination(lang,fd,n,total,route_for=archive_route):
     if total<=1:return ''
     def anchor(i,label,rel=''):
-        return f'<a href="{lr(lang,fd,archive_route(i))}"'+(f' rel="{rel}"' if rel else '')+f'>{label}</a>'
-    pages=sorted({1,total,*range(max(1,n-2),min(total,n+2)+1)})
+        destination = lr(lang, fd, route_for(i))
+        if route_for is home_route and i == 1:
+            destination += '#latest'
+        return f'<a href="{destination}"'+(f' rel="{rel}"' if rel else '')+f'>{label}</a>'
+    last_visible = min(total, max(5, n+2)) if route_for is home_route else min(total, n+2)
+    pages=sorted({1,total,*range(max(1,n-2),last_visible+1)})
     links=[]
     if n>1:links.append(anchor(n-1,tr(lang,'← Más recientes','← Newer'),'prev'))
     last=0
@@ -297,6 +304,13 @@ def studio(lang,fd):
     return f'''<section class="section studio"><div><div class="studio-tag">{tr(lang,"Desarrollo propio · Slider & Wolfman","In-house development · Slider & Wolfman")}</div><h2>ZX Port Factory</h2><p>{tr(lang,"Nuestro estudio de conversiones y experimentación retro. Un espacio propio dentro de una revista que también celebra el trabajo de todos los demás creadores.","Our own retro porting and experimentation studio. A dedicated space within a magazine that also celebrates the work of every other creator.")}</p></div><a class="button" href="{lr(lang,fd,"studio/")}">{tr(lang,"Visitar el estudio","Visit the studio")} →</a></section>'''
 def intro(lang,title,desc,eyebrow=None):
     return f'<div class="page-head">{f"<div class=eyebrow>{eyebrow}</div>" if eyebrow else ""}<h1>{title}</h1><p>{desc}</p></div>'
+def prune_paged_directories(lang, path, total):
+    old=OUT/route(lang, path)
+    if old.is_dir():
+        for folder in old.iterdir():
+            if folder.is_dir() and folder.name.isdigit() and (int(folder.name)<2 or int(folder.name)>total):
+                shutil.rmtree(folder)
+
 transparency_pages = json.loads((ROOT / 'content/transparency.json').read_text(encoding='utf-8'))
 for lang in ('es','en'):
     for info in transparency_pages:
@@ -308,15 +322,36 @@ for lang in ('es','en'):
         )
         body = intro(lang, title, description) + f'<section class="prose">{sections_html}</section>'
         page(lang, info['route'], title, description, body)
-    fd=route(lang).rstrip('/')
     # Feature the newest story; older pinned stories cannot displace newer editions.
     top=items[:3]
     if len(top)==3 and len({a['platform'] for a in top})<3:
         alternate=next((a for a in items[3:9] if a['date']==top[2]['date'] and a['platform'] not in {b['platform'] for b in top}),None)
         if alternate:top=top[:2]+[alternate]
-    latest=[a for a in items if a not in top][:6]
-    homepage=cover(lang,fd,top)+retelia_banner(lang,fd,'cover')+'<section id="latest" class="section">'+sectionhead(lang,tr(lang,'Últimas noticias','Latest news'),fd,'news/')+'<div class="editorial-layout"><div>'+newsfeed(lang,fd,latest)+'</div>'+editorial_rail(lang,fd)+'</div></section><section class="section">'+sectionhead(lang,tr(lang,'Explora por plataforma','Explore by platform'),fd,'platforms/')+platforms(lang,fd)+'</section><section class="section">'+sectionhead(lang,tr(lang,'Más allá de las noticias','Beyond the news'),fd)+feature(lang,fd)+'</section>'+studio(lang,fd)
-    page(lang,'',tr(lang,'Noticias, homebrew y cultura retro','News, homebrew and retro culture'),tr(lang,'Noticias y lanzamientos de videojuegos retro, homebrew, ports, hardware, microordenadores, consolas clásicas y recreativas.','Discover retro gaming news, homebrew releases, game ports, classic consoles, home computers, arcade games and hardware.'),homepage)
+    latest = [a for a in items if a not in top]
+    home_page_size = 6
+    home_total = max(1, (len(latest) + home_page_size - 1) // home_page_size)
+    home_title = tr(lang, 'Noticias, homebrew y cultura retro', 'News, homebrew and retro culture')
+    home_description = tr(lang, 'Noticias y lanzamientos de videojuegos retro, homebrew, ports, hardware, microordenadores, consolas clásicas y recreativas.', 'Discover retro gaming news, homebrew releases, game ports, classic consoles, home computers, arcade games and hardware.')
+    prune_paged_directories(lang, 'page/', home_total)
+    for n in range(1, home_total+1):
+        home_path = home_route(n)
+        fd = route(lang, home_path).rstrip('/')
+        start = (n-1) * home_page_size
+        rows = latest[start:start+home_page_size]
+        latest_title = tr(lang, 'Últimas noticias', 'Latest news')
+        pagination = archive_pagination(lang, fd, n, home_total, home_route)
+        label = f'{tr(lang, "Página", "Page")} {n}'
+        if n == 1:
+            heading = sectionhead(lang, latest_title, fd, 'news/')
+            before = cover(lang, fd, top) + retelia_banner(lang, fd, 'cover')
+            after = '<section class="section">'+sectionhead(lang,tr(lang,'Explora por plataforma','Explore by platform'),fd,'platforms/')+platforms(lang,fd)+'</section><section class="section">'+sectionhead(lang,tr(lang,'Más allá de las noticias','Beyond the news'),fd)+feature(lang,fd)+'</section>'+studio(lang,fd)
+        else:
+            heading = f'<div class="section-head"><h1>{latest_title} <span class="meta">· {label}</span></h1></div>'
+            before = after = ''
+        listing = f'<section id="latest" class="section">{heading}<div class="editorial-layout"><div>{newsfeed(lang, fd, rows)}{pagination}</div>{editorial_rail(lang, fd)}</div></section>'
+        title = home_title if n == 1 else f'{latest_title} · {label}'
+        description = home_description if n == 1 else f'{label} · {home_description}'
+        page(lang, home_path, title, description, before+listing+after)
     # Real crawlable pages; search fetches the complete archive only when needed.
     archive_dir=route(lang,'news/').rstrip('/')
     total=archive_count(items)
@@ -325,12 +360,7 @@ for lang in ('es','en'):
         'ai':bool(a.get('ai_assisted')),'text':a[lang]['title']+' '+a[lang]['summary']+' '+a['source']+' '+a['platform'],
         'html':card(lang,a,archive_dir)} for a in items]
     write(route(lang,'news/archive.json'),json.dumps(archive_index,ensure_ascii=False,separators=(',',':')))
-    # Remove obsolete generated archive pages if the number of published entries decreases.
-    old=OUT/route(lang,'news/page/')
-    if old.is_dir():
-        for folder in old.iterdir():
-            if folder.is_dir() and folder.name.isdigit() and (int(folder.name)<2 or int(folder.name)>total):
-                shutil.rmtree(folder)
+    prune_paged_directories(lang, 'news/page/', total)
     for n in range(1,total+1):
         r=archive_route(n);fd=route(lang,r).rstrip('/')
         title=tr(lang,'Todas las noticias','All news')+(f' · {tr(lang,"Página","Page")} {n}' if n>1 else '')
