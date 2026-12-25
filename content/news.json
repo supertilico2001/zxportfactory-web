@@ -1589,5 +1589,213 @@
         "should not be extrapolated to NVIDIA GPUs"
       ]
     }
+  },
+  {
+    "slug": "mtcp-netdrive-iso-dos",
+    "date": "2026-12-23",
+    "platform": "PC DOS · MS-DOS · FreeDOS",
+    "category": "development",
+    "image": "mtcp-netdrive-iso-dos",
+    "source": "mTCP · Michael B. Brutman",
+    "url": "https://www.brutman.com/mTCP/mTCP.html",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Michael B. Brutman · anuncio de la nueva versión de mTCP",
+        "url": "https://mastodon.sdf.org/@mbbrutman/117837408862173705"
+      },
+      {
+        "name": "mTCP · repositorio en GitHub",
+        "url": "https://github.com/mbbrutman/mTCP"
+      }
+    ],
+    "topics": [
+      "development",
+      "preservation"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "mTCP permite montar imágenes ISO por red en un PC con DOS",
+      "seo_title": "mTCP y NetDrive: montar ISO por red en DOS",
+      "summary": "La nueva versión del conjunto de utilidades TCP/IP para DOS de Michael Brutman añade el montaje de imágenes ISO 9660 por red mediante NetDrive y MSCDEX, con soporte de imágenes de hasta 2 TB en equipos con DOS 3.1 o posterior.",
+      "subheadings": {
+        "1": "Qué añade esta versión",
+        "3": "Cómo se usa"
+      },
+      "body": [
+        "El programador Michael B. Brutman ha publicado una nueva versión de mTCP, su conjunto de utilidades TCP/IP para ordenadores personales con DOS. El cambio principal es la capacidad de montar imágenes ISO por red mediante NetDrive, el controlador de dispositivo que forma parte del propio paquete. La versión está fechada el 23 de diciembre de 2026 y se descarga desde la página oficial del proyecto.",
+        "NetDrive ya permitía montar por red una imagen de disco duro o de CD-ROM; ahora también se ocupa de imágenes ISO 9660. Según la nota del autor, una máquina con DOS 3.1 o posterior puede montar una imagen de hasta 2 TB de tamaño, y lo hace a través de MSCDEX, exactamente como lo haría con cualquier otro controlador de unidad de CD-ROM. Para el sistema operativo, el disco remoto aparece como una unidad local más.",
+        "La entrada del autor añade que esta entrega incluye correcciones de errores y describe el trabajo como código escrito a mano por un programador de ensamblador x86. mTCP se distribuye para PC-DOS, MS-DOS, DR-DOS y FreeDOS, y funciona incluso en equipos muy antiguos: su autor lo usa de forma habitual en un IBM PCjr de 1983 para conectarlo a la red.",
+        "El uso práctico es el habitual de la herramienta. Se carga la pila de red con el controlador de paquetes de la tarjeta, se lanza NetDrive apuntando a la imagen remota y MSCDEX asigna la unidad. Así se evita tener que grabar la imagen en un soporte físico o copiarla antes al disco del equipo, algo útil con el software que solo se distribuye en CD y en máquinas sin lector disponible.",
+        "Junto a NetDrive, el paquete mantiene sus utilidades clásicas: cliente y servidor FTP, cliente DHCP, cliente y servidor HTTP, Telnet, cliente de IRC, ping, cliente SNTP y una herramienta de análisis de paquetes para diagnóstico de red. El proyecto publicó su código en GitHub, donde puede consultarse y bifurcarse.",
+        "mTCP se ha probado también en entornos virtuales y emulados como VirtualBox, VMware, QEMU, 86Box y DOSBox-X, de modo que puede evaluarse sin disponer de un PC antiguo en funcionamiento. La descarga y la documentación están en la web de su autor."
+      ],
+      "highlights": [
+        "montar imágenes ISO por red mediante NetDrive",
+        "puede montar una imagen de hasta 2 TB de tamaño",
+        "se evita tener que grabar la imagen en un soporte físico"
+      ]
+    },
+    "en": {
+      "title": "mTCP can mount ISO images over the network on a DOS PC",
+      "seo_title": "mTCP and NetDrive: mounting ISO images over the network",
+      "summary": "A new release of Michael Brutman's TCP/IP toolkit for DOS adds ISO 9660 image mounting over the network through NetDrive and MSCDEX, supporting images of up to 2 TB on machines running DOS 3.1 or later.",
+      "subheadings": {
+        "1": "What this release adds",
+        "3": "How it is used"
+      },
+      "body": [
+        "Developer Michael B. Brutman has released a new version of mTCP, his TCP/IP toolkit for personal computers running DOS. The headline change is the ability to mount ISO images over the network through NetDrive, the device driver that ships with the package itself. The release is dated 23 December 2026 and is available from the project's official page.",
+        "NetDrive already allowed a hard disk or CD-ROM image to be mounted over the network; it now handles ISO 9660 images as well. According to the author's note, a machine running DOS 3.1 or later can mount an image of up to 2 TB in size through MSCDEX, exactly as it would any other CD-ROM device driver. To the operating system, the remote disc appears as just another local drive.",
+        "The author's post adds that this build includes bug fixes and describes the work as hand-written code by an x86 assembler programmer. mTCP ships for PC-DOS, MS-DOS, DR-DOS and FreeDOS and runs on very old hardware: its author routinely uses it on a 1983 IBM PCjr to put that machine on a network.",
+        "Day-to-day use follows the usual pattern for the toolkit. The network stack is loaded with the card's packet driver, NetDrive is started against the remote image, and MSCDEX assigns the drive letter. That avoids having to burn the image to physical media or copy it to the machine's disk first, which is handy for software distributed only on CD and for computers without a working drive.",
+        "Alongside NetDrive, the package keeps its classic tools: FTP client and server, DHCP client, HTTP client and server, Telnet, an IRC client, ping, an SNTP client and a packet-analysis utility for network diagnostics. The project has also published its source code on GitHub, where it can be inspected and forked.",
+        "mTCP has also been tested in virtual and emulated environments such as VirtualBox, VMware, QEMU, 86Box and DOSBox-X, so it can be evaluated without a working vintage PC. The download and documentation are on the author's website."
+      ],
+      "highlights": [
+        "mount ISO images over the network through NetDrive",
+        "can mount an image of up to 2 TB in size",
+        "avoids having to burn the image to physical media"
+      ]
+    }
+  },
+  {
+    "slug": "super-zsnes-0-400",
+    "date": "2026-12-24",
+    "platform": "Super Nintendo (SNES)",
+    "category": "emulation",
+    "image": "super-zsnes-0-400",
+    "source": "SUPER ZSNES · ZEMU Software",
+    "url": "https://www.zsnes.com/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "RetroRGB · Super ZSNES v0.4 Released",
+        "url": "https://retrorgb.com/super-zsnes-v0-4-released.html"
+      },
+      {
+        "name": "Google Play · SUPER ZSNES",
+        "url": "https://play.google.com/store/apps/details?id=com.zsnes.superzsnes"
+      }
+    ],
+    "topics": [
+      "emulation"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "Super ZSNES 0.400 añade emulación del chip SPC7110 y un modo de 120 Hz",
+      "seo_title": "Super ZSNES 0.400: SPC7110 y modo de 120 Hz",
+      "summary": "Los programadores originales de ZSNES publican la versión 0.400 de Super ZSNES, un emulador reescrito desde cero y acelerado por GPU, con interfaz renovada, búsqueda de trucos, packs de audio, un primer modo 3D sobre juegos 2D y emulación del chip SPC7110.",
+      "subheadings": {
+        "1": "Qué incluye la nueva versión",
+        "4": "Un emulador reescrito"
+      },
+      "body": [
+        "Super ZSNES ha publicado la versión 0.400 de su emulador de Super Nintendo, un proyecto que reúne a los dos programadores originales de ZSNES y que se ha reescrito por completo para aprovechar la GPU. La lista de cambios está en la web oficial del proyecto y la actualización fue recogida por RetroRGB el 24 de diciembre de 2026.",
+        "La novedad más técnica es la emulación del chip SPC7110, un coprocesador presente en algunos cartuchos de la consola que el equipo incluye entre las funciones de esta entrega. La versión añade además un modo de fluidez que permite frecuencias de 120 Hz o más y suaviza los desplazamientos más lentos, una interfaz renovada con editor de combinaciones de teclas y búsqueda de trucos, y un modo pseudo 512 de alta resolución.",
+        "El equipo también detalla mejoras visuales y sonoras. Hay nuevos packs de audio creados por Milon Luxy para Super Bomberman 2, Yoshi's Island, Donkey Kong Country, Mega Man 7, X2 y X3; nuevas capas de iluminación y de sombreado para el motor de mejoras; un escalador 4xBRZ que se combina con el modo de mejora 4x que ya existía para obtener imágenes hasta 16 veces más grandes, y un primer modo 3D aplicado a juegos 2D, limitado por ahora a Mega Man X y Super Castlevania 4 y solo en sus primeras fases.",
+        "Super ZSNES no es el ZSNES clásico actualizado, sino un emulador nuevo con núcleos de CPU y audio más precisos y un núcleo PPU basado en GPU que permite Mode 7 en alta resolución y mejoras por juego. El motor de mejoras, que puede activarse o desactivarse por separado, cubre por ahora nueve títulos, entre ellos Chrono Trigger, F-Zero, Super Mario Kart, Super Mario World y Super Metroid, y no incluye ROMs: cada usuario debe aportar las suyas.",
+        "Las descargas para Windows, macOS, Linux y Android están en la página del proyecto, que mantiene además una comunidad en Discord y una cuenta en Patreon para financiar el desarrollo. Los dos programadores han vuelto a trabajar juntos en este emulador, según presenta la propia web.",
+        "La página advierte de que todavía quedan errores de emulación y de que no todos los chips especiales están implementados, y anuncia para próximas versiones soporte de RetroAchievements, widescreen personalizado, más optimización y netplay. En las tiendas de Apple y Google el emulador se distribuye como aplicación de pago, mientras que la versión de escritorio se ofrece gratis."
+      ],
+      "highlights": [
+        "la emulación del chip SPC7110",
+        "un modo de fluidez que permite frecuencias de 120 Hz o más",
+        "no incluye ROMs: cada usuario debe aportar las suyas"
+      ]
+    },
+    "en": {
+      "title": "Super ZSNES 0.400 adds SPC7110 chip emulation and a 120 Hz mode",
+      "seo_title": "Super ZSNES 0.400: SPC7110 and 120 Hz mode",
+      "summary": "ZSNES's original programmers release version 0.400 of Super ZSNES, an emulator rewritten from scratch and powered by the GPU, with a revamped UI, cheat search, audio packs, a first 3D mode for 2D games and SPC7110 chip emulation.",
+      "subheadings": {
+        "1": "What the new version includes",
+        "4": "An emulator rewritten from scratch"
+      },
+      "body": [
+        "Super ZSNES has released version 0.400 of its Super Nintendo emulator, a project that brings the two original ZSNES programmers back together and has been rewritten from scratch to use the GPU. The full change list is on the project's official website and the update was covered by RetroRGB on 24 December 2026.",
+        "The most technical addition is emulation of the SPC7110 chip, a coprocessor found in some cartridges for the console that the team lists among the features of this build. The version also adds a fluidity mode that allows frame rates of 120 Hz or more and smooths slower scrolling motion, a revamped interface with a key combo editor and cheat search, and a pseudo 512 high-resolution mode.",
+        "The team also details visual and audio improvements. There are new audio enhancement packs by Milon Luxy for Super Bomberman 2, Yoshi's Island, Donkey Kong Country, Mega Man 7, X2 and X3; new lighting and shadow shading layers for the enhancement engine; a 4xBRZ upscaler that combines with the pre-existing 4x enhancement mode for visuals up to 16 times larger, and a first 3D mode applied to 2D games, for now limited to Mega Man X and Super Castlevania 4 and only in their opening stages.",
+        "Super ZSNES is not the classic ZSNES updated, but a new emulator with more accurate CPU and audio cores and a GPU-powered PPU core that allows high-resolution Mode 7 and per-game enhancements. The enhancement engine, which can be switched on or off feature by feature, currently covers nine titles, among them Chrono Trigger, F-Zero, Super Mario Kart, Super Mario World and Super Metroid, and it ships no ROMs: each user must supply their own.",
+        "Downloads for Windows, macOS, Linux and Android are on the project page, which also runs a Discord community and a Patreon account to fund development. According to the site's own introduction, the two programmers are working together on this emulator again.",
+        "The page warns that emulation bugs remain and that not all special chips have been implemented, and it announces RetroAchievements support, custom widescreen, further optimisation and netplay for future builds. On Apple's and Google's stores the emulator is sold as a paid app, while the desktop version is offered free of charge."
+      ],
+      "highlights": [
+        "emulation of the SPC7110 chip",
+        "a fluidity mode that allows frame rates of 120 Hz or more",
+        "it ships no ROMs: each user must supply their own"
+      ]
+    }
+  },
+  {
+    "slug": "amicrab-0-9-25",
+    "date": "2026-12-23",
+    "platform": "AmigaOS 3 · Amiga 68k",
+    "category": "ai-news",
+    "image": "amicrab-0-9-25",
+    "source": "AmiCrab · Christian Klinger",
+    "url": "https://github.com/chklinger/AmiCrab/releases/tag/v0.9.25",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "amiga-news.de · AmiCrab 0.9.25",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00168-EN.html"
+      },
+      {
+        "name": "AmiCrab · repositorio y guía de usuario",
+        "url": "https://github.com/chklinger/AmiCrab"
+      }
+    ],
+    "topics": [
+      "ai-news",
+      "development"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "AmiCrab 0.9.25: el asistente de IA OpenClaw llega al Workbench del Amiga",
+      "seo_title": "AmiCrab 0.9.25: OpenClaw en el Amiga",
+      "summary": "Christian Klinger publica la versión 0.9.25 de AmiCrab, un cliente nativo de OpenClaw para AmigaOS 3 que permite conversar desde el Workbench con un asistente de IA propio y, con permiso explícito, ejecutar comandos AmigaDOS a través de un nodo en segundo plano.",
+      "subheadings": {
+        "1": "Un compañero independiente, no oficial",
+        "4": "Requisitos, licencia y descargas"
+      },
+      "body": [
+        "El desarrollador Christian Klinger ha publicado la versión 0.9.25 de AmiCrab, un cliente nativo de OpenClaw para AmigaOS 3 que permite conversar desde el Workbench con un asistente de inteligencia artificial propio. La entrega está fechada el 23 de diciembre de 2026 en la página de lanzamientos del proyecto en GitHub y fue recogida por amiga-news.de el 24 de diciembre.",
+        "AmiCrab no es una aplicación oficial de OpenClaw, sino un compañero independiente escrito por Christian Klinger junto a Dobby, su asistente. El programa es nativo, con interfaz ReAction, y está pensado para Amigas clásicos con procesador 68k: desde su ventana de chat se pueden abrir sesiones nuevas, recorrer el historial, buscar, renombrar y copiar o pegar, todo con su propio icono en el Workbench.",
+        "La arquitectura reparte el trabajo entre las dos máquinas. La Amiga sólo habla con la pasarela OpenClaw del usuario, sin ninguna dirección preconfigurada, y el modelo de lenguaje se ejecuta fuera del ordenador clásico. El paquete incluye además OpenClawNode, un nodo opcional en segundo plano que, una vez emparejado y aprobado en la pasarela, permite a ésta leer y escribir archivos, ejecutar comandos o hacer capturas de pantalla en la Amiga. Para conversar no hace falta activarlo.",
+        "Los requisitos publicados por el proyecto son un 68020 o superior, al menos 4 MiB de memoria rápida, AmigaOS 3.x con ReAction y una pila TCP/IP con bsdsocket.library, probada con Roadshow 1.15. Para las conexiones cifradas wss:// se necesita AmiSSL 5.27 y la huella SHA-256 del certificado TLS de la pasarela. El paquete de instalación, la ayuda en alemán e inglés y el código fuente se distribuyen en GitHub bajo licencia MIT.",
+        "Esta entrega es de mantenimiento y se centra en la instalación. El icono Install declara ahora Installer como herramienta por defecto, de modo que el Workbench encuentra el Instalador de Commodore tanto si está en SYS:System, como en AmigaOS 3.2, como en C:, para sistemas anteriores y muchos actualizados. Ambos instaladores dan al cajón de instalación el icono de cajón del sistema cuando no tiene ninguno, tanto en una instalación nueva como en una actualización, y nunca sustituyen un icono que ya exista. El desinstalador retira ese icono sólo cuando el cajón ha desaparecido. Los programas, el chat, el nodo y el protocolo de la pasarela no cambian en esta versión.",
+        "El interés del proyecto está en la combinación: un asistente en lenguaje natural al que se pueden delegar tareas de administración dentro de los permisos concedidos, como instalar una actualización y después comprobar qué versión quedó en el sistema, desde una máquina de los años noventa con Workbench. OpenClawNode ejecuta los comandos AmigaDOS autorizados directamente en AmigaOS y devuelve su salida a la conversación. Como en cualquier herramienta de este tipo, conviene conceder permisos de forma restrictiva y revisar qué se autoriza: Caviar Series no ha probado el programa ni ha auditado el nodo.",
+        "Las descargas y la guía de instalación están en el repositorio del proyecto, y el detalle completo de los cambios, en su registro de versiones."
+      ],
+      "highlights": [
+        "un cliente nativo de OpenClaw para AmigaOS 3",
+        "al menos 4 MiB de memoria rápida",
+        "OpenClawNode, un nodo opcional en segundo plano"
+      ]
+    },
+    "en": {
+      "title": "AmiCrab 0.9.25 brings the OpenClaw AI assistant to the Amiga Workbench",
+      "seo_title": "AmiCrab 0.9.25: OpenClaw on the Amiga",
+      "summary": "Christian Klinger releases AmiCrab 0.9.25, a native OpenClaw client for AmigaOS 3 that lets users chat with their own AI assistant from the Workbench and, with explicit approval, run AmigaDOS commands through a background node.",
+      "subheadings": {
+        "1": "An independent, unofficial companion",
+        "4": "Requirements, licence and downloads"
+      },
+      "body": [
+        "Developer Christian Klinger has released version 0.9.25 of AmiCrab, a native OpenClaw client for AmigaOS 3 that lets users chat with their own AI assistant from the Workbench. The build is dated 23 December 2026 on the project's GitHub releases page and was covered by amiga-news.de on 24 December.",
+        "AmiCrab is not an official OpenClaw release but an independent companion written by Christian Klinger together with Dobby, his assistant. The program is native, uses a ReAction interface and targets classic 68k Amigas: from its chat window users can start new sessions, scroll through the history, search, rename and copy or paste, all from its own Workbench icon.",
+        "The architecture splits the work between the two machines. The Amiga only talks to the user's OpenClaw Gateway, with no address built in, and the language model runs off the classic computer. The package also ships OpenClawNode, an optional background node that, once paired and approved on the Gateway, lets the Gateway read and write files, run commands or take screenshots on the Amiga. It is not needed for chatting.",
+        "The requirements published by the project are a 68020 or better, at least 4 MiB of Fast RAM, AmigaOS 3.x with ReAction and a TCP/IP stack with bsdsocket.library, tested with Roadshow 1.15. Encrypted wss:// connections need AmiSSL 5.27 and the SHA-256 fingerprint of the Gateway's TLS certificate. The installation package, German and English help files and the source code are distributed on GitHub under the MIT licence.",
+        "This release is a maintenance build focused on installation. The Install icon now names just Installer as its default tool, so Workbench finds the Commodore Installer whether it lives in SYS:System, as on AmigaOS 3.2, or in C:, for earlier and many updated systems. Both installers give the installation drawer the system's default drawer icon when it has none, on a fresh install and on an update, and never replace an existing drawer icon. Uninstall removes that icon only when the drawer itself is gone. Programs, chat, node and the Gateway protocol are unchanged.",
+        "The appeal of the project lies in the combination: a natural-language assistant that can be handed administration tasks within the permissions granted, such as installing an update and then checking which version ended up on the system, from a machine designed in the early 1990s. OpenClawNode executes the authorised AmigaDOS commands directly under AmigaOS and returns their output to the conversation. As with any tool of this kind, permissions should be granted restrictively and what is authorised should be reviewed: Caviar Series has neither tested the program nor audited the node.",
+        "Downloads and the installation guide are in the project repository, and the full change list is in its release notes."
+      ],
+      "highlights": [
+        "a native OpenClaw client for AmigaOS 3",
+        "at least 4 MiB of Fast RAM",
+        "OpenClawNode, an optional background node"
+      ]
+    }
   }
 ]
