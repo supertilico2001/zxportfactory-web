@@ -17,7 +17,15 @@ REPO='https://github.com/supertilico2001/zxportfactory-web'
 FORUM=REPO+'/discussions'
 ITCH='https://caviarseries.itch.io/'
 ITCH_CATALOGUE=ITCH+'zx-port-factory'
-items=sorted([a for a in json.loads((ROOT/'content/news.json').read_text()) if a['status']=='published'],key=lambda a:a['date'],reverse=True)
+# Orden editorial: lo último PUBLICADO va primero. Manda la fecha de publicación
+# (published_at) y, dentro del mismo día, el orden en que se dio de alta en
+# content/news.json (las noticias se añaden al final). Así una noticia de un asunto
+# antiguo publicada hoy no se hunde por detrás de otras del mismo día.
+_raw=json.loads((ROOT/'content/news.json').read_text())
+_pubpos={a['slug']:i for i,a in enumerate(_raw)}
+def pubday(a):return a.get('published_at') or a['date']
+def pubkey(a):return (pubday(a),_pubpos.get(a['slug'],-1))
+items=sorted([a for a in _raw if a['status']=='published'],key=pubkey,reverse=True)
 images=json.loads((ROOT/'content/images.json').read_text())
 sources=json.loads((ROOT/'content/sources.json').read_text())
 music=[m for m in json.loads((ROOT/'content/music.json').read_text()) if m.get('status')=='published']
@@ -183,8 +191,8 @@ def newsgrid(lang,fd,rows,heading="h3"):
     return '<div class="news-grid">'+''.join(card(lang,x,fd,heading) for x in rows)+'</div><p id="empty-results" class="empty" hidden>'+tr(lang,'No se han encontrado noticias para esta búsqueda.','No stories match this search.')+'</p>'
 def newsfeed(lang,fd,rows,heading="h3"):
     groups=[]
-    for day in dict.fromkeys(a['date'] for a in rows):
-        groups.append(f'<section class="date-group"><h2 class="feed-date"><time datetime="{day}">{date_fmt(lang,day)}</time></h2>'+''.join(card(lang,a,fd,heading) for a in rows if a['date']==day)+'</section>')
+    for day in dict.fromkeys(pubday(a) for a in rows):
+        groups.append(f'<section class="date-group"><h2 class="feed-date"><time datetime="{day}">{date_fmt(lang,day)}</time></h2>'+''.join(card(lang,a,fd,heading) for a in rows if pubday(a)==day)+'</section>')
     return '<div class="news-grid news-feed">'+''.join(groups)+'</div><p id="empty-results" class="empty" hidden>'+tr(lang,'No se han encontrado noticias para esta búsqueda.','No stories match this search.')+'</p>'
 def archive_pagination(lang,fd,n,total):
     if total<=1:return ''

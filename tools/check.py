@@ -25,7 +25,9 @@ def parse(path):
     p.feed(path.read_text())
     return p
 errors=[]
-stories=[a for a in json.loads((ROOT.parent/'content/news.json').read_text()) if a.get('status')=='published']
+_raw=json.loads((ROOT.parent/'content/news.json').read_text())
+stories=[a for a in _raw if a.get('status')=='published']
+_pos={a['slug']:i for i,a in enumerate(_raw)}
 images=json.loads((ROOT.parent/'content/images.json').read_text())
 validate_images(stories,images,ROOT.parent)
 def expected_visual(story,rel_page):
@@ -33,7 +35,9 @@ def expected_visual(story,rel_page):
     return posixpath.relpath(im['local'],str(rel_page.parent)) if im.get('local') else im['url']
 pages={page.resolve():parse(page) for page in ROOT.rglob('*.html')}
 for prefix in ('','en/'):
-    ordered=sorted(stories,key=lambda a:a['date'],reverse=True)
+    # El orden editorial es el de build.py: primero lo último publicado
+    # (published_at y, dentro del día, orden de alta en content/news.json).
+    ordered=sorted(stories,key=lambda a:(a.get('published_at') or a['date'],_pos[a['slug']]),reverse=True)
     for n in range(1,archive_count(ordered)+1):
         archive=Path(prefix+archive_route(n)+'index.html')
         actual=pages[(ROOT/archive).resolve()].story_visuals
