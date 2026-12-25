@@ -21,7 +21,7 @@
     for (const card of cards) {
       const platform=normalize(card.dataset.platform || '');
       const isConsole=/playstation|sega|nintendo|xbox|game boy|neo geo|switch|console/.test(platform);
-      const match = (filter === 'all' || (filter === 'ai' && card.dataset.ai === 'true') || card.dataset.category === filter || (filter === 'console' && isConsole) || platform.includes(normalize(filter))) && normalize(card.innerText+' '+card.dataset.platform).includes(term);
+      const match = (filter === 'all' || (filter === 'ai' && card.dataset.ai === 'true') || card.dataset.category === filter || (card.dataset.topics || '').split(' ').includes(filter) || (filter === 'games' && ['homebrew','ports','arcade'].includes(card.dataset.category)) || (filter === 'console' && isConsole) || platform.includes(normalize(filter))) && normalize(card.innerText+' '+card.dataset.platform).includes(term);
       card.hidden=!match; if(match) visible++;
     }
     for (const group of document.querySelectorAll('.date-group')) group.hidden = ![...group.querySelectorAll('.card')].some(card => !card.hidden);

@@ -65,7 +65,11 @@
       ]
     },
     "published_at": "2026-12-25",
-    "featured": true
+    "featured": true,
+    "topics": [
+      "development",
+      "emulation"
+    ]
   },
   {
     "slug": "thea1200-lanzamiento-firmware",
@@ -138,7 +142,8 @@
         "4": "More than a game carousel"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": []
   },
   {
     "slug": "aircorgi-multiplataforma",
@@ -187,7 +192,11 @@
         "2": "Exploration, rescue and flight control"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "christmas-defender-amiga",
@@ -236,7 +245,11 @@
         "2": "Forty stages and an AGA challenge"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "serena-os-amiga-beta",
@@ -284,7 +297,10 @@
         "2": "What changes for users and programmers"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "development"
+    ]
   },
   {
     "slug": "road-fighter-a500",
@@ -337,7 +353,11 @@
         "2": "The challenge of bringing an arcade game to OCS"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "project-genesis-spectrum-next",
@@ -381,7 +401,11 @@
         "2": "An action platformer with narrative ambition"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "volt-fox-spectrum",
@@ -425,7 +449,11 @@
         "2": "Two editions, one core concept"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "dare-driller-spectrum",
@@ -468,7 +496,10 @@
         "2": "A design built around minimal controls"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "development"
+    ]
   },
   {
     "slug": "hyper-valley-master-system",
@@ -516,7 +547,10 @@
         "2": "The philosophy of Caravan score attacks"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "development"
+    ]
   },
   {
     "slug": "marble-madness-2-amiga-alpha",
@@ -565,7 +599,11 @@
         "2": "From Atari hardware to Amiga AGA"
       }
     },
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "alex-kidd-gx",
@@ -611,7 +649,11 @@
       }
     ],
     "ai_assisted": true,
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "sonic-r-playstation",
@@ -659,7 +701,11 @@
         "url": "https://www.psxhomebrewgames.com/2026/12/two-sonic-r-ports-for-ps1-two-very.html"
       }
     ],
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "fluxdrive-amiga",
@@ -710,7 +756,8 @@
         "url": "https://www.amiga-news.de/en/news/AN-2026-12-00134-EN.html"
       }
     ],
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": []
   },
   {
     "slug": "space-pizza-next",
@@ -755,7 +802,10 @@
         "url": "https://spacepizza.co.uk/"
       }
     ],
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "development"
+    ]
   },
   {
     "slug": "radical-radial-arcade",
@@ -805,7 +855,8 @@
         "url": "https://www.timeextension.com/news/2026/12/nichibutsus-1982-arcade-release-radical-radial-gets-the-ps5-update-it-sorely-needs"
       }
     ],
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": []
   },
   {
     "slug": "guardirock-spectrum",
@@ -851,7 +902,11 @@
       }
     ],
     "ai_assisted": true,
-    "modified_at": "2026-12-24"
+    "modified_at": "2026-12-24",
+    "topics": [
+      "ai-lab",
+      "development"
+    ]
   },
   {
     "slug": "lakers-vs-celtics-amiga",
@@ -908,6 +963,10 @@
         "Both version 2.4 ADF disk images are available free of charge on itch.io, with an optional donation to support future conversions. The page also offers gameplay videos and screenshots from earlier tests. The promotional cover accompanying this article is our official itch.io artwork, made with AI assistance; it is not an in-game screenshot.",
         "We would love A500 and A1200 owners to share their results in the original Reddit discussion or the ZX Port Factory community: exact model, RAM, Kickstart, loading method and controller behaviour. Reproducible issues will help us improve the port. This is an unofficial fan conversion; trademarks and copyrights in the original game belong to their respective holders."
       ]
-    }
+    },
+    "topics": [
+      "development",
+      "studio"
+    ]
   }
 ]

@@ -1,0 +1,268 @@
+[
+  {
+    "route": "ai/",
+    "topic": "ai-news",
+    "es": {
+      "title": "Actualidad IA",
+      "description": "Nuevos modelos, agentes, IA local y herramientas creativas: qué cambia, qué se puede probar y qué aporta a la informática clásica y al desarrollo de juegos.",
+      "intro": "Seguimos los lanzamientos importantes de IA, tanto en la nube como en equipos locales. Distinguimos resultados publicados por los fabricantes de pruebas independientes; comparamos memoria, licencias, disponibilidad, calidad de código y coste cuando hay datos verificables."
+    },
+    "en": {
+      "title": "AI news",
+      "description": "New models, agents, local AI and creative tools: what changes, what can be tested and what it means for classic computing and game development.",
+      "intro": "We follow major AI releases, both cloud and local. We distinguish vendor-reported results from independent tests and compare memory, licences, availability, coding quality and cost when verifiable data is available."
+    },
+    "resources": [
+      [
+        "OpenAI",
+        "https://openai.com/news/",
+        "Modelos y herramientas",
+        "Models and tools"
+      ],
+      [
+        "Anthropic",
+        "https://www.anthropic.com/news",
+        "Claude y desarrollo",
+        "Claude and development"
+      ],
+      [
+        "Google DeepMind",
+        "https://blog.google/innovation-and-ai/",
+        "Gemini e investigación",
+        "Gemini and research"
+      ],
+      [
+        "Qwen",
+        "https://qwen.ai/",
+        "Modelos Qwen",
+        "Qwen models"
+      ],
+      [
+        "Hermes Agent",
+        "https://github.com/NousResearch/hermes-agent/releases",
+        "Versiones de agentes",
+        "Agent releases"
+      ],
+      [
+        "Ollama",
+        "https://github.com/ollama/ollama/releases",
+        "IA local",
+        "Local AI"
+      ],
+      [
+        "llama.cpp",
+        "https://github.com/ggml-org/llama.cpp/releases",
+        "Inferencia local",
+        "Local inference"
+      ]
+    ],
+    "briefs": [
+      {
+        "date": "2026-12-22",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "es": {
+          "title": "Gemini: cómo evoluciona el ajuste de modelos",
+          "text": "Google explica su proceso de entrenamiento posterior y la evolución de sus modelos. Una lectura técnica para entender cómo se evalúan los agentes y las tareas complejas."
+        },
+        "en": {
+          "title": "Gemini: how model post-training is evolving",
+          "text": "Google discusses post-training and model evolution. A technical read on the evaluation of agents and complex tasks."
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "es": {
+          "title": "Claude Opus 5.6 y Sonnet 5.6",
+          "text": "Anthropic anuncia dos modelos y atribuye mejoras a programación, análisis y tareas visuales. Interesa comprobarlos en compilación, depuración y desarrollo retro; aún no hemos realizado esas pruebas."
+        },
+        "en": {
+          "title": "Claude Opus 5.6 and Sonnet 5.6",
+          "text": "Anthropic announces two models and reports improvements in coding, analysis and visual tasks. It is worth testing them on compilation, debugging and retro development; we have not run those tests."
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "es": {
+          "title": "GPT-Live-1.2: conversación con vídeo",
+          "text": "OpenAI anuncia vídeo y voz simultáneos. Una posible aplicación es la asistencia visual al configurar equipos o depurar un montaje; no equivale a una prueba de fiabilidad en hardware retro."
+        },
+        "en": {
+          "title": "GPT-Live-1.2: video and conversation",
+          "text": "OpenAI announces simultaneous voice and video. A possible application is visual assistance with setup or debugging; this is not a reliability test on retro hardware."
+        }
+      }
+    ]
+  },
+  {
+    "route": "lab/",
+    "topic": "ai-lab",
+    "es": {
+      "title": "Laboratorio retro + IA",
+      "description": "Programación, ingeniería inversa legítima, modelos locales, herramientas para crear juegos, gráficos y sonido. Del código a la prueba en hardware real.",
+      "intro": "Aquí reunimos proyectos y técnicas reproducibles: limitaciones del Z80 y 68000, memoria, sprites, sonido, herramientas de desarrollo y pruebas. Identificamos la IA utilizada, el trabajo humano, la versión y los resultados realmente comprobados. Los proyectos sin IA también tienen su espacio."
+    },
+    "en": {
+      "title": "Retro + AI lab",
+      "description": "Programming, legitimate reverse engineering, local models and game, graphics and audio tools. From code to testing on real hardware.",
+      "intro": "We bring together reproducible projects and techniques: Z80 and 68000 constraints, memory, sprites, sound, development tools and tests. We identify AI use, human work, versions and actually verified results. Projects without AI belong here too."
+    },
+    "resources": [
+      [
+        "GB Studio",
+        "https://www.gbstudio.dev/docs/",
+        "Crea juegos de Game Boy",
+        "Game Boy creation"
+      ],
+      [
+        "Ghidra",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "Análisis de software autorizado",
+        "Authorised software analysis"
+      ],
+      [
+        "Hermes Agent",
+        "https://github.com/NousResearch/hermes-agent/releases",
+        "Agentes y automatización",
+        "Agents and automation"
+      ]
+    ]
+  },
+  {
+    "route": "emulation/",
+    "topic": "emulation",
+    "es": {
+      "title": "Emulación y herramientas retro",
+      "description": "Emuladores, compatibilidad, configuraciones, FPGA y herramientas para conservar y disfrutar de sistemas clásicos desde PC DOS hasta las recreativas.",
+      "intro": "La emulación no sustituye a la preservación del hardware original. Cubrimos compatibilidad, controles, latencia, configuración y fidelidad, indicando si la prueba se ha realizado en un emulador o en una máquina real. Usa únicamente software, ROM y firmware que estés autorizado a utilizar."
+    },
+    "en": {
+      "title": "Emulation and retro tools",
+      "description": "Emulators, compatibility, configuration, FPGA and tools for preserving and enjoying classic systems from DOS PCs to arcade machines.",
+      "intro": "Emulation does not replace preservation of original hardware. We cover compatibility, controls, latency, configuration and accuracy, distinguishing emulator tests from real-machine tests. Use only software, ROMs and firmware you are authorised to use."
+    },
+    "resources": [
+      [
+        "DOSBox Staging",
+        "https://www.dosbox-staging.org/",
+        "PC DOS",
+        "DOS PC"
+      ],
+      [
+        "ScummVM",
+        "https://www.scummvm.org/en/downloads/",
+        "Aventuras y juegos compatibles",
+        "Supported adventures and games"
+      ],
+      [
+        "MAME",
+        "https://www.mamedev.org/",
+        "Recreativas y otros sistemas",
+        "Arcade and other systems"
+      ],
+      [
+        "openMSX",
+        "https://openmsx.org/",
+        "Emulación MSX",
+        "MSX emulation"
+      ]
+    ]
+  },
+  {
+    "route": "preservation/",
+    "topic": "preservation",
+    "es": {
+      "title": "Preservación y cultura retro",
+      "description": "Historia de los videojuegos, prototipos, documentación, demoscene, archivos y conservación de ordenadores y consolas clásicas.",
+      "intro": "Nos interesa documentar quién creó un juego, en qué condiciones y qué versiones existieron. La conservación incluye manuales, revistas, soportes físicos, entrevistas, arte y código con autorización. No confundimos material recuperado con material de libre distribución; identificamos procedencia y derechos."
+    },
+    "en": {
+      "title": "Preservation and retro culture",
+      "description": "Video game history, prototypes, documentation, demoscene, archives and preservation of classic computers and consoles.",
+      "intro": "We document who made a game, under what conditions and which versions existed. Preservation includes manuals, magazines, physical media, interviews, art and authorised code. Recovered material is not necessarily freely distributable; we identify provenance and rights."
+    },
+    "resources": [
+      [
+        "Gaming Alexandria",
+        "https://www.gamingalexandria.com/wp/about-us/",
+        "Historia y conservación",
+        "History and preservation"
+      ],
+      [
+        "Demozoo",
+        "https://demozoo.org/",
+        "Producciones y cultura demoscene",
+        "Demoscene productions and culture"
+      ]
+    ]
+  },
+  {
+    "route": "agenda/",
+    "topic": "events",
+    "es": {
+      "title": "Agenda retro",
+      "description": "Encuentros, demoparties, concursos homebrew y calendarios de lanzamientos para seguir la actividad de la comunidad retro.",
+      "intro": "Consulta los calendarios de los organizadores antes de viajar o participar. Las fechas, sedes y plazos pueden cambiar; publicaremos eventos específicos cuando estén confirmados y con enlace oficial."
+    },
+    "en": {
+      "title": "Retro calendar",
+      "description": "Meetups, demoparties, homebrew competitions and release calendars to keep track of the retro community.",
+      "intro": "Check organisers' calendars before travelling or participating. Dates, venues and deadlines may change; we will publish specific confirmed events with official links."
+    },
+    "resources": [
+      [
+        "New Retro Calendar",
+        "https://newretrocalendar.com/this-week/",
+        "Lanzamientos de la semana",
+        "This week's releases"
+      ],
+      [
+        "Demozoo",
+        "https://demozoo.org/",
+        "Encuentros y demoparties",
+        "Meetups and demoparties"
+      ]
+    ]
+  },
+  {
+    "route": "downloads/",
+    "topic": "downloads",
+    "es": {
+      "title": "Retro Descargas",
+      "description": "Recursos oficiales para disfrutar y crear software retro: herramientas, emuladores, motores y juegos distribuidos por sus propios autores.",
+      "intro": "Este directorio enlaza a los proyectos originales. Comprueba los requisitos de cada versión, la licencia, los derechos y las instrucciones antes de descargar. No alojaremos ROM comerciales ni material sin permiso. Gratuito no significa necesariamente libre de derechos."
+    },
+    "en": {
+      "title": "Retro downloads",
+      "description": "Official resources for enjoying and creating retro software: tools, emulators, engines and games distributed by their own creators.",
+      "intro": "This directory links to original projects. Check version requirements, licences, rights and instructions before downloading. We do not host commercial ROMs or unauthorised material. Free of charge does not necessarily mean copyright-free."
+    },
+    "resources": [
+      [
+        "GB Studio",
+        "https://chrismaltby.itch.io/gb-studio",
+        "Motor de juegos Game Boy",
+        "Game Boy game engine"
+      ],
+      [
+        "ScummVM",
+        "https://www.scummvm.org/en/downloads/",
+        "Descargas oficiales",
+        "Official downloads"
+      ],
+      [
+        "DOSBox Staging",
+        "https://www.dosbox-staging.org/",
+        "Emulador DOS",
+        "DOS emulator"
+      ],
+      [
+        "Caviar Series",
+        "https://caviarseries.itch.io/",
+        "Catálogo del estudio; verifica cada licencia",
+        "Studio catalogue; check individual licences"
+      ]
+    ]
+  }
+]

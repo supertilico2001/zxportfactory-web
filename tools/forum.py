@@ -11,7 +11,7 @@ def render_forum(lang,news_url,radar_url):
     def e(v):return escape(str(v),quote=True)
     categories=json.loads((ROOT/'content/forum.json').read_text())
     lookup={c['id']:c for c in categories}
-    groups=[('AI + RETRO','IA + RETRO',('ai-retro',)),('RETRO SYSTEMS','PLATAFORMAS RETRO',('microcomputers','arcade-consoles')),('DEVELOPMENT & HARDWARE','TALLER RETRO',('development','hardware')),('CULTURE & COMMUNITY','CULTURA Y COMUNIDAD',('culture','caviar','community'))]
+    groups=[('AI NEWS & RETRO LAB','ACTUALIDAD IA Y LABORATORIO RETRO',('ai-retro',)),('RETRO SYSTEMS & GAMES','PLATAFORMAS Y JUEGOS RETRO',('microcomputers','arcade-consoles')),('DEVELOPMENT, HARDWARE & EMULATION','DESARROLLO, HARDWARE Y EMULACIÓN',('development','hardware')),('PRESERVATION & COMMUNITY','PRESERVACIÓN Y COMUNIDAD',('culture','community')),('CAVIAR SERIES','CAVIAR SERIES',('caviar',))]
     def category_link(slug):return FORUM+'/categories/'+slug
     def row(c):
         d=c[lang]; url=category_link(c['github_slug'])

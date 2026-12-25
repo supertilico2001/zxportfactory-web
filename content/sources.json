@@ -618,5 +618,167 @@
     "priority": 2,
     "verified_at": "2026-12-24",
     "feed_verified_at": "2026-12-24"
+  },
+  {
+    "name": "OpenAI",
+    "homepage": "https://openai.com/news/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Modelos y herramientas; consulta editorial de la fuente original.",
+    "description_en": "Models and tools; editorial review of the original source."
+  },
+  {
+    "name": "Anthropic",
+    "homepage": "https://www.anthropic.com/news",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Claude y desarrollo; consulta editorial de la fuente original.",
+    "description_en": "Claude and development; editorial review of the original source."
+  },
+  {
+    "name": "Google DeepMind",
+    "homepage": "https://blog.google/innovation-and-ai/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Gemini e investigación; consulta editorial de la fuente original.",
+    "description_en": "Gemini and research; editorial review of the original source."
+  },
+  {
+    "name": "Qwen",
+    "homepage": "https://qwen.ai/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Modelos Qwen; consulta editorial de la fuente original.",
+    "description_en": "Qwen models; editorial review of the original source."
+  },
+  {
+    "name": "Hermes Agent",
+    "homepage": "https://github.com/NousResearch/hermes-agent/releases",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Versiones de agentes; consulta editorial de la fuente original.",
+    "description_en": "Agent releases; editorial review of the original source."
+  },
+  {
+    "name": "Ollama",
+    "homepage": "https://github.com/ollama/ollama/releases",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "IA local; consulta editorial de la fuente original.",
+    "description_en": "Local AI; editorial review of the original source."
+  },
+  {
+    "name": "llama.cpp",
+    "homepage": "https://github.com/ggml-org/llama.cpp/releases",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-news",
+    "description_es": "Inferencia local; consulta editorial de la fuente original.",
+    "description_en": "Local inference; editorial review of the original source."
+  },
+  {
+    "name": "GB Studio",
+    "homepage": "https://www.gbstudio.dev/docs/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-lab",
+    "description_es": "Crea juegos de Game Boy; consulta editorial de la fuente original.",
+    "description_en": "Game Boy creation; editorial review of the original source."
+  },
+  {
+    "name": "Ghidra",
+    "homepage": "https://github.com/NationalSecurityAgency/ghidra",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "ai-lab",
+    "description_es": "Análisis de software autorizado; consulta editorial de la fuente original.",
+    "description_en": "Authorised software analysis; editorial review of the original source."
+  },
+  {
+    "name": "DOSBox Staging",
+    "homepage": "https://www.dosbox-staging.org/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "emulation",
+    "description_es": "PC DOS; consulta editorial de la fuente original.",
+    "description_en": "DOS PC; editorial review of the original source."
+  },
+  {
+    "name": "ScummVM",
+    "homepage": "https://www.scummvm.org/en/downloads/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "emulation",
+    "description_es": "Aventuras y juegos compatibles; consulta editorial de la fuente original.",
+    "description_en": "Supported adventures and games; editorial review of the original source."
+  },
+  {
+    "name": "MAME",
+    "homepage": "https://www.mamedev.org/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "emulation",
+    "description_es": "Recreativas y otros sistemas; consulta editorial de la fuente original.",
+    "description_en": "Arcade and other systems; editorial review of the original source."
+  },
+  {
+    "name": "openMSX",
+    "homepage": "https://openmsx.org/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "emulation",
+    "description_es": "Emulación MSX; consulta editorial de la fuente original.",
+    "description_en": "MSX emulation; editorial review of the original source."
+  },
+  {
+    "name": "Gaming Alexandria",
+    "homepage": "https://www.gamingalexandria.com/wp/about-us/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "preservation",
+    "description_es": "Historia y conservación; consulta editorial de la fuente original.",
+    "description_en": "History and preservation; editorial review of the original source."
+  },
+  {
+    "name": "Demozoo",
+    "homepage": "https://demozoo.org/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "preservation",
+    "description_es": "Producciones y cultura demoscene; consulta editorial de la fuente original.",
+    "description_en": "Demoscene productions and culture; editorial review of the original source."
+  },
+  {
+    "name": "New Retro Calendar",
+    "homepage": "https://newretrocalendar.com/this-week/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "events",
+    "description_es": "Lanzamientos de la semana; consulta editorial de la fuente original.",
+    "description_en": "This week's releases; editorial review of the original source."
+  },
+  {
+    "name": "GB Studio",
+    "homepage": "https://chrismaltby.itch.io/gb-studio",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "downloads",
+    "description_es": "Motor de juegos Game Boy; consulta editorial de la fuente original.",
+    "description_en": "Game Boy game engine; editorial review of the original source."
+  },
+  {
+    "name": "Caviar Series",
+    "homepage": "https://caviarseries.itch.io/",
+    "lang": "en",
+    "mode": "manual",
+    "topic": "downloads",
+    "description_es": "Catálogo del estudio; verifica cada licencia; consulta editorial de la fuente original.",
+    "description_en": "Studio catalogue; check individual licences; editorial review of the original source."
   }
 ]

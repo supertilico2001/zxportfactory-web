@@ -10,7 +10,10 @@
         "Desarrollo asistido por IA",
         "Agentes y modelos locales",
         "IA para gráficos, sonido y código",
-        "Experimentos y comparativas"
+        "Experimentos y comparativas",
+        "Últimas novedades IA: GPT, Claude, Gemini, Qwen",
+        "Modelos locales, agentes Hermes y comparativas",
+        "IA aplicada a código, gráficos y música"
       ]
     },
     "en": {
@@ -20,7 +23,10 @@
         "AI-assisted development",
         "Agents and local models",
         "AI for art, sound and code",
-        "Experiments and comparisons"
+        "Experiments and comparisons",
+        "Latest AI news: GPT, Claude, Gemini, Qwen",
+        "Local models, Hermes agents and benchmarks",
+        "AI for code, graphics and music"
       ]
     },
     "github_slug": "ai-retro",
@@ -60,7 +66,9 @@
         "Commodore Amiga",
         "Commodore 64 / VIC-20",
         "Amstrad CPC / MSX",
-        "Atari y otros micros"
+        "Atari y otros micros",
+        "PC DOS / Windows clásico",
+        "C64, Amstrad CPC, MSX, Atari y otros micros"
       ]
     },
     "en": {
@@ -71,7 +79,9 @@
         "Commodore Amiga",
         "Commodore 64 / VIC-20",
         "Amstrad CPC / MSX",
-        "Atari and other micros"
+        "Atari and other micros",
+        "Classic DOS / Windows PC",
+        "C64, Amstrad CPC, MSX, Atari and other computers"
       ]
     },
     "github_slug": "classic-microcomputers",
@@ -103,7 +113,9 @@
         "Nintendo / Sega",
         "PlayStation y otras consolas",
         "Neo Geo y arcade",
-        "Lanzamientos y curiosidades"
+        "Lanzamientos y curiosidades",
+        "Nintendo, Sega, PlayStation, Neo Geo y recreativas",
+        "Homebrew, ports y lanzamientos"
       ]
     },
     "en": {
@@ -113,7 +125,9 @@
         "Nintendo / Sega",
         "PlayStation and other consoles",
         "Neo Geo and arcade",
-        "Releases and discoveries"
+        "Releases and discoveries",
+        "Nintendo, Sega, PlayStation, Neo Geo and arcade",
+        "Homebrew, ports and releases"
       ]
     },
     "github_slug": "consoles-arcade",
@@ -130,7 +144,9 @@
         "Programación y ensamblador",
         "Homebrew y ports",
         "Herramientas y documentación",
-        "Pruebas, optimización y depuración"
+        "Pruebas, optimización y depuración",
+        "Programación sin IA y asistida por IA",
+        "Ingeniería inversa autorizada, motores, demos y herramientas"
       ]
     },
     "en": {
@@ -140,7 +156,9 @@
         "Programming and assembly",
         "Homebrew and ports",
         "Tools and documentation",
-        "Testing, optimisation and debugging"
+        "Testing, optimisation and debugging",
+        "Programming with and without AI",
+        "Authorised reverse engineering, engines, demos and tools"
       ]
     },
     "github_slug": "development-lab",
@@ -157,7 +175,9 @@
         "THEA1200 y sistemas modernos",
         "FPGA y aceleradoras",
         "Restauración y periféricos",
-        "Emuladores y preservación"
+        "Emuladores y preservación",
+        "FPGA, nuevos equipos, reparaciones y emulación",
+        "Configuraciones y pruebas en hardware real"
       ]
     },
     "en": {
@@ -167,7 +187,9 @@
         "THEA1200 and modern systems",
         "FPGA and accelerators",
         "Restoration and peripherals",
-        "Emulators and preservation"
+        "Emulators and preservation",
+        "FPGA, new machines, repairs and emulation",
+        "Configuration and real hardware tests"
       ]
     },
     "github_slug": "hardware-emulation",
@@ -184,7 +206,9 @@
         "Música IA / chiptune",
         "Demos y arte pixelado",
         "Podcast y Retro TV",
-        "Coleccionismo e historia"
+        "Coleccionismo e historia",
+        "Preservación, historia, prototipos y demoscene",
+        "Música retro e IA, entrevistas y archivos"
       ]
     },
     "en": {
@@ -194,7 +218,9 @@
         "AI music / chiptune",
         "Demos and pixel art",
         "Podcast and Retro TV",
-        "Collecting and history"
+        "Collecting and history",
+        "Preservation, history, prototypes and demoscene",
+        "Retro and AI music, interviews and archives"
       ]
     },
     "github_slug": "retro-culture",
@@ -238,7 +264,9 @@
         "Presentaciones",
         "Noticias y debates",
         "Sugerencias y correcciones",
-        "Normas y ayuda"
+        "Normas y ayuda",
+        "Agenda, ferias y concursos",
+        "Recursos y descargas autorizadas"
       ]
     },
     "en": {
@@ -248,7 +276,9 @@
         "Introductions",
         "News and discussion",
         "Suggestions and corrections",
-        "Rules and help"
+        "Rules and help",
+        "Calendar, fairs and competitions",
+        "Resources and authorised downloads"
       ]
     },
     "github_slug": "retro-community",

@@ -552,3 +552,10 @@ h1,h2,h3{font-weight:700;line-height:1.22;letter-spacing:-.025em}
 @media(max-width:900px){.editorial-layout{grid-template-columns:minmax(0,1fr);gap:22px}.editorial-rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
 @media(max-width:580px){.editorial-rail{grid-template-columns:1fr}.news-feed .card{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:14px 0}.news-feed .card h3{font-size:18px}.news-feed .card p{font-size:14px}.news-feed .card-source{gap:5px}.news-feed .card-source .source-name{display:block;margin:0}.story-media .image-label{font-size:9px;padding:3px 4px;bottom:3px;right:3px}.article-body{font-size:16px;line-height:1.8;letter-spacing:normal;padding:24px 18px}.article .lead{font-size:17px}}
 @media(max-width:365px){.news-feed .card{grid-template-columns:88px minmax(0,1fr)}.news-feed .card h3{font-size:17px}}
+
+/* Expanded editorial navigation: show every section without a desktop horizontal scroll. */
+@media(min-width:801px){
+ .nav-links{flex-wrap:wrap;row-gap:0;column-gap:17px;overflow:visible;padding-block:4px}
+ .nav a{min-height:34px;padding:5px 0;font-size:14px}
+ .nav .search-open{align-self:stretch}
+}
