@@ -23,6 +23,10 @@
         "Montoya explica en la ficha que empleó ChatGPT para pasar el código de JavaScript a ensamblador y adaptar los gráficos a la resolución de Game Boy Color. También declara asistencia de IA en la música y en nuevas funciones, entre ellas un tutorial interactivo, la comunicación multijugador y un menú de depuración.",
         "Es un ejemplo documentado de cómo un autor puede recurrir a herramientas actuales para trabajar con hardware clásico. No sabemos qué proporción del código fue escrita o revisada manualmente. Tampoco hemos comprobado la sincronización entre dos consolas reales; la descripción de estas funciones procede del creador.",
         "La descarga que ofrece el propio autor a partir de 4,99 dólares incluye una ROM de 64 kB y la banda sonora en MP3. Montoya pregunta a sus lectores si estarían interesados en una futura edición física. Por ahora es una consulta de interés, no un anuncio confirmado de fabricación."
+      ],
+      "highlights": [
+        "conectar dos mediante el cable de enlace",
+        "una ROM de 64 kB"
       ]
     },
     "en": {
@@ -39,6 +43,10 @@
         "Montoya explains on the game page that he used ChatGPT to move the code from JavaScript to assembly and adapt the graphics to the Game Boy Color screen. He also discloses AI assistance with the soundtrack and features including an interactive tutorial, multiplayer communication and a debugging menu.",
         "It is a documented example of a creator applying current tools to classic hardware. We do not know how much code was manually written or reviewed. Nor have we verified synchronization between two actual consoles; the description of these features comes from the game’s creator.",
         "The creator sells a download starting at $4.99 that includes a 64 kB ROM and the soundtrack in MP3 format. Montoya is asking readers whether they would be interested in a future physical edition. That is a request for expressions of interest, rather than a confirmed manufacturing announcement."
+      ],
+      "highlights": [
+        "connecting two handhelds with a link cable",
+        "a 64 kB ROM"
       ]
     },
     "published_at": "2026-12-25",
@@ -81,6 +89,10 @@
         "Los juegos de Atari 2600 de las colecciones Atari 1 y 2 y Activision 1 a 3 incorporan una indicación visual de los selectores de dificultad. En títulos compatibles se añade además juego por turnos para dos personas en la misma portátil. Es una forma de recuperar partidas compartidas sin depender de un segundo dispositivo.",
         "La lista de correcciones incluye problemas de progreso en The Last Ninja 2 para C64, controles de Iridis Alpha y Battletoads Arcade, y una pausa inesperada en The Chaos Engine. Roguecraft DX recibe una función para suspender y retomar la sesión. También hay actualizaciones en los paquetes de Banjo-Kazooie y DOOM citados en las notas.",
         "El fabricante ofrece los actualizadores en su página de soporte. Conviene identificar la edición de la consola y consultar las instrucciones que le corresponden antes de empezar. Hemos contrastado las notas oficiales con la información publicada por Time Extension, pero no hemos instalado el firmware en hardware propio."
+      ],
+      "highlights": [
+        "modo AES",
+        "juego por turnos para dos personas"
       ]
     },
     "en": {
@@ -97,6 +109,10 @@
         "Atari 2600 titles on Atari Collections 1 and 2 and Activision Collections 1 through 3 gain a visual indication of the difficulty switch settings. Supported titles also receive alternating two-player play using a single handheld. That is a welcome way to share classic games without requiring a second device.",
         "The list of corrections covers a progression problem in the C64 version of The Last Ninja 2, controls in Iridis Alpha and Battletoads Arcade, and an unintended pause in The Chaos Engine. Roguecraft DX receives a way to suspend and resume play. The notes also list updates to the Banjo-Kazooie and DOOM collections.",
         "The manufacturer provides firmware updaters on its support page. Owners should identify their console edition and read the appropriate instructions before starting. We have cross-checked the official notes against Time Extension’s reporting, but have not installed the firmware on our own hardware."
+      ],
+      "highlights": [
+        "an AES mode",
+        "alternating two-player play"
       ]
     },
     "published_at": "2026-12-25",
@@ -135,6 +151,10 @@
         "Para una conversión destinada a Spectrum, C64 o Amiga, esa capacidad puede permitir reunir documentación técnica, interfaces del motor y registros del emulador en una misma sesión. Una aplicación práctica sería pedir al modelo que revise una rutina de vídeo, identifique relaciones con otros módulos y proponga una prueba concreta, en lugar de encargarle una reescritura completa.",
         "El contexto amplio tampoco corrige por sí solo las diferencias de arquitectura entre plataformas. Una rutina que funciona en un ordenador actual puede exceder la memoria o el presupuesto de ciclos de una máquina de ocho bits. La comprobación sigue pasando por ensamblar, medir y ejecutar el resultado en el destino.",
         "Una comparación útil entre Opus y Sonnet debería partir del mismo código y las mismas pruebas: errores de compilación, tamaño del binario, tiempos medidos en emulador y casos que fallen en hardware. Así se podría valorar también el coste de cada corrección. No hemos realizado ese ensayo; son criterios para una evaluación futura, no resultados."
+      ],
+      "highlights": [
+        "Claude Opus 5.6 y Claude Sonnet 5.6",
+        "ventana de contexto de un millón de tokens"
       ]
     },
     "en": {
@@ -151,6 +171,10 @@
         "For a conversion targeting the Spectrum, C64 or Amiga, such capacity could bring technical references, engine interfaces and emulator logs into one session. A practical task would be to ask the model to review a video routine, identify dependencies and suggest a focused test, rather than commissioning an entire rewrite.",
         "A larger context does not automatically solve architectural differences between machines. A routine that works on a modern computer may exceed the memory or cycle budget of an eight-bit system. Validation still requires assembling, measuring and running the result on its target.",
         "A useful comparison between Opus and Sonnet would begin with identical source code and test cases. Compilation errors, binary size, measured emulator timings and failures on real hardware would provide meaningful evidence. That would also help assess the cost of each successful fix. We have not performed that test; these are evaluation criteria, not measured results."
+      ],
+      "highlights": [
+        "Claude Opus 5.6 and Claude Sonnet 5.6",
+        "one-million-token context window"
       ]
     },
     "published_at": "2026-12-25",
@@ -283,7 +307,11 @@
       "seo_title": "THEA1200: lanzamiento y firmware 1.0.5",
       "subheadings": {
         "4": "Mucho más que un menú de juegos"
-      }
+      },
+      "highlights": [
+        "25 juegos incluidos",
+        "Workbench 3.1"
+      ]
     },
     "en": {
       "title": "THEA1200: the new Amiga recreation is here",
@@ -300,7 +328,11 @@
       "seo_title": "THEA1200: launch and firmware 1.0.5",
       "subheadings": {
         "4": "More than a game carousel"
-      }
+      },
+      "highlights": [
+        "25 included games",
+        "Workbench 3.1"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": []
@@ -335,7 +367,10 @@
       "seo_title": "Aircorgi llega a Amiga y Atari",
       "subheadings": {
         "2": "Exploración, rescate y control del vuelo"
-      }
+      },
+      "highlights": [
+        "Las versiones para Amiga y Atari"
+      ]
     },
     "en": {
       "title": "Aircorgi expands to Amiga and Atari",
@@ -350,7 +385,10 @@
       "seo_title": "Aircorgi arrives on Amiga and Atari",
       "subheadings": {
         "2": "Exploration, rescue and flight control"
-      }
+      },
+      "highlights": [
+        "Amiga and Atari builds"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -388,7 +426,11 @@
       "seo_title": "Christmas Defender para Amiga AGA",
       "subheadings": {
         "2": "Cuarenta fases y una prueba para AGA"
-      }
+      },
+      "highlights": [
+        "40 fases distribuidas en cinco mundos",
+        "2 MB de Chip RAM y modo PAL"
+      ]
     },
     "en": {
       "title": "Christmas Defender: festive Amiga AGA action",
@@ -403,7 +445,11 @@
       "seo_title": "Christmas Defender for Amiga AGA",
       "subheadings": {
         "2": "Forty stages and an AGA challenge"
-      }
+      },
+      "highlights": [
+        "40-stage campaign across five worlds",
+        "2 MB of Chip RAM and PAL"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -440,7 +486,11 @@
       "seo_title": "Serena OS: primera beta para Amiga",
       "subheadings": {
         "2": "Qué cambia para usuarios y programadores"
-      }
+      },
+      "highlights": [
+        "primera beta de Serena OS",
+        "soporte para el 68060 real"
+      ]
     },
     "en": {
       "title": "Serena OS enters beta on Amiga",
@@ -455,7 +505,11 @@
       "seo_title": "Serena OS: first Amiga beta",
       "subheadings": {
         "2": "What changes for users and programmers"
-      }
+      },
+      "highlights": [
+        "first beta of Serena OS",
+        "support for real 68060 processors"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -496,7 +550,10 @@
       "seo_title": "Road Fighter llega al Amiga 500",
       "subheadings": {
         "2": "El reto de llevar una recreativa al OCS"
-      }
+      },
+      "highlights": [
+        "512 KB de Chip RAM más 512 KB de memoria lenta"
+      ]
     },
     "en": {
       "title": "Road Fighter: a classic arcade racer comes to Amiga 500",
@@ -511,7 +568,10 @@
       "seo_title": "Road Fighter on Amiga 500",
       "subheadings": {
         "2": "The challenge of bringing an arcade game to OCS"
-      }
+      },
+      "highlights": [
+        "512 KB of Chip RAM plus 512 KB of slow expansion RAM"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -544,7 +604,10 @@
       "seo_title": "Project Genesis para ZX Spectrum Next",
       "subheadings": {
         "2": "Un plataformas con ambición narrativa"
-      }
+      },
+      "highlights": [
+        "un Next con 2 MB de RAM, sin necesidad de Raspberry Pi"
+      ]
     },
     "en": {
       "title": "Project Genesis: a new Spectrum Next adventure",
@@ -559,7 +622,10 @@
       "seo_title": "Project Genesis for Spectrum Next",
       "subheadings": {
         "2": "An action platformer with narrative ambition"
-      }
+      },
+      "highlights": [
+        "a Next with 2 MB of RAM and no Raspberry Pi"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -592,7 +658,10 @@
       "seo_title": "VOLT FOX: laberintos para ZX Spectrum",
       "subheadings": {
         "2": "Dos ediciones, un planteamiento común"
-      }
+      },
+      "highlights": [
+        "ZX Spectrum de 48K y 128K"
+      ]
     },
     "en": {
       "title": "VOLT FOX: neon mazes for 48K and 128K Spectrum",
@@ -607,7 +676,10 @@
       "seo_title": "VOLT FOX: mazes for ZX Spectrum",
       "subheadings": {
         "2": "Two editions, one core concept"
-      }
+      },
+      "highlights": [
+        "48K and 128K ZX Spectrum"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -639,7 +711,11 @@
       "seo_title": "Dare Driller: juego BASIC para Spectrum",
       "subheadings": {
         "2": "Un diseño que comprime los controles"
-      }
+      },
+      "highlights": [
+        "juego de una sola tecla realizado en BASIC",
+        "formato TAP"
+      ]
     },
     "en": {
       "title": "Dare Driller: a one-key Spectrum adventure",
@@ -654,7 +730,11 @@
       "seo_title": "Dare Driller: a Spectrum BASIC game",
       "subheadings": {
         "2": "A design built around minimal controls"
-      }
+      },
+      "highlights": [
+        "one-key BASIC game",
+        "TAP version"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -690,7 +770,11 @@
       "seo_title": "Hyper Valley para Sega Master System",
       "subheadings": {
         "2": "La filosofía de las partidas Caravan"
-      }
+      },
+      "highlights": [
+        "sesiones de dos y cinco minutos",
+        "60 Hz (NTSC)"
+      ]
     },
     "en": {
       "title": "Hyper Valley: a new Master System shoot ’em up",
@@ -705,7 +789,11 @@
       "seo_title": "Hyper Valley for Sega Master System",
       "subheadings": {
         "2": "The philosophy of Caravan score attacks"
-      }
+      },
+      "highlights": [
+        "two-minute and five-minute sessions",
+        "60 Hz (NTSC)"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -742,7 +830,10 @@
       "seo_title": "Marble Madness 2: alpha para Amiga",
       "subheadings": {
         "2": "Del hardware Atari al Amiga AGA"
-      }
+      },
+      "highlights": [
+        "una alpha de la conversión para Amiga A1200"
+      ]
     },
     "en": {
       "title": "Marble Madness 2: an Amiga port in development",
@@ -757,7 +848,10 @@
       "seo_title": "Marble Madness 2: Amiga alpha",
       "subheadings": {
         "2": "From Atari hardware to Amiga AGA"
-      }
+      },
+      "highlights": [
+        "an alpha of the Amiga A1200 adaptation"
+      ]
     },
     "modified_at": "2026-12-24",
     "topics": [
@@ -786,7 +880,11 @@
       ],
       "subheadings": {
         "2": "Conversión nativa y papel de la IA"
-      }
+      },
+      "highlights": [
+        "Amstrad GX4000 y la familia CPC Plus",
+        "los diecisiete niveles de la aventura original"
+      ]
     },
     "en": {
       "title": "Alex Kidd makes the leap to Amstrad GX4000",
@@ -800,7 +898,11 @@
       ],
       "subheadings": {
         "2": "Native conversion and the role of AI"
-      }
+      },
+      "highlights": [
+        "Amstrad GX4000 and CPC Plus family",
+        "all seventeen levels of the original adventure"
+      ]
     },
     "related_sources": [
       {
@@ -837,7 +939,10 @@
       "seo_title": "Sonic R para PlayStation: dos ports",
       "subheadings": {
         "2": "Dos enfoques y resultados diferentes"
-      }
+      },
+      "highlights": [
+        "dos conversiones de aficionados de Sonic R para PlayStation"
+      ]
     },
     "en": {
       "title": "Two homebrew projects bring Sonic R to PlayStation",
@@ -852,7 +957,10 @@
       "seo_title": "Sonic R on PlayStation: two homebrew ports",
       "subheadings": {
         "2": "Two approaches, different results"
-      }
+      },
+      "highlights": [
+        "two fan conversions of Sonic R for PlayStation"
+      ]
     },
     "ai_assisted": true,
     "related_sources": [
@@ -889,7 +997,11 @@
       "seo_title": "FluxDrive: disquetera para Amiga 500",
       "subheadings": {
         "2": "Escritura de discos y revisiones de hardware"
-      }
+      },
+      "highlights": [
+        "emulador de disquetera para Amiga 500",
+        "un único ESP32-S3"
+      ]
     },
     "en": {
       "title": "FluxDrive explores a new floppy drive for the Amiga 500",
@@ -904,7 +1016,11 @@
       "seo_title": "FluxDrive: Amiga 500 floppy emulator",
       "subheadings": {
         "2": "Disk writing and board revisions"
-      }
+      },
+      "highlights": [
+        "Amiga 500 floppy-drive emulator",
+        "a single ESP32-S3"
+      ]
     },
     "related_sources": [
       {
@@ -940,7 +1056,10 @@
       ],
       "subheadings": {
         "2": "Pilotaje, puntuación y plataforma"
-      }
+      },
+      "highlights": [
+        "cuarenta niveles"
+      ]
     },
     "en": {
       "title": "Space Pizza arrives on ZX Spectrum Next",
@@ -954,7 +1073,10 @@
       ],
       "subheadings": {
         "2": "Piloting, scoring and platform"
-      }
+      },
+      "highlights": [
+        "forty levels"
+      ]
     },
     "related_sources": [
       {
@@ -989,7 +1111,10 @@
       "seo_title": "Radical Radial vuelve en Arcade Archives",
       "subheadings": {
         "2": "Una reedición y su contexto histórico"
-      }
+      },
+      "highlights": [
+        "PlayStation 5 y Nintendo Switch 2"
+      ]
     },
     "en": {
       "title": "Radical Radial returns from the arcades",
@@ -1003,7 +1128,10 @@
       ],
       "subheadings": {
         "2": "A reissue and its historical context"
-      }
+      },
+      "highlights": [
+        "PlayStation 5 and Nintendo Switch 2"
+      ]
     },
     "related_sources": [
       {
@@ -1039,7 +1167,10 @@
       ],
       "subheadings": {
         "2": "Distintos caminos para volver a los clásicos"
-      }
+      },
+      "highlights": [
+        "Green Beret 128K Deluxe"
+      ]
     },
     "en": {
       "title": "GuardiRock revisits ZX Spectrum classics",
@@ -1053,7 +1184,10 @@
       ],
       "subheadings": {
         "2": "Different ways of revisiting classics"
-      }
+      },
+      "highlights": [
+        "Green Beret 128K Deluxe"
+      ]
     },
     "related_sources": [
       {
@@ -1102,6 +1236,10 @@
         "La ficha oficial anuncia actualmente la versión 2.4. Además de los ajustes anteriores, ahora admite el joystick en cualquiera de los dos puertos y permite llegar al partido sin tocar el teclado. Con un mando de un botón, una pulsación breve sirve para pasar y una prolongada para tirar; con dos botones, el primero realiza el tiro y el segundo el pase. En partidas con dos joysticks, quien pulse Fire primero en la pantalla de título se convierte en JOYSTICK 1. La corrección aún requiere más pruebas en Amigas físicos.",
         "Las dos imágenes de disco ADF de la versión 2.4 se ofrecen gratuitamente en itch.io, con una donación voluntaria para apoyar nuevas conversiones. Allí también pueden consultarse vídeos de juego y capturas de las pruebas anteriores. La portada promocional que acompaña este artículo es la de nuestra ficha de itch.io, creada con asistencia de IA; no es una captura del juego.",
         "Nos gustaría que los propietarios de un A500 o A1200 compartieran sus resultados en el hilo original o en la comunidad de ZX Port Factory: modelo exacto, RAM, Kickstart, sistema de carga y comportamiento de los mandos. Cualquier fallo reproducible ayudará a mejorar el port. Se trata de una adaptación de aficionados, sin carácter oficial; las marcas y derechos del juego original corresponden a sus respectivos titulares."
+      ],
+      "highlights": [
+        "La edición A500 requiere al menos 1 MB de RAM",
+        "admite el joystick en cualquiera de los dos puertos"
       ]
     },
     "en": {
@@ -1122,6 +1260,10 @@
         "The official project page now lists version 2.4. Alongside previous fixes, either joystick port is supported and players can reach the match without using the keyboard. With a one-button controller, a quick press passes and a longer press shoots; with two buttons, the first shoots and the second passes. In two-joystick games, the player who presses Fire first on the title screen becomes JOYSTICK 1. The fix still needs further testing on physical Amigas.",
         "Both version 2.4 ADF disk images are available free of charge on itch.io, with an optional donation to support future conversions. The page also offers gameplay videos and screenshots from earlier tests. The promotional cover accompanying this article is our official itch.io artwork, made with AI assistance; it is not an in-game screenshot.",
         "We would love A500 and A1200 owners to share their results in the original Reddit discussion or the ZX Port Factory community: exact model, RAM, Kickstart, loading method and controller behaviour. Reproducible issues will help us improve the port. This is an unofficial fan conversion; trademarks and copyrights in the original game belong to their respective holders."
+      ],
+      "highlights": [
+        "The A500 edition requires at least 1 MB of RAM",
+        "either joystick port is supported"
       ]
     },
     "topics": [
