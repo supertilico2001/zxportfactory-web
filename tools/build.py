@@ -145,7 +145,8 @@ def page(lang,r,title,desc,body,story=None):
     # Public Google Search Console URL-prefix ownership tag. Keep on the root homepage.
     verification='<meta name="google-site-verification" content="O1ypfQi3pZvRfkGQRT2_fcWFxoH1zM2W9P3YWhlCb0k" />' if lang=="es" and not r else ""
     home_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"home.css")}">' if not r else ''
-    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}<script src="{versioned_asset(fd,"app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
+    ad_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"retelia.css")}">' if not r or story else ''
+    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}{ad_style}<script src="{versioned_asset(fd,"app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
     write(path,doc)
 def image_src(im,fd):
     return link(fd,im['local']) if im.get('local') else im['url']
@@ -206,6 +207,29 @@ def editorial_rail(lang,fd):
         return lr(lang,fd,path)+sep+query
     topics=''.join(f'<a href="{href(r)}">{tr(lang,es,en)} <span aria-hidden="true">→</span></a>' for r,es,en in links)
     return f'<aside class="editorial-rail" aria-label="{tr(lang,"Explorar la revista","Explore the magazine")}"><section class="rail-panel"><h2>{tr(lang,"Explora la escena","Explore the scene")}</h2><div class="rail-links">{topics}</div></section><section class="rail-panel rail-studio"><span class="rail-kicker">Slider &amp; Wolfman</span><h2>ZX Port Factory</h2><p>{tr(lang,"Nuestro estudio de conversiones y desarrollo retro.","Our retro development and porting studio.")}</p><a href="{lr(lang,fd,"studio/")}">{tr(lang,"Visitar el estudio","Visit the studio")} →</a></section><section class="rail-panel"><h2>{tr(lang,"La comunidad","The community")}</h2><div class="rail-links"><a href="{lr(lang,fd,"community/")}">{tr(lang,"Foro retro e IA","Retro & AI forum")} →</a><a href="{lr(lang,fd,"music/")}">{tr(lang,"Música IA","AI Music")} →</a><a href="{lr(lang,fd,"podcast/")}">Podcast →</a><a href="{lr(lang,fd,"tv/")}">Retro TV →</a><a href="{lr(lang,fd,"feed.xml")}">RSS →</a></div></section></aside>'
+def retelia_banner(lang, fd, placement):
+    if placement == 'cover':
+        category, photo = 'componentes-de-ordenador', 'components'
+        title = tr(lang, 'Monta tu próximo equipo', 'Build your next PC')
+        action = tr(lang, 'Explorar componentes', 'Browse components')
+    else:
+        category, photo = 'perifericos/monitores', 'monitor'
+        title = tr(lang, 'Cada píxel cuenta', 'Every pixel counts')
+        action = tr(lang, 'Ver monitores', 'Browse monitors')
+    assets = 'assets/retelia/'
+    label = tr(lang, 'Publicidad', 'Advertisement')
+    return f'''<aside class="retelia-banner retelia-banner--{placement}" aria-label="{label} · Retelia">
+      <a href="https://retelia.com/{category}" rel="sponsored noreferrer">
+        <span class="retelia-banner__brand">
+          <img src="{link(fd, assets+'logo.svg')}" width="28" height="28" alt="">
+          <span><small>{label}</small><strong>Retelia</strong></span>
+        </span>
+        <span class="retelia-banner__offer">
+          <strong>{title}</strong><span class="retelia-banner__cta">{action} <span aria-hidden="true">→</span></span>
+        </span>
+        <img class="retelia-banner__product" src="{link(fd, assets+photo+'.jpg')}" width="381" height="492" alt="">
+      </a>
+    </aside>'''
 def cover(lang,fd,rows):
     return '<section class="cover-section"><div class="cover-heading"><h1>'+tr(lang,'La escena retro, hoy','The retro scene, today')+'</h1><a href="'+lr(lang,fd,'news/')+'">'+tr(lang,'Todas las noticias','All news')+' →</a></div><div class="cover-mosaic">'+card(lang,rows[0],fd,'h2')+'<div class="cover-secondary">'+''.join(card(lang,a,fd,'h2') for a in rows[1:])+'</div></div></section>'
 def highlight_text(text,phrases):
@@ -237,7 +261,7 @@ for lang in ('es','en'):
         alternate=next((a for a in items[3:9] if a['date']==top[2]['date'] and a['platform'] not in {b['platform'] for b in top}),None)
         if alternate:top=top[:2]+[alternate]
     latest=[a for a in items if a not in top][:6]
-    homepage=cover(lang,fd,top)+'<section id="latest" class="section">'+sectionhead(lang,tr(lang,'Últimas noticias','Latest news'),fd,'news/')+'<div class="editorial-layout"><div>'+newsfeed(lang,fd,latest)+'</div>'+editorial_rail(lang,fd)+'</div></section><section class="section">'+sectionhead(lang,tr(lang,'Explora por plataforma','Explore by platform'),fd,'platforms/')+platforms(lang,fd)+'</section><section class="section">'+sectionhead(lang,tr(lang,'Más allá de las noticias','Beyond the news'),fd)+feature(lang,fd)+'</section>'+studio(lang,fd)
+    homepage=cover(lang,fd,top)+retelia_banner(lang,fd,'cover')+'<section id="latest" class="section">'+sectionhead(lang,tr(lang,'Últimas noticias','Latest news'),fd,'news/')+'<div class="editorial-layout"><div>'+newsfeed(lang,fd,latest)+'</div>'+editorial_rail(lang,fd)+'</div></section><section class="section">'+sectionhead(lang,tr(lang,'Explora por plataforma','Explore by platform'),fd,'platforms/')+platforms(lang,fd)+'</section><section class="section">'+sectionhead(lang,tr(lang,'Más allá de las noticias','Beyond the news'),fd)+feature(lang,fd)+'</section>'+studio(lang,fd)
     page(lang,'',tr(lang,'Noticias, homebrew y cultura retro','News, homebrew and retro culture'),tr(lang,'Noticias y lanzamientos de videojuegos retro, homebrew, ports, hardware, microordenadores, consolas clásicas y recreativas.','Discover retro gaming news, homebrew releases, game ports, classic consoles, home computers, arcade games and hardware.'),homepage)
     # Real crawlable pages; search fetches the complete archive only when needed.
     archive_dir=route(lang,'news/').rstrip('/')
@@ -345,6 +369,7 @@ for lang in ('es','en'):
         extra=f'<p><strong>{tr(lang,"Más fuentes","Further sources")}</strong></p><ul>{extra}</ul>' if extra else ''
         published=f' · {tr(lang,"Publicado","Published")}: {date_fmt(lang,a["published_at"])}' if a.get('published_at') else ''
         body=f'''<article class="article"><div class="meta"><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias","News")}</a> / <span class="category">{cat(lang,a["category"])}</span> / {esc(a["platform"])}{ai_label}</div><h1>{esc(a[lang]["title"])}</h1><p class="lead">{esc(a[lang]["summary"])}</p><div class="meta">{tr(lang,"Fecha de la fuente","Source date")}: {date_fmt(lang,a["date"])}{published} · {readtime} · {tr(lang,"Fuente:","Source:")} {esc(a["source"])}</div>{story_figure(lang,im,fd)}<div class="article-body">{paras}</div><div class="source-box"><strong>{tr(lang,"Fuente original","Original source")}</strong><p><a href="{esc(a["url"])}" rel="noopener noreferrer">{esc(a["source"])} — {tr(lang,"Leer noticia original","Read original story")} ↗</a></p>{extra}</div><a class="button-secondary" href="{lr(lang,fd,"community/")}">{tr(lang,"Comentar en el foro","Discuss in the forum")} →</a></article>'''
+        body+=retelia_banner(lang,fd,'article')
         related=sorted((b for b in items if b['slug']!=a['slug']),key=lambda b:(b['platform']==a['platform'],b['category']==a['category'],b['date']),reverse=True)[:3]
         if related:
             body+=f'<section class="section prose"><h2>{tr(lang,"Sigue explorando la escena retro","Keep exploring the retro scene")}</h2><ul>'+''.join(f'<li><a href="{lr(lang,fd,"news/"+b["slug"]+"/")}">{esc(b[lang]["title"])}</a> · {esc(b["platform"])}</li>' for b in related)+'</ul></section>'
@@ -357,7 +382,7 @@ for lang in ('es','en'):
         for k,v in [('title',a[lang]['title']),('link',u),('guid',u),('description',a[lang]['summary']),('pubDate',date.fromisoformat(a.get('published_at',a['date'])).strftime('%a, %d %b %Y 00:00:00 GMT'))]:ET.SubElement(i,k).text=v
     write(route(lang,'feed.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss,encoding='unicode'))
 (OUT/'assets').mkdir(parents=True,exist_ok=True)
-for f in ('style.css','app.js','home.css'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
+for f in ('style.css','app.js','home.css','retelia.css'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
 write('.nojekyll','')
 pages=sorted(OUT.rglob('index.html'))
 SITEMAP_NS='http://www.sitemaps.org/schemas/sitemap/0.9'
