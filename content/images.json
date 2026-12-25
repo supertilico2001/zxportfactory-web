@@ -433,5 +433,41 @@
     "sha256": "62394b9f6ecd56d8967242cac6dc520aafb66f2238ae3be8f9efdaa023b07d81",
     "width": 1920,
     "height": 1080
+  },
+  "dalek-attack-archivo-desarrollo": {
+    "subject_slug": "dalek-attack-archivo-desarrollo",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://www.gamesthatwerent.com/2026/12/dr-who-dalek-attack-assets-preserved/",
+    "url": "https://www.gamesthatwerent.com/wp-content/uploads/2026/11/dr-zx-full.jpg",
+    "credit": "Games That Weren’t · Alternative Software · panel: W. Dalton",
+    "alt_es": "Gráficos de desarrollo de Dalek Attack para ZX Spectrum, con panel, retratos y firma de W. Dalton",
+    "alt_en": "Dalek Attack ZX Spectrum development graphics, showing the panel, portraits and W. Dalton credit",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Vista previa og:image declarada por el informe original del equipo de preservación. Revisión visual: panel y recursos gráficos de Doctor Who con fecha 23/12/92 y crédito W. Dalton. Enlace remoto, no se realoja ni se presume licencia de reutilización.",
+    "sha256": "aaf30678f8664329b514ca782ecf3bca2702d8781b6d5d89d65add2748ba52ee",
+    "width": 640,
+    "height": 400
+  },
+  "ollama-0-40-26": {
+    "subject_slug": "ollama-0-40-26",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "url": "https://opengraph.githubassets.com/555aedd797c8370328b744499debdd9f906e6254f20d85d64c3593d44d8115e9/ollama/ollama/releases/tag/v0.40.26",
+    "credit": "Ollama · GitHub",
+    "alt_es": "Tarjeta de lanzamiento de Ollama v0.40.26 con su número de versión y logotipo",
+    "alt_en": "Ollama v0.40.26 release card showing the version number and logo",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Vista previa og:image y twitter:image declarada en la página oficial del release. La revisión visual confirma el número v0.40.26 y el resumen del lanzamiento, no una captura de la aplicación. Enlace remoto sin copia.",
+    "sha256": "4e3b775af9b4c95ef6166d6d78f04abc0ee8986c28b8b3db882fbb730fba66ef",
+    "width": 1200,
+    "height": 600
   }
 }

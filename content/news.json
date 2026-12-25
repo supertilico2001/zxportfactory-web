@@ -1469,5 +1469,125 @@
         "settings are kept when updating"
       ]
     }
+  },
+  {
+    "slug": "dalek-attack-archivo-desarrollo",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "ZX Spectrum · Commodore Amiga · Atari ST · PC DOS · Commodore 64",
+    "category": "preservation",
+    "image": "dalek-attack-archivo-desarrollo",
+    "source": "Games That Weren’t",
+    "url": "https://www.gamesthatwerent.com/2026/12/dr-who-dalek-attack-assets-preserved/",
+    "status": "published",
+    "topics": [
+      "preservation",
+      "development"
+    ],
+    "related_sources": [
+      {
+        "name": "Games That Weren’t · prototipos de C64",
+        "url": "https://www.gamesthatwerent.com/2026/12/dalek-attack-c64-lost-prototypes/"
+      }
+    ],
+    "es": {
+      "title": "Dalek Attack: recuperado el archivo de desarrollo de cinco plataformas",
+      "seo_title": "Dalek Attack: archivo recuperado",
+      "summary": "Recuperados 36 discos del desarrollo de Dalek Attack para ZX Spectrum, Amiga, Atari ST, PC DOS y Commodore 64.",
+      "subheadings": {
+        "1": "Cinco máquinas, varias etapas de desarrollo",
+        "4": "Por qué importa esta recuperación"
+      },
+      "body": [
+        "El proyecto de preservación Games That Weren’t anunció el 23 de diciembre que ha recuperado material original de producción de Doctor Who: Dalek Attack, publicado por Alternative Software en los años noventa. La novedad no es un juego nuevo ni una versión comercial remasterizada: es la posibilidad de estudiar cómo se construyó un mismo título para cinco sistemas diferentes. Según el responsable del archivo, Frank Gasking, Darren Melbourne facilitó el permiso para conservar y compartir el contenido de 36 discos.",
+        "Entre los hallazgos figuran revisiones del código de Spectrum fechadas entre 1992 y 1993, material de Amiga y Atari ST, un conjunto de archivos para PC DOS y código de Commodore 64. Esta variedad permite formular preguntas que no se pueden responder examinando únicamente los ejecutables comerciales: cómo se organizaba el proyecto, qué recursos cambiaron durante su producción y qué trabajo se compartió entre equipos.",
+        "El archivo describe un disco del 27 de agosto de 1992 que reúne datos correspondientes a PC y Spectrum. Un ejecutable temprano de PC ha podido ponerse en marcha, aunque el conservador advierte de gráficos aparentemente ausentes y problemas de funcionamiento. No cabe, por tanto, equiparar ese material con una edición jugable acabada. La recuperación de las copias comprimidas de Amiga tampoco fue totalmente completa.",
+        "Hay además herramientas para editar mapas y discos maestros de distintas fechas. El equipo investigador publicó por separado un análisis de prototipos de C64 que revela diferencias respecto al producto comercial. Ambos trabajos forman parte de la misma recuperación histórica, no de dos lanzamientos diferentes.",
+        "Para los aficionados a la ingeniería de sistemas clásicos, disponer de material fechado permite reconstruir la evolución de un desarrollo y comparar decisiones técnicas sin depender únicamente de recuerdos personales. Es también una oportunidad para apreciar el trabajo de adaptación en una época en que cada ordenador imponía condiciones de memoria, gráficos y sonido muy distintas.",
+        "La autorización que comunica Games That Weren’t se refiere al archivo que presenta. No equivale por sí sola a una licencia general para reutilizar sus gráficos o código en un proyecto nuevo. Recomendamos consultar el informe original y su documentación; Caviar Series no ha comprobado ni recompilado los discos recuperados."
+      ],
+      "highlights": [
+        "cinco sistemas diferentes",
+        "contenido de 36 discos",
+        "un disco del 27 de agosto de 1992"
+      ]
+    },
+    "en": {
+      "title": "Dalek Attack development archive recovered across five platforms",
+      "seo_title": "Dalek Attack: recovered archive",
+      "summary": "Games That Weren’t documents the recovery of 36 development disks for the Doctor Who game, spanning Spectrum, Amiga, Atari ST, PC DOS and Commodore 64.",
+      "subheadings": {
+        "1": "Five computers and multiple development stages",
+        "4": "Why this recovery matters"
+      },
+      "body": [
+        "Preservation project Games That Weren’t announced on 23 December that it had recovered original production material for Doctor Who: Dalek Attack, a game published by Alternative Software in the 1990s. This is neither a new game nor a commercial remaster. It offers an opportunity to study how one title was developed for five different systems. Archive researcher Frank Gasking credits Darren Melbourne with granting permission to preserve and share the contents of 36 disks.",
+        "The find includes Spectrum code revisions dating from 1992 and 1993, material for Amiga and Atari ST, files for PC DOS and Commodore 64 code. Such a collection raises questions that the finished retail executables alone cannot answer: how the project was structured, how assets evolved during production and which parts of the work different teams may have shared.",
+        "The archive describes a disk dated 27 August 1992 containing files for both PC and Spectrum. An early PC executable has been made to run, but the archivist reports apparent missing graphics and functional problems. It should not be confused with a finished playable edition. Recovery from the compressed Amiga backups was also incomplete.",
+        "There are map-editing tools and master disks from different dates, too. The researchers have separately documented C64 prototypes that differ from the commercial game. Those two reports concern the same historical recovery rather than two new releases.",
+        "For enthusiasts interested in the engineering of classic computers, dated production files can make it possible to trace a project’s evolution and compare technical decisions without relying on personal recollections alone. They can also illuminate the adaptation effort involved at a time when computers imposed very different constraints on memory, graphics and sound.",
+        "The permission reported by Games That Weren’t concerns the archive it presents. It does not automatically establish a general licence for incorporating the graphics or code into a new project. We recommend consulting the original report and its documentation. Caviar Series has not examined the recovered disks itself or attempted to recompile them."
+      ],
+      "highlights": [
+        "five different systems",
+        "contents of 36 disks",
+        "a disk dated 27 August 1992"
+      ]
+    }
+  },
+  {
+    "slug": "ollama-0-40-26",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "Inteligencia artificial / AI",
+    "category": "ai-news",
+    "image": "ollama-0-40-26",
+    "source": "Ollama",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "status": "published",
+    "topics": [
+      "ai-news",
+      "development"
+    ],
+    "es": {
+      "title": "Ollama 0.40.26 mejora la integración con herramientas de programación",
+      "seo_title": "Ollama 0.40.26: agentes de código",
+      "summary": "La actualización del 24 de diciembre aborda la caché en MLX, la transmisión de respuestas largas y la compatibilidad con llamadas a herramientas.",
+      "subheadings": {
+        "1": "Cambios que afectan a los agentes",
+        "3": "Una comprobación útil antes de actualizar"
+      },
+      "body": [
+        "Ollama publicó el 24 de diciembre la versión 0.40.26 de su entorno de ejecución de modelos de inteligencia artificial. Es una actualización de mantenimiento especialmente interesante para quienes utilizan asistentes de programación y agentes conectados a un servidor local. Las notas oficiales no anuncian un modelo nuevo ni un aumento general del rendimiento de inferencia.",
+        "En la integración con Claude Code sobre MLX, el programa conserva ahora la caché del prompt cuando el cliente modifica una respuesta anterior y la reenvía. El beneficio esperado es evitar trabajo repetido en ese flujo concreto. También se modifica la gestión de las respuestas largas que se transmiten de forma incremental mediante la interfaz compatible con Responses API.",
+        "La versión corrige un fallo del endpoint /v1/chat/completions relacionado con llamadas previas a herramientas cuyos argumentos están vacíos, y anuncia mejoras de fiabilidad en la invocación de herramientas con Muse Glimmer 1.0 y 1.5. Otra corrección afecta al instalador de macOS.",
+        "En un laboratorio retro, una prueba útil sería ejecutar el mismo proyecto de ensamblado con idéntico modelo y configuración antes y después de actualizar: revisar si las llamadas a herramientas concluyen correctamente y medir la duración total de cada sesión. Las mejoras declaradas para MLX no deben extrapolarse a GPU NVIDIA. No hemos realizado esas mediciones, por lo que la referencia para actualizar sigue siendo la publicación oficial de Ollama."
+      ],
+      "highlights": [
+        "versión 0.40.26",
+        "caché del prompt",
+        "no deben extrapolarse a GPU NVIDIA"
+      ]
+    },
+    "en": {
+      "title": "Ollama 0.40.26 improves coding-tool integrations",
+      "seo_title": "Ollama 0.40.26: updates for coding agents",
+      "summary": "The 24 December update addresses MLX caching, long streamed responses and compatibility with tool calls.",
+      "subheadings": {
+        "1": "Changes that affect agents",
+        "3": "A useful check before upgrading"
+      },
+      "body": [
+        "Ollama released version 0.40.26 of its AI model runner on 24 December. This maintenance update is particularly relevant to users of coding assistants and agents connected to a local server. The official release notes do not announce a new model or an overall improvement in inference throughput.",
+        "For Claude Code running through MLX, the software now retains the prompt cache when the client modifies a previous response and resubmits it. The expected benefit is avoiding repeated work in that particular workflow. The release also changes how long incremental responses are handled through the Responses API compatibility interface.",
+        "The /v1/chat/completions endpoint receives a fix for earlier tool calls with empty arguments, while tool-call reliability is improved for Muse Glimmer 1.0 and 1.5 according to the release notes. Another fix concerns the macOS installer.",
+        "In a retro development lab, one useful experiment would be to run an identical assembly project with the same model and configuration before and after the upgrade, checking whether tool calls complete correctly and measuring overall session duration. The claimed MLX improvements should not be extrapolated to NVIDIA GPUs. We have not conducted these measurements; the official Ollama release remains the reference for upgrading."
+      ],
+      "highlights": [
+        "version 0.40.26",
+        "retains the prompt cache",
+        "should not be extrapolated to NVIDIA GPUs"
+      ]
+    }
   }
 ]
