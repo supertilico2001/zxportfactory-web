@@ -1148,5 +1148,294 @@
     "description_en": "Primary source for Spanish retrocomputing events and preservation. Editorial review; automated access is limited.",
     "source_kind": "primary",
     "priority": 0
+  },
+  {
+    "name": "BEEP · noticias",
+    "homepage": "https://www.beep-shop.com/blog/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Ediciones, ports y hardware de los microordenadores japoneses. Consulta editorial pública; acceso automatizado limitado.",
+    "description_en": "Japanese microcomputer editions, ports and hardware. Public editorial review; automated access is limited.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "ZUIKI · X68000 Z",
+    "homepage": "https://www.zuiki.co.jp/x68000z/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Noticias oficiales del X68000 Z y sus sucesores.",
+    "description_en": "Official X68000 Z and successor announcements.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "EGG Console",
+    "homepage": "https://www.amusement-center.com/project/egg/console/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Lanzamientos oficiales de clásicos japoneses para consolas.",
+    "description_en": "Official Japanese classic game releases for consoles.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Game Preservation Society",
+    "homepage": "https://www.gamepres.org/",
+    "lang": "ja",
+    "mode": "rss",
+    "description_es": "Conservación y documentación del patrimonio japonés del videojuego.",
+    "description_en": "Preservation and documentation of Japanese video game heritage.",
+    "source_kind": "primary",
+    "priority": 0,
+    "feed": "https://www.gamepres.org/feed/"
+  },
+  {
+    "name": "AKIBA PC Hotline! · retro PC",
+    "homepage": "https://akiba-pc.watch.impress.co.jp/backno/retro/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Actualidad y cultura de micros japoneses, consolas y hardware clásico.",
+    "description_en": "Japanese microcomputer, console and classic hardware news and culture.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "M2 · noticias",
+    "homepage": "https://www.mtwo.co.jp/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Anuncios de conversiones, reediciones y emulación oficial.",
+    "description_en": "Announcements of ports, reissues and official emulation.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Amiga Impact",
+    "homepage": "https://www.amigaimpact.org/",
+    "lang": "fr",
+    "mode": "rss",
+    "description_es": "Actualidad Amiga, nuevos juegos, hardware y comunidad francófona.",
+    "description_en": "Amiga news, new games, hardware and French-speaking community.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://www.amigaimpact.org/feed/"
+  },
+  {
+    "name": "Amstrad.eu · actualidad",
+    "homepage": "https://amstrad.eu/actualites/",
+    "lang": "fr",
+    "mode": "rss",
+    "description_es": "Juegos CPC, periféricos, emulación y desarrollo.",
+    "description_en": "CPC games, peripherals, emulation and development.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://amstrad.eu/feed/"
+  },
+  {
+    "name": "Amstrad.eu · foro",
+    "homepage": "https://amstrad.eu/forum/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Proyectos de usuarios, reparaciones y programación CPC.",
+    "description_en": "User projects, CPC repairs and programming.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Le Mag de MO5.COM",
+    "homepage": "https://mag.mo5.com/",
+    "lang": "fr",
+    "mode": "rss",
+    "description_es": "Noticias sobre consolas, arcade, homebrew y patrimonio.",
+    "description_en": "Console, arcade, homebrew and heritage news.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://mag.mo5.com/feed/"
+  },
+  {
+    "name": "Association MO5.COM",
+    "homepage": "https://mo5.com/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Eventos, exposiciones y preservación de la informática y los videojuegos.",
+    "description_en": "Events, exhibitions and computer and video game preservation.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "System-cfg · foro",
+    "homepage": "https://forum.system-cfg.com/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Restauración, programación y preservación de microordenadores.",
+    "description_en": "Microcomputer restoration, coding and preservation.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "France Retrogaming · foro",
+    "homepage": "https://www.forum.retrogaming.fr/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Coleccionismo, consolas y comunidad retro francesa.",
+    "description_en": "Collecting, consoles and the French retro community.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "AmigaMuseum · foro",
+    "homepage": "https://amigamuseum.forumactif.com/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Amiga, otros micros, consolas y restauración.",
+    "description_en": "Amiga, other computers, consoles and restoration.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Gamopat",
+    "homepage": "https://www.gamopat.com/",
+    "lang": "fr",
+    "mode": "rss",
+    "description_es": "Juegos retro, lanzamientos y cultura del videojuego.",
+    "description_en": "Retro games, releases and video game culture.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://www.gamopat.com/rss"
+  },
+  {
+    "name": "Rom Game",
+    "homepage": "https://www.rom-game.fr/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Eventos franceses, juegos retro y nuevos proyectos.",
+    "description_en": "French events, retro games and new projects.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "RGC · Retro Gaming Connexion",
+    "homepage": "https://www.retro-gc.fr/",
+    "lang": "fr",
+    "mode": "manual",
+    "description_es": "Encuentros, actividades y proyectos de la asociación retro.",
+    "description_en": "Retro association meetups, activities and projects.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "RETURN Magazin",
+    "homepage": "https://www.return-magazin.de/",
+    "lang": "de",
+    "mode": "manual",
+    "description_es": "Revista de micros, consolas y nuevos juegos clásicos.",
+    "description_en": "Magazine covering classic computers, consoles and new games.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "Forum64",
+    "homepage": "https://www.forum64.de/",
+    "lang": "de",
+    "mode": "manual",
+    "description_es": "C64, C128, proyectos homebrew, hardware y eventos. Consulta editorial pública; acceso automatizado limitado.",
+    "description_en": "C64, C128, homebrew projects, hardware and events. Public editorial review; automated access is limited.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Verein zum Erhalt klassischer Computer",
+    "homepage": "https://www.classic-computing.org/",
+    "lang": "de",
+    "mode": "rss",
+    "description_es": "Preservación, exposiciones y actividades de informática clásica.",
+    "description_en": "Preservation, exhibitions and classic computing activities.",
+    "source_kind": "primary",
+    "priority": 0,
+    "feed": "https://www.classic-computing.de/feed/"
+  },
+  {
+    "name": "Classic Computing · foro",
+    "homepage": "https://forum.classic-computing.de/",
+    "lang": "de",
+    "mode": "manual",
+    "description_es": "Restauración, ingeniería y desarrollo para ordenadores clásicos.",
+    "description_en": "Restoration, engineering and development for classic computers.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Atari-Home · foro",
+    "homepage": "https://forum.atari-home.de/",
+    "lang": "de",
+    "mode": "manual",
+    "description_es": "Atari ST, Falcon y proyectos de hardware y software.",
+    "description_en": "Atari ST, Falcon, hardware and software projects.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Amiga Germany Fan’zine",
+    "homepage": "https://amiga-germany-fanzine.de/",
+    "lang": "de",
+    "mode": "rss",
+    "description_es": "Escena Amiga alemana, juegos y cultura.",
+    "description_en": "German Amiga scene, games and culture.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://amiga-germany-fanzine.de/feed/"
+  },
+  {
+    "name": "Retrofinder · calendario",
+    "homepage": "https://retrofinder.de/",
+    "lang": "de",
+    "mode": "rss",
+    "description_es": "Directorio de eventos, comunidades y escena retro alemana.",
+    "description_en": "German retro events, communities and scene directory.",
+    "source_kind": "editorial",
+    "priority": 1,
+    "feed": "https://retrofinder.de/feed.atom"
+  },
+  {
+    "name": "D4 Enterprise · comunicados",
+    "homepage": "https://d4e.co.jp/release",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Reediciones y lanzamientos oficiales de Project EGG.",
+    "description_en": "Official Project EGG reissues and releases.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Gigamix Online",
+    "homepage": "https://gigamix.hatenablog.com/",
+    "lang": "ja",
+    "mode": "rss",
+    "description_es": "Proyectos de MSX, sonido y eventos del colectivo Gigamix.",
+    "description_en": "MSX projects, sound and Gigamix community events.",
+    "source_kind": "primary",
+    "priority": 0,
+    "feed": "https://gigamix.hatenablog.com/feed"
+  },
+  {
+    "name": "BEEP Akihabara",
+    "homepage": "https://www.akihabara-beep.com/",
+    "lang": "ja",
+    "mode": "manual",
+    "description_es": "Novedades de software y hardware para micros japoneses.",
+    "description_en": "Japanese microcomputer software and hardware news.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "GAME Watch · retro",
+    "homepage": "https://game.watch.impress.co.jp/category/retro/",
+    "lang": "ja",
+    "mode": "manual",
+    "source_kind": "editorial",
+    "priority": 1,
+    "description_es": "Noticias japonesas de consolas retro, recreativas, reediciones y periféricos; filtrar ofertas comerciales.",
+    "description_en": "Japanese retro console, arcade, reissue and peripheral news; filter commercial offers."
   }
 ]

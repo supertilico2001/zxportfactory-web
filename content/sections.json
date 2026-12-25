@@ -226,6 +226,12 @@
         "https://github.com/MiSTer-devel/Main_MiSTer",
         "Actividad oficial del proyecto MiSTer; seleccionar novedades con impacto real. Revisión manual para evitar confundir commits con lanzamientos.",
         "Official MiSTer project activity; select meaningful updates. Manual review avoids confusing commits with releases."
+      ],
+      [
+        "Amstrad.eu · actualidad",
+        "https://amstrad.eu/actualites/",
+        "Juegos CPC, periféricos, emulación y desarrollo.",
+        "CPC games, peripherals, emulation and development."
       ]
     ]
   },
@@ -266,6 +272,24 @@
         "https://computeremuzone.com/",
         "Historia, desarrolladores y videojuegos españoles. Consulta pública editorial; acceso automatizado limitado.",
         "Spanish video game history and developers. Public editorial review; automated access is limited."
+      ],
+      [
+        "Game Preservation Society",
+        "https://www.gamepres.org/",
+        "Conservación y documentación del patrimonio japonés del videojuego.",
+        "Preservation and documentation of Japanese video game heritage."
+      ],
+      [
+        "Association MO5.COM",
+        "https://mo5.com/",
+        "Eventos, exposiciones y preservación de la informática y los videojuegos.",
+        "Events, exhibitions and computer and video game preservation."
+      ],
+      [
+        "Verein zum Erhalt klassischer Computer",
+        "https://www.classic-computing.org/",
+        "Preservación, exposiciones y actividades de informática clásica.",
+        "Preservation, exhibitions and classic computing activities."
       ]
     ]
   },
@@ -300,6 +324,18 @@
         "https://retroaccion.org/noticias",
         "Fuente directa de eventos y preservación de la retroinformática española. Consulta editorial; acceso automatizado limitado.",
         "Primary source for Spanish retrocomputing events and preservation. Editorial review; automated access is limited."
+      ],
+      [
+        "RGC · Retro Gaming Connexion",
+        "https://www.retro-gc.fr/",
+        "Encuentros, actividades y proyectos de la asociación retro.",
+        "Retro association meetups, activities and projects."
+      ],
+      [
+        "Retrofinder · calendario",
+        "https://retrofinder.de/",
+        "Directorio de eventos, comunidades y escena retro alemana.",
+        "German retro events, communities and scene directory."
       ]
     ]
   },
