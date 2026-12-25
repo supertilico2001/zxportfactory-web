@@ -8,6 +8,7 @@ from email.utils import formatdate
 from urllib.parse import urlencode
 from image_policy import validate_images
 from forum import render_forum
+from archive import PAGE_SIZE, archive_route, archive_count, archive_slice
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs'
@@ -184,6 +185,20 @@ def newsfeed(lang,fd,rows,heading="h3"):
     for day in dict.fromkeys(a['date'] for a in rows):
         groups.append(f'<section class="date-group"><h2 class="feed-date"><time datetime="{day}">{date_fmt(lang,day)}</time></h2>'+''.join(card(lang,a,fd,heading) for a in rows if a['date']==day)+'</section>')
     return '<div class="news-grid news-feed">'+''.join(groups)+'</div><p id="empty-results" class="empty" hidden>'+tr(lang,'No se han encontrado noticias para esta búsqueda.','No stories match this search.')+'</p>'
+def archive_pagination(lang,fd,n,total):
+    if total<=1:return ''
+    def anchor(i,label,rel=''):
+        return f'<a href="{lr(lang,fd,archive_route(i))}"'+(f' rel="{rel}"' if rel else '')+f'>{label}</a>'
+    pages=sorted({1,total,*range(max(1,n-2),min(total,n+2)+1)})
+    links=[]
+    if n>1:links.append(anchor(n-1,tr(lang,'← Más recientes','← Newer'),'prev'))
+    last=0
+    for i in pages:
+        if last and i>last+1:links.append('<span aria-hidden="true">…</span>')
+        links.append(f'<span aria-current="page">{i}</span>' if i==n else anchor(i,str(i)))
+        last=i
+    if n<total:links.append(anchor(n+1,tr(lang,'Más antiguas →','Older →'),'next'))
+    return f'<nav class="archive-pagination" aria-label="{tr(lang,"Páginas de noticias","News pages")}">{"".join(links)}</nav>'
 def editorial_rail(lang,fd):
     links=[('ai/','Actualidad IA','AI news'),('lab/','Laboratorio retro + IA','Retro & AI lab'),('emulation/','Emulación','Emulation'),('preservation/','Preservación','Preservation'),('agenda/','Agenda retro','Retro calendar'),('downloads/','Retro Descargas','Retro downloads'),('news/?filter=ports','Ports y conversiones','Ports & conversions'),('news/?filter=hardware','Hardware retro','Retro hardware'),('news/?filter=homebrew','Homebrew','Homebrew'),('news/?filter=arcade','Recreativas','Arcade'),('platforms/','Todas las plataformas','All platforms')]
     def href(r):
@@ -224,9 +239,32 @@ for lang in ('es','en'):
     latest=[a for a in items if a not in top][:6]
     homepage=cover(lang,fd,top)+'<section id="latest" class="section">'+sectionhead(lang,tr(lang,'Últimas noticias','Latest news'),fd,'news/')+'<div class="editorial-layout"><div>'+newsfeed(lang,fd,latest)+'</div>'+editorial_rail(lang,fd)+'</div></section><section class="section">'+sectionhead(lang,tr(lang,'Explora por plataforma','Explore by platform'),fd,'platforms/')+platforms(lang,fd)+'</section><section class="section">'+sectionhead(lang,tr(lang,'Más allá de las noticias','Beyond the news'),fd)+feature(lang,fd)+'</section>'+studio(lang,fd)
     page(lang,'',tr(lang,'Noticias, homebrew y cultura retro','News, homebrew and retro culture'),tr(lang,'Noticias y lanzamientos de videojuegos retro, homebrew, ports, hardware, microordenadores, consolas clásicas y recreativas.','Discover retro gaming news, homebrew releases, game ports, classic consoles, home computers, arcade games and hardware.'),homepage)
-    r='news/';fd=route(lang,r).rstrip('/')
-    body=intro(lang,tr(lang,'Todas las noticias','All news'),tr(lang,'La actualidad de los juegos, las conversiones, las máquinas y la comunidad retro.','The latest in games, ports, machines and the retro community.'))+f'<div class="archive-search"><input type="search" id="news-search" placeholder="{tr(lang,"Buscar por título, juego o plataforma…","Search title, game or platform…")}" aria-label="{tr(lang,"Buscar noticias","Search news")}"></div>'+filters(lang)+f'<p class="meta" style="margin-bottom:12px"><span id="result-count">{len(items)}</span> {tr(lang,"resultados","results")}</p>'+'<div class="editorial-layout"><div>'+newsfeed(lang,fd,items)+'</div>'+editorial_rail(lang,fd)+'</div>'
-    page(lang,r,tr(lang,'Noticias','News'),tr(lang,'Últimas noticias de juegos retro, nuevos ports, conversiones, homebrew, hardware y recreativas. Explora la actualidad por sistema.','Latest retro gaming news, new ports, homebrew, hardware and arcade releases. Browse the scene by platform.'),body)
+    # Real crawlable pages; search fetches the complete archive only when needed.
+    archive_dir=route(lang,'news/').rstrip('/')
+    total=archive_count(items)
+    archive_index=[{'slug':a['slug'],'date':a['date'],'day':date_fmt(lang,a['date']),
+        'category':a['category'],'platform':a['platform'],'topics':a.get('topics',[]),
+        'ai':bool(a.get('ai_assisted')),'text':a[lang]['title']+' '+a[lang]['summary']+' '+a['source']+' '+a['platform'],
+        'html':card(lang,a,archive_dir)} for a in items]
+    write(route(lang,'news/archive.json'),json.dumps(archive_index,ensure_ascii=False,separators=(',',':')))
+    # Remove obsolete generated archive pages if the number of published entries decreases.
+    old=OUT/route(lang,'news/page/')
+    if old.is_dir():
+        for folder in old.iterdir():
+            if folder.is_dir() and folder.name.isdigit() and (int(folder.name)<2 or int(folder.name)>total):
+                shutil.rmtree(folder)
+    for n in range(1,total+1):
+        r=archive_route(n);fd=route(lang,r).rstrip('/')
+        title=tr(lang,'Todas las noticias','All news')+(f' · {tr(lang,"Página","Page")} {n}' if n>1 else '')
+        description=tr(lang,'La actualidad de los juegos, las conversiones, las máquinas y la comunidad retro.','The latest in games, ports, machines and the retro community.')
+        meta=tr(lang,'Últimas noticias de juegos retro, nuevos ports, conversiones, homebrew, hardware y recreativas. Explora la actualidad por sistema.','Latest retro gaming news, new ports, homebrew, hardware and arcade releases. Browse the scene by platform.')
+        if n>1:meta=f'{tr(lang,"Página","Page")} {n} · '+meta
+        rows=archive_slice(items,n)
+        range_text=f'{(n-1)*PAGE_SIZE+1 if rows else 0}–{min(n*PAGE_SIZE,len(items))} {tr(lang,"de","of")} {len(items)}'
+        search=f'<div class="archive-search"><input type="search" id="news-search" placeholder="{tr(lang,"Buscar por título, juego o plataforma…","Search title, game or platform…")}" aria-label="{tr(lang,"Buscar noticias","Search news")}"></div>'
+        stats=f'<p class="meta archive-stats" aria-live="polite"><span id="result-count">{len(items)}</span> {tr(lang,"resultados","results")} · <span id="archive-range">{range_text}</span></p>'
+        body=intro(lang,title,description)+search+filters(lang)+stats+f'<div class="editorial-layout"><div id="archive-results" data-archive-index="{lr(lang,fd,"news/archive.json")}" data-archive-root="{lr(lang,fd,"news/")}" data-page-size="{PAGE_SIZE}">'+newsfeed(lang,fd,rows)+archive_pagination(lang,fd,n,total)+f'<p id="archive-error" class="notice" hidden>{tr(lang,"No se ha podido cargar el archivo completo. Inténtalo de nuevo.","The complete archive could not be loaded. Please try again.")}</p></div>'+editorial_rail(lang,fd)+'</div>'
+        page(lang,r,tr(lang,'Noticias','News')+(f' · {tr(lang,"Página","Page")} {n}' if n>1 else ''),meta,body)
     for sec in sections:
         r=sec['route'];fd=route(lang,r).rstrip('/');d=sec[lang]
         selected=[a for a in items if a['category']==sec['topic'] or sec['topic'] in a.get('topics',[]) or (sec['topic']=='ai-lab' and (a.get('ai_assisted') or 'development' in a.get('topics',[]))) or (sec['topic']=='preservation' and a['category']=='culture')]

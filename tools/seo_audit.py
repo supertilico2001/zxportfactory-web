@@ -4,6 +4,7 @@ Separate from OpenSEO: no remote APIs, credentials, usage credits or rank estima
 """
 import argparse
 import json
+import re
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -99,7 +100,7 @@ def audit():
         except (ValueError,TypeError,AttributeError) as exc:issue("error","json-ld",label,str(exc))
         require(any(node.get("@type")=="WebPage" and node.get("url")==url for node in graph),"webpage-schema",label,url)
         article_route=rel[3:] if rel.startswith("en/") else rel
-        is_news=article_route.startswith("news/") and article_route!="news/"
+        is_news=article_route.startswith("news/") and article_route!="news/" and not re.fullmatch(r"news/page/[0-9]+/",article_route)
         if is_news:
             news_count+=1
             require(d.meta.get("og:type")==["article"],"article-og",label,"Article open graph type")

@@ -614,3 +614,10 @@ h1,h2,h3{font-weight:700;line-height:1.22;letter-spacing:-.025em}
  .nav.js-ready .nav-dropdown{position:static;min-width:0;padding:0 12px 4px 24px;background:var(--panel);border:0;box-shadow:none}
  .nav.js-ready.menu-expanded .nav-dropdown a{padding:10px 8px;min-height:42px}
 }
+/* Paginated news archive */
+.archive-stats{margin-bottom:12px}
+.archive-pagination{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:26px 0 42px}
+.archive-pagination a,.archive-pagination button,.archive-pagination [aria-current=page]{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:44px;padding:8px 13px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;text-decoration:none}
+.archive-pagination a:hover,.archive-pagination button:hover{border-color:var(--cyan);color:var(--cyan)}
+.archive-pagination [aria-current=page]{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.archive-pagination a:focus-visible,.archive-pagination button:focus-visible{outline:2px solid var(--orange);outline-offset:3px}

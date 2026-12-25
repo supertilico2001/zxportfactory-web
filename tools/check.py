@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re, json, posixpath
 from image_policy import validate_images
+from archive import archive_count,archive_route,archive_slice
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]/'docs'
@@ -32,10 +33,17 @@ def expected_visual(story,rel_page):
     return posixpath.relpath(im['local'],str(rel_page.parent)) if im.get('local') else im['url']
 pages={page.resolve():parse(page) for page in ROOT.rglob('*.html')}
 for prefix in ('','en/'):
-    archive=Path(prefix+'news/index.html')
-    actual=pages[(ROOT/archive).resolve()].story_visuals
-    expected=[expected_visual(a,archive) for a in stories]
-    if sorted(actual)!=sorted(expected):errors.append((str(archive),'story visuals do not match reviewed manifest'))
+    ordered=sorted(stories,key=lambda a:a['date'],reverse=True)
+    for n in range(1,archive_count(ordered)+1):
+        archive=Path(prefix+archive_route(n)+'index.html')
+        actual=pages[(ROOT/archive).resolve()].story_visuals
+        expected=[expected_visual(a,archive) for a in archive_slice(ordered,n)]
+        if actual!=expected:errors.append((str(archive),'story visuals do not match reviewed manifest/page order'))
+    index=json.loads((ROOT/(prefix+'news/archive.json')).read_text())
+    if [row['slug'] for row in index]!=[a['slug'] for a in ordered]:errors.append((prefix+'news/archive.json','incomplete or misordered search index'))
+    for row,a in zip(index,ordered):
+        parser=Links(); parser.feed(row['html'])
+        if parser.story_visuals!=[expected_visual(a,Path(prefix+'news/index.html'))]:errors.append((row['slug'],'search index image missing or stale'))
     for a in stories:
         rel_page=Path(prefix+'news/'+a['slug']+'/index.html')
         p=pages.get((ROOT/rel_page).resolve())
