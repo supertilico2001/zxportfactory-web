@@ -3344,5 +3344,369 @@
         "The cartridge also adds a rhythm game mode that uses the player's own songs. The campaign is all-or-nothing and ends on 23 January 2027; the prototype has been shown on video and the page includes a section on the use of artificial intelligence, alongside the usual budget and risks sections."
       ]
     }
+  },
+  {
+    "slug": "antiriad-plus4",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore Plus/4",
+    "category": "ports",
+    "image": "antiriad-plus4",
+    "source": "Dj n-Ice · Plus/4 World",
+    "url": "https://plus4world.com/software/Antiriad",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "FPGATED, núcleo FPGA del chip TED (hackaday.io)",
+        "url": "https://hackaday.io/project/11460-fpgated"
+      }
+    ],
+    "topics": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Antiriad llega al Commodore Plus/4 convertido por Dj n-Ice con ayuda de IA",
+      "seo_title": "Antiriad para Commodore Plus/4",
+      "summary": "El clásico de Palace Software de 1986 ya se puede jugar en el Commodore Plus/4 gracias a una conversión gratuita de Dj n-Ice que declara asistencia de inteligencia artificial.",
+      "highlights": [
+        "publicación del 23 de diciembre de 2026",
+        "asistencia de inteligencia artificial",
+        "9 sobre 10 con tres votos"
+      ],
+      "subheadings": {
+        "1": "Quién firma la conversión",
+        "3": "El original de 1986"
+      },
+      "body": [
+        "El Commodore Plus/4 ha recibido una conversión completa de Antiriad, el híbrido de plataformas y exploración que Palace Software publicó en 1986 y que en Estados Unidos llegó como Rad Warrior. La ficha del juego en Plus/4 World, el archivo de referencia de la gama 264, registra una fecha de publicación del 23 de diciembre de 2026, distribución gratuita y un binario de 64K que funciona solo en máquinas PAL.",
+        "La conversión firma como Dj n-Ice, un nombre habitual en la escena del Plus/4: el mismo autor ha colaborado en la corrección del núcleo FPGA del chip TED dentro del proyecto FPGATED, comparando el comportamiento de los emuladores para localizar errores de temporización. En la ficha del juego, el autor declara de forma explícita que el desarrollo se ha hecho con asistencia de inteligencia artificial, un dato que Plus/4 World recoge en su apartado de transparencia sobre IA.",
+        "El original, publicado por Palace Software en 1986 y distribuido en Estados Unidos por Epyx como Rad Warrior, es un híbrido de plataformas y aventura en el que el jugador recupera las piezas de una armadura para poder enfrentarse al enemigo final. La conversión mantiene la estructura del original y enlaza desde la misma ficha las versiones de C64, ZX Spectrum, Amstrad CPC y MS-DOS, de modo que se puede comparar el resultado con cualquiera de ellas.",
+        "La ficha acumula una valoración de 9 sobre 10 con tres votos y aparece en el listado de novedades del archivo junto al resto de lanzamientos de la gama 264 de estas semanas. La descarga se hace desde la propia página y no requiere ningún tipo de registro.",
+        "La etiqueta de asistencia de IA se ha convertido en un elemento habitual en las fichas de las bases de datos de software de 8 bits, donde convive con resultados que la comunidad valora con buenas notas. En este caso, la conversión se coloca entre los lanzamientos mejor puntuados de la gama 264 de las últimas semanas."
+      ]
+    },
+    "en": {
+      "title": "Antiriad reaches the Commodore Plus/4 in a conversion by Dj n-Ice built with AI help",
+      "seo_title": "Antiriad for the Commodore Plus/4",
+      "summary": "The 1986 Palace Software classic can now be played on the Commodore Plus/4 thanks to a free conversion by Dj n-Ice that declares artificial intelligence assistance.",
+      "highlights": [
+        "release date of 23 December 2026",
+        "artificial intelligence assistance",
+        "9 out of 10 from three votes"
+      ],
+      "subheadings": {
+        "1": "Who signed the conversion",
+        "3": "The 1986 original"
+      },
+      "body": [
+        "The Commodore Plus/4 has received a full conversion of Antiriad, the platform and exploration hybrid that Palace Software published in 1986 and that reached the United States as Rad Warrior. The game's entry on Plus/4 World, the reference archive for the 264 range, records a release date of 23 December 2026, free distribution and a 64K binary that runs only on PAL machines.",
+        "The conversion is signed by Dj n-Ice, a familiar name in the Plus/4 scene: the same author has helped fix the FPGA core of the TED chip inside the FPGATED project, comparing emulator behaviour to track down timing bugs. In the game's entry the author states explicitly that the work was done with artificial intelligence assistance, a detail Plus/4 World records in its AI transparency field.",
+        "The original, published by Palace Software in 1986 and distributed in the United States by Epyx as Rad Warrior, is a platform and adventure hybrid in which the player recovers the pieces of a suit of armour in order to face the final enemy. The conversion keeps the structure of the original and links the C64, ZX Spectrum, Amstrad CPC and MS-DOS versions from the same page, so the result can be compared with any of them.",
+        "The entry has built up a rating of 9 out of 10 from three votes and appears in the archive's new stuff listing alongside the rest of the 264 range releases of recent weeks. The download is taken from the same page and needs no registration.",
+        "The AI assistance label has become a common element in the entries of 8-bit software databases, where it sits alongside results the community rates highly. In this case the conversion lands among the best rated releases of the 264 range in recent weeks."
+      ]
+    }
+  },
+  {
+    "slug": "dan-dare-plus4",
+    "date": "2026-12-22",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore Plus/4",
+    "category": "ports",
+    "image": "dan-dare-plus4",
+    "source": "KiCHY · Plus/4 World",
+    "url": "https://plus4world.com/software/Dan_Dare_Plus4",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Plus/4 World (novedades del archivo)",
+        "url": "https://plus4world.com/newstuff"
+      }
+    ],
+    "topics": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Dan Dare aterriza en el Commodore Plus/4 con efectos de sonido nuevos en el chip TED",
+      "seo_title": "Dan Dare +4 para Commodore Plus/4",
+      "summary": "KiCHY publica una conversión gratuita de Dan Dare para el Commodore Plus/4 basada en la versión de ZX Spectrum de Gang of Five, con sonido nuevo en las dos voces del TED y soporte para PAL y NTSC.",
+      "highlights": [
+        "22 de diciembre de 2026",
+        "las dos voces del TED",
+        "funciona en máquinas PAL y en máquinas NTSC"
+      ],
+      "subheadings": {
+        "1": "Sonido nuevo en el TED",
+        "3": "Compatibilidad y controles"
+      },
+      "body": [
+        "El Commodore Plus/4 cuenta desde el 22 de diciembre de 2026 con una conversión de Dan Dare, el juego de acción que Virgin y Electronic Arts publicaron en 1986 a partir del personaje de cómic británico. La versión la firma KiCHY y se basa en la adaptación para ZX Spectrum de Gang of Five, según la ficha que Plus/4 World mantiene del programa.",
+        "El trabajo no se limita a trasladar el código: la descripción del autor detalla que se han añadido efectos de sonido nuevos en las dos voces del TED. Suenan eventos que en el Spectrum estaban mudos, como el disparo de las armas y el impacto de los proyectiles sobre Dan, el chasquido de un arma vacía, el comunicador, los mensajes, los ascensores, la recogida e inserción de una llave SOS, la puerta que abre y el vuelo de la nave en la introducción.",
+        "Otra diferencia respecto al original está en los controles: se elimina el menú de selección y todos los esquemas funcionan a la vez. El teclado responde con Q, A, O y P para las direcciones y la barra espaciadora para disparar, las flechas del cursor hacen lo mismo y también se puede usar un joystick en cualquiera de los dos puertos. En la pantalla de título, el botón de disparo arranca la partida; durante el juego, RUN/STOP pausa y ESC sale.",
+        "La conversión funciona en máquinas PAL y en máquinas NTSC, un detalle poco habitual en el software de la gama 264 que amplía el número de equipos en los que se puede probar. El binario ocupa 64K, se distribuye como freeware y la ficha registra una valoración de 10 sobre 10 con tres votos.",
+        "El programa declara asistencia de inteligencia artificial en el código, una etiqueta que Plus/4 World incluye junto a los datos técnicos de cada ficha para que el usuario sepa cómo se ha construido la versión que descarga."
+      ]
+    },
+    "en": {
+      "title": "Dan Dare lands on the Commodore Plus/4 with new sound effects on the TED chip",
+      "seo_title": "Dan Dare +4 for the Commodore Plus/4",
+      "summary": "KiCHY releases a free Dan Dare conversion for the Commodore Plus/4 based on the ZX Spectrum version by Gang of Five, with new sound on the TED's two voices and support for both PAL and NTSC.",
+      "highlights": [
+        "22 December 2026",
+        "the TED's two voices",
+        "runs on PAL machines and on NTSC machines"
+      ],
+      "subheadings": {
+        "1": "New sound on the TED",
+        "3": "Compatibility and controls"
+      },
+      "body": [
+        "The Commodore Plus/4 has had a conversion of Dan Dare since 22 December 2026, the action game that Virgin and Electronic Arts published in 1986 based on the British comic character. This version is signed by KiCHY and is based on the ZX Spectrum adaptation by Gang of Five, according to the entry Plus/4 World keeps for the program.",
+        "The work goes beyond moving the code across: the author's description details new sound effects added on the TED's two voices. Events that were silent on the Spectrum now sound, such as the guns firing and their bolts hitting Dan, the click of an empty gun, the communicator, the messages, the lifts, picking up and inserting an SOS key, the door it opens and the ship's flight in the intro.",
+        "Another difference from the original is in the controls: the selection menu is gone and every scheme works at once. The keyboard answers to Q, A, O and P for the directions and the space bar to fire, the cursor keys do the same and a joystick can be used in either port. On the title screen the fire button starts the game; during play, RUN/STOP pauses and ESC quits.",
+        "The conversion runs on PAL machines and on NTSC machines, an unusual detail for software on the 264 range that widens the number of systems on which it can be tried. The binary takes up 64K, is distributed as freeware and the entry records a rating of 10 out of 10 from three votes.",
+        "The program declares artificial intelligence assistance in the code, a label Plus/4 World includes alongside the technical data of each entry so the user knows how the version they download was built."
+      ]
+    }
+  },
+  {
+    "slug": "burgertime-c64-ad-retroview",
+    "date": "2026-12-21",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore 64",
+    "category": "homebrew",
+    "image": "burgertime-c64-ad-retroview",
+    "source": "AD RETROVIEW · itch.io",
+    "url": "https://ad-retroview.itch.io/burger-time-arcade-c64",
+    "status": "published",
+    "related_sources": [],
+    "topics": [],
+    "ai_assisted": false,
+    "es": {
+      "title": "BurgerTime vuelve al Commodore 64 como conversión arcade con demo gratuita en el navegador",
+      "seo_title": "BurgerTime para Commodore 64, conversión arcade",
+      "summary": "AD RETROVIEW publica una conversión no oficial de BurgerTime para Commodore 64 con las seis pantallas del arcade original, modo de atracción y tabla de récords, además de una demo jugable en el navegador.",
+      "highlights": [
+        "2 dólares o más",
+        "las seis pantallas del original",
+        "no se ha utilizado IA generativa"
+      ],
+      "subheadings": {
+        "1": "Qué incluye la conversión",
+        "3": "Un trabajo de revisión"
+      },
+      "body": [
+        "El arcade BurgerTime, que Data East lanzó en 1982, tiene una conversión no oficial para Commodore 64 firmada por AD RETROVIEW. El proyecto se publicó hace unos días en itch.io, se distribuye por 2 dólares o más y va acompañado de una demostración gratuita que se puede jugar en el navegador sin instalar nada.",
+        "La conversión se ha construido desde cero con el objetivo declarado de reproducir la experiencia del arcade original y, al mismo tiempo, exprimir el Commodore 64. Incluye las seis pantallas del original, gráficos y diseños de nivel recreados, personajes y animaciones de alta resolución para el sistema, comportamiento de enemigos inspirado en el arcade y compresión progresiva de los ingredientes cuando Peter Pepper camina sobre ellos.",
+        "También reproduce el rebote realista de los ingredientes y las reacciones en cadena, los objetos de bonus y el sistema de puntuación originales, el modo de atracción con partidas de demostración, una tabla de récords con entrada de iniciales y tipografías propias inspiradas en el arcade.",
+        "El autor describe el desarrollo como un trabajo de cariño: cientos de revisiones, horas de pruebas y un análisis detallado del arcade original para ajustar el movimiento de Peter Pepper y de sus enemigos y la forma en que los ingredientes caen, rebotan e interactúan entre sí. La ficha del juego aclara que no se ha utilizado IA generativa en su elaboración, un dato que el propio autor indica en la página de descarga.",
+        "BurgerTime es uno de los títulos más reconocibles del catálogo de Data East y ya contaba con versiones para las máquinas domésticas de la época. Esta nueva versión se presenta como un homenaje a la edad dorada del arcade y a las posibilidades del C64, con la comunidad como destinataria declarada."
+      ]
+    },
+    "en": {
+      "title": "BurgerTime returns to the Commodore 64 as an arcade conversion with a free browser demo",
+      "seo_title": "BurgerTime for the Commodore 64, arcade conversion",
+      "summary": "AD RETROVIEW releases an unofficial BurgerTime conversion for the Commodore 64 with all six original arcade levels, an attract mode and a high-score table, plus a demo playable in the browser.",
+      "highlights": [
+        "2 dollars or more",
+        "all six original arcade levels",
+        "no generative AI was used"
+      ],
+      "subheadings": {
+        "1": "What the conversion includes",
+        "3": "A labour of revision"
+      },
+      "body": [
+        "The arcade BurgerTime, released by Data East in 1982, has an unofficial conversion for the Commodore 64 signed by AD RETROVIEW. The project went up on itch.io a few days ago, is distributed for 2 dollars or more and comes with a free demo that can be played in the browser with nothing to install.",
+        "The conversion has been built from the ground up with the stated aim of recreating the original arcade experience while pushing the Commodore 64. It includes all six original arcade levels, recreated graphics and level layouts, detailed high-resolution characters and animations for the system, arcade-inspired enemy behaviour and progressive ingredient compression as Peter Pepper walks across them.",
+        "It also reproduces realistic ingredient bouncing and cascading chain reactions, the original-style bonus items and scoring system, an arcade-inspired attract mode with gameplay demonstrations, a high-score table with player initials entry and custom arcade-inspired fonts.",
+        "The author describes the development as a labour of love: hundreds of revisions, countless hours of testing and a detailed analysis of the original arcade game to tune the movement of Peter Pepper and his enemies and the way ingredients fall, bounce and interact with each other. The game's page states that no generative AI was used in its making, a detail the author himself gives on the download page.",
+        "BurgerTime is one of the most recognisable titles in the Data East catalogue and already had versions for the home machines of the time. This new release presents itself as a tribute to the golden age of arcade gaming and to the capabilities of the C64, with the community as its stated audience."
+      ]
+    }
+  },
+  {
+    "slug": "kick-and-rush-3d-amiga",
+    "date": "2026-12-11",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore Amiga",
+    "category": "games",
+    "image": "kick-and-rush-3d-amiga",
+    "source": "Fliegeralarm Games · itch.io",
+    "url": "https://fliegeralarm-games.itch.io/kick-and-rush-3d-amiga",
+    "status": "published",
+    "related_sources": [],
+    "topics": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Kick and Rush 3D lleva el fútbol arcade en 3D a la Amiga con pases y disparos cronometrados",
+      "seo_title": "Kick and Rush 3D para Amiga",
+      "summary": "Fliegeralarm Games publica Kick and Rush 3D, un juego de fútbol arcade con vista tridimensional para Amiga desarrollado con asistencia de IA, que llega a la versión 1.14 tras una decena de actualizaciones en dos semanas.",
+      "highlights": [
+        "desarrollado con asistencia de IA",
+        "la versión 1.14",
+        "también funciona en WinUAE"
+      ],
+      "subheadings": {
+        "1": "Qué es Kick and Rush 3D",
+        "3": "Actualizaciones y precio"
+      },
+      "body": [
+        "Fliegeralarm Games ha publicado Kick and Rush 3D, un juego de fútbol arcade con vista tridimensional para Amiga que se distribuye como archivo LHA para disco duro. El estudio explica que también funciona en WinUAE con una configuración compatible, y el paquete incluye un archivo de instrucciones en inglés y alemán.",
+        "El juego se presenta como un proyecto de Fliegeralarm Games desarrollado con asistencia de IA, según declara la propia ficha, que detalla en su aviso de transparencia que la ayuda cubre código, gráficos, sonidos y textos. Los países que aparecen son reales, pero los nombres de los jugadores son inventados y el título no está asociado a ninguna federación, liga o competición.",
+        "El desarrollo ha avanzado a gran velocidad desde el lanzamiento: el diario del estudio recoge una decena de versiones en apenas dos semanas, con entradas dedicadas a los pases, los disparos cronometrados y más velocidad en la versión 1.14, a un balón con comportamiento real y repeticiones más cercanas en la 1.11 y 1.12, y a los remates en vuelo y las tijeretas en la 1.10. La versión 1.07 añadió compatibilidad con WHDLoad.",
+        "El juego completo cuesta 9,99 dólares y está de rebaja a 4,99 dólares o más durante la campaña de invierno de itch.io, en la que también se puede adquirir junto a otros trece títulos de Amiga por 34,44 dólares. Existe además una demostración gratuita de 26 MB en el mismo paquete LHA.",
+        "La ficha acumula una valoración de 3,5 sobre 5 con cuatro votos. La última actualización, la 1.14, se publicó el 24 de diciembre de 2026, con lo que el proyecto entra en el nuevo año con una decena de revisiones acumuladas desde su estreno."
+      ]
+    },
+    "en": {
+      "title": "Kick and Rush 3D brings 3D arcade football to the Amiga with passing and timed shots",
+      "seo_title": "Kick and Rush 3D for the Amiga",
+      "summary": "Fliegeralarm Games releases Kick and Rush 3D, a three-dimensional arcade football game for the Amiga developed with AI assistance, now at version 1.14 after a dozen updates in two weeks.",
+      "highlights": [
+        "developed with AI assistance",
+        "a dozen versions in barely two weeks",
+        "also runs in WinUAE"
+      ],
+      "subheadings": {
+        "1": "What Kick and Rush 3D is",
+        "3": "Updates and price"
+      },
+      "body": [
+        "Fliegeralarm Games has released Kick and Rush 3D, a three-dimensional arcade football game for the Amiga distributed as an LHA archive for hard disk. The studio says it also runs in WinUAE with a matching configuration, and the package includes a readme in English and German.",
+        "The game is presented as a Fliegeralarm Games project developed with AI assistance, as the page itself declares, with a transparency notice stating that the help covers code, graphics, sounds and text. The countries shown are real, but the players' names are invented and the title is not affiliated with or endorsed by any football association, league or tournament.",
+        "Development has moved fast since release: the studio's devlog lists a dozen versions in barely two weeks, with entries covering passing, timed shots and more speed in version 1.14, a real ball and closer replays in 1.11 and 1.12, and flying headers and scissor kicks in 1.10. Version 1.07 added WHDLoad support.",
+        "The full game costs 9.99 dollars and is on sale at 4.99 dollars or more during itch.io's winter campaign, where it can also be bought together with thirteen other Amiga titles for 34.44 dollars. A free 26 MB demo is available in the same LHA package.",
+        "The page has built up a rating of 3.5 out of 5 from four votes. The latest update, version 1.14, was published on 24 December 2026, so the project goes into the new year with a dozen revisions logged since its debut."
+      ]
+    }
+  },
+  {
+    "slug": "naval-commander-rtg",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore Amiga 1200 · RTG",
+    "category": "homebrew",
+    "image": "naval-commander-rtg",
+    "source": "RocIngersol · Aminet",
+    "url": "https://aminet.net/package/game/strat/navalcommander-rtg",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Lemon Amiga (hilo de presentación)",
+        "url": "https://www.lemonamiga.com/forum/viewtopic.php?t=21059"
+      },
+      {
+        "name": "Amiga Future (anuncio del autor)",
+        "url": "https://www.amigafuture.de/viewtopic.php?p=71762"
+      }
+    ],
+    "topics": [],
+    "ai_assisted": false,
+    "es": {
+      "title": "Naval Commander RTG, el sucesor no oficial de Carrier Command, se estrena gratis en la A1200",
+      "seo_title": "Naval Commander RTG para THE A1200",
+      "summary": "El desarrollador RocIngersol publica Naval Commander RTG, una reinterpretación gratuita de Carrier Command para THE A1200 con gráficos y sonido mejorados y casi 50 imágenes por segundo.",
+      "highlights": [
+        "cerca de 50 imágenes por segundo",
+        "procesador 68020 o superior",
+        "redistribución libre para uso no comercial"
+      ],
+      "subheadings": {
+        "1": "Descarga y requisitos",
+        "3": "El precedente de 1988"
+      },
+      "body": [
+        "El desarrollador RocIngersol anunció el 24 de diciembre de 2026 la publicación de Naval Commander RTG, un sucesor no oficial de Carrier Command desarrollado para la A1200. El propio autor lo describe como una reinterpretación del clásico de 1988 con gráficos mejorados, sonido mejorado y un desarrollo del juego fluido a cerca de 50 imágenes por segundo.",
+        "La versión 1.0 ya está disponible en Aminet con fecha del 25 de diciembre y un paquete que incluye el juego, una guía de operaciones en PDF, el archivo de licencia y una versión preparada para instalarse desde memoria USB. El juego requiere un procesador 68020 o superior y un Workbench con RTG, es decir, con soporte de tarjeta gráfica, y se ha diseñado específicamente para THE A1200 y probado sobre AGS Workbench.",
+        "El software se distribuye con redistribución libre para uso no comercial siempre que se incluya la licencia que acompaña al paquete, y el autor permite además grabar y retransmitir partidas incluso con monetización. El anuncio apareció a la vez en el foro de Amiga Future y en el English Amiga Board, y el archivo acumulaba 30 descargas en sus primeras horas.",
+        "Carrier Command, publicado por Rainbird en 1988, es uno de los títulos de estrategia y acción más recordados del catálogo de Amiga: el jugador dirige un portaviones y sus vehículos anfibios para conquistar un archipiélago. Naval Commander RTG recupera esa fórmula y añade pantallas propias de estrategia, acción y carga de partida, según las capturas que acompañan al anuncio.",
+        "El lanzamiento llega como regalo navideño de la escena, ya que el mensaje de presentación se cierra con un «Feliz Navidad». Queda por ver si el autor mantiene el ritmo de revisiones en las próximas semanas, algo que en proyectos de este tipo suele depender de los informes de los usuarios que lo prueben en hardware real."
+      ]
+    },
+    "en": {
+      "title": "Naval Commander RTG, the unofficial Carrier Command successor, launches free on the A1200",
+      "seo_title": "Naval Commander RTG for THE A1200",
+      "summary": "Developer RocIngersol releases Naval Commander RTG, a free reimagining of Carrier Command for THE A1200 with upgraded graphics and sound and nearly 50 frames per second.",
+      "highlights": [
+        "nearly 50 frames per second",
+        "68020 processor or faster",
+        "free noncommercial redistribution"
+      ],
+      "subheadings": {
+        "1": "Download and requirements",
+        "3": "The 1988 precedent"
+      },
+      "body": [
+        "Developer RocIngersol announced the release of Naval Commander RTG on 24 December 2026, an unofficial successor to Carrier Command built for the A1200. The author describes it as a fresh rendition of the 1988 classic with upgraded graphics, enhanced sound and smooth gameplay at nearly 50 frames per second.",
+        "Version 1.0 is already available on Aminet dated 25 December, in a package that includes the game, an operations guide as a PDF, the licence file and a version prepared for installation from a USB stick. The game requires a 68020 processor or faster and an RTG Workbench, that is, one with graphics card support, and it was designed specifically for THE A1200 and tested on AGS Workbench.",
+        "The software ships with free noncommercial redistribution as long as the supplied licence is included, and the author also permits gameplay videos and livestreams, monetised ones included. The announcement appeared at the same time on the Amiga Future forum and on the English Amiga Board, and the archive had 30 downloads in its first hours.",
+        "Carrier Command, published by Rainbird in 1988, is one of the most fondly remembered strategy and action titles in the Amiga catalogue: the player commands a carrier and its amphibious vehicles to conquer an archipelago. Naval Commander RTG picks up that formula and adds its own strategy, action and load game screens, judging by the screenshots attached to the announcement.",
+        "The release arrives as a Christmas gift from the scene, since the presentation message closes with a 'Merry Christmas'. It remains to be seen whether the author keeps up the pace of revisions in the coming weeks, something that in projects of this kind usually depends on reports from users trying it on real hardware."
+      ]
+    }
+  },
+  {
+    "slug": "operation-backstab-demo",
+    "date": "2026-12-13",
+    "published_at": "2026-12-25T21:45:05+01:00",
+    "platform": "Commodore Amiga (OCS · AGA · CD32)",
+    "category": "games",
+    "image": "operation-backstab-demo",
+    "source": "Axel Friedrich · Fancy Factory · Aminet",
+    "url": "https://aminet.net/package/game/demo/operation-backstab-demo",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Fancy Factory (página del juego)",
+        "url": "https://fancy-factory.com/operation-backstab/"
+      },
+      {
+        "name": "Kickstarter (campaña anunciada)",
+        "url": "https://www.kickstarter.com/projects/fancyfactory/operation-backstab"
+      }
+    ],
+    "topics": [],
+    "ai_assisted": true,
+    "es": {
+      "title": "Operation Backstab estrena demo en Amiga y fija su Kickstarter para el 12 de enero",
+      "seo_title": "Operation Backstab, demo para Amiga",
+      "summary": "El duelo de espías a pantalla partida de Fancy Factory ya tiene demo 1.0 para Amiga OCS, AGA y CD32, con los cinco primeros niveles en solitario y la banda sonora nueva de Chris Hülsbeck.",
+      "highlights": [
+        "13 de diciembre de 2026",
+        "los cinco primeros niveles",
+        "el 12 de enero"
+      ],
+      "subheadings": {
+        "1": "Qué trae la demo",
+        "3": "Trampas y salas generadas"
+      },
+      "body": [
+        "Operation Backstab, el duelo de espías a pantalla partida ambientado en la Guerra Fría que desarrolla Axel Friedrich bajo el sello Fancy Factory, ya tiene demo pública para Amiga. La versión 1.0 se distribuye desde el 13 de diciembre de 2026 en Aminet en formato ADF y WHDLoad para máquinas OCS y AGA, además de una imagen para CD32, y acumula 845 descargas en el archivo.",
+        "La demo contiene los cinco primeros niveles de la campaña individual y deja fuera el multijugador, que se reserva para la versión completa. En el modo en solitario el jugador se enfrenta a un agente controlado por la máquina que coloca sus propias trampas y persigue al jugador con dificultad creciente.",
+        "El sistema de juego combina la búsqueda de documentos clasificados en salas generadas de forma procedural con la colocación de trampas en puertas y muebles: el arsenal incluye un yunque, un guante de boxeo, ácido, una batería y un agujero negro, y todas las trampas funcionan también contra quien las ha colocado. Cuando los dos agentes coinciden en la misma sala, la partida se resuelve a tiros de subfusil.",
+        "El apartado sonoro corre a cargo de Chris Hülsbeck, autor de las bandas sonoras de Turrican, Giana Sisters, Apidya, Katakis y KABOOMANIA, y el estudio subraya que los gráficos están dibujados a mano, sin gráficos ni música generados por IA. La página del juego declara asistencia de IA en el código, con el matiz de que el arte y la música son íntegramente humanos.",
+        "La campaña de financiación en Kickstarter arranca el 12 de enero con una edición en caja premium entre las recompensas previstas, y la versión completa está anunciada para el primer trimestre del año. El estudio mantiene además un servidor de Discord para coordinar las pruebas con la comunidad."
+      ]
+    },
+    "en": {
+      "title": "Operation Backstab gets an Amiga demo and sets its Kickstarter for January 12",
+      "seo_title": "Operation Backstab, Amiga demo",
+      "summary": "Fancy Factory's split-screen spy duel now has demo 1.0 for Amiga OCS, AGA and CD32, with the first five singleplayer levels and Chris Hülsbeck's new soundtrack.",
+      "highlights": [
+        "13 December 2026",
+        "the first five levels",
+        "January 12"
+      ],
+      "subheadings": {
+        "1": "What the demo includes",
+        "3": "Traps and generated rooms"
+      },
+      "body": [
+        "Operation Backstab, the Cold War split-screen spy duel being developed by Axel Friedrich under the Fancy Factory label, now has a public demo for the Amiga. Version 1.0 has been distributed on Aminet since 13 December 2026 in ADF and WHDLoad form for OCS and AGA machines, plus a CD32 image, and has racked up 845 downloads in the archive.",
+        "The demo contains the first five levels of the singleplayer campaign and leaves out the multiplayer, which is reserved for the full version. In solo mode the player faces a computer-controlled agent that sets its own traps and hunts the player down with rising difficulty.",
+        "The gameplay mixes searching procedurally generated rooms for classified documents with rigging doors and furniture: the arsenal includes an anvil, a boxing glove, acid, a battery and a black hole, and every trap also works against whoever set it. When both agents end up in the same room, the fight is settled with submachine guns.",
+        "The soundtrack comes from Chris Hülsbeck, the composer behind Turrican, Giana Sisters, Apidya, Katakis and KABOOMANIA, and the studio stresses that the graphics are hand-pixeled, with no AI-generated graphics or music. The game's page declares AI assistance in the code, with the caveat that the art and music are entirely human.",
+        "The Kickstarter campaign starts on January 12 with a premium boxed edition among the planned rewards, and the full version is announced for the first quarter of the year. The studio also runs a Discord server to coordinate testing with the community."
+      ]
+    }
   }
 ]
