@@ -153,8 +153,12 @@ def page(lang,r,title,desc,body,story=None):
     # Public Google Search Console URL-prefix ownership tag. Keep on the root homepage.
     verification='<meta name="google-site-verification" content="O1ypfQi3pZvRfkGQRT2_fcWFxoH1zM2W9P3YWhlCb0k" />' if lang=="es" and not r else ""
     home_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"home.css")}">' if not r else ''
+    archive_assets = ''
+    if r == 'news/' or r.startswith('news/page/'):
+        archive_assets = (f'<link rel="stylesheet" href="{versioned_asset(fd, "archive-filters.css")}">'
+                          f'<script src="{versioned_asset(fd, "archive-filters.js")}" defer></script>')
     ad_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"retelia.css")}">' if not r or story else ''
-    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}{ad_style}<script src="{versioned_asset(fd,"app.js")}" defer></script></head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
+    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}{ad_style}<script src="{versioned_asset(fd,"app.js")}" defer></script>{archive_assets}</head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
     write(path,doc)
 def image_src(im,fd):
     return link(fd,im['local']) if im.get('local') else im['url']
@@ -186,7 +190,25 @@ def card(lang,a,fd,heading="h3"):
     art_action=tr(lang,"Abrir la fuente","Open source") if im["kind"]=="source_preview" else tr(lang,"Leer noticia","Read story")
     return f'''<article class="card" data-ai="{str(bool(a.get('ai_assisted'))).lower()}" data-category="{esc(a["category"])}" data-platform="{esc(a["platform"])}" data-topics="{esc(" ".join(a.get("topics",[])))}"><a class="card-art story-media" href="{esc(art_target)}" rel="noopener noreferrer" aria-label="{art_action}: {esc(a[lang]["title"])}">{visual(lang,im,fd)}<span class="image-label">{image_label(lang,im)} ↗</span></a><div class="card-body"><div class="card-meta"><span class="category">{cat(lang,a["category"])}</span><span>{esc(a["platform"])}</span>{ai_label}</div><{heading}><a href="{target}">{esc(a[lang]["title"])}</a></{heading}><p>{esc(a[lang]["summary"])}</p><div class="card-source"><span><time datetime="{a["date"]}">{date_fmt(lang,a["date"])}</time><span class="source-name">{esc(a["source"])}</span></span><a href="{target}" aria-label="{tr(lang,"Leer","Read")}: {esc(a[lang]["title"])}">{tr(lang,"Leer","Read")} →</a></div></div></article>'''
 def filters(lang):
-    return '<div class="filters" aria-label="'+tr(lang,'Filtrar noticias','Filter news')+'">'+''.join(f'<button class="filter {"active" if k=="all" else ""}" data-filter="{k}" aria-pressed="{"true" if k=="all" else "false"}">{cat(lang,k)}</button>' for k in ('all','games','ports','homebrew','hardware','arcade','ai','ai-news','development','emulation','preservation','culture','events','downloads'))+'</div>'
+    groups = [
+        ('Retro', 'Retro', ('games', 'ports', 'homebrew', 'hardware', 'arcade')),
+        ('IA', 'AI', ('ai-news', 'ai')),
+        ('Técnica', 'Technical', ('development', 'emulation')),
+        ('Cultura', 'Culture', ('preservation', 'culture', 'events', 'downloads')),
+    ]
+
+    def control(key):
+        active = key == 'all'
+        return (f'<button type="button" class="filter{" active" if active else ""}" '
+                f'data-filter="{key}" aria-pressed="{str(active).lower()}">{cat(lang, key)}</button>')
+
+    dropdowns = ''.join(
+        f'<details class="filter-group" name="archive-filters"><summary>{tr(lang, es, en)}</summary>'
+        f'<div class="filter-options">{"".join(control(key) for key in keys)}</div></details>'
+        for es, en, keys in groups
+    )
+    label = tr(lang, 'Filtrar noticias', 'Filter news')
+    return f'<div class="filters archive-filters" role="group" aria-label="{label}">{control("all")}{dropdowns}</div>'
 def newsgrid(lang,fd,rows,heading="h3"):
     return '<div class="news-grid">'+''.join(card(lang,x,fd,heading) for x in rows)+'</div><p id="empty-results" class="empty" hidden>'+tr(lang,'No se han encontrado noticias para esta búsqueda.','No stories match this search.')+'</p>'
 def newsfeed(lang,fd,rows,heading="h3"):
@@ -390,7 +412,7 @@ for lang in ('es','en'):
         for k,v in [('title',a[lang]['title']),('link',u),('guid',u),('description',a[lang]['summary']),('pubDate',date.fromisoformat(a.get('published_at',a['date'])).strftime('%a, %d %b %Y 00:00:00 GMT'))]:ET.SubElement(i,k).text=v
     write(route(lang,'feed.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss,encoding='unicode'))
 (OUT/'assets').mkdir(parents=True,exist_ok=True)
-for f in ('style.css','app.js','home.css','retelia.css'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
+for f in ('style.css','app.js','home.css','retelia.css','archive-filters.css','archive-filters.js'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
 write('.nojekyll','')
 pages=sorted(OUT.rglob('index.html'))
 SITEMAP_NS='http://www.sitemaps.org/schemas/sitemap/0.9'
