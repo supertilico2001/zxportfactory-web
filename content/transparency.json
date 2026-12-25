@@ -1,0 +1,44 @@
+[
+  {
+    "route": "cookies/",
+    "es": {
+      "title": "Política de cookies",
+      "description": "Cómo funciona el almacenamiento en tu navegador al consultar Caviar Series.",
+      "sections": [
+        ["Cookies y almacenamiento local", "El código de Caviar Series no guarda cookies ni preferencias en el dispositivo y no integra herramientas de analítica ni publicidad personalizada. El buscador filtra el archivo de noticias y puede incluir la búsqueda en la dirección de la página."],
+        ["Alojamiento y recursos externos", "La revista se aloja en GitHub Pages. GitHub indica que registra las direcciones IP de los visitantes por seguridad. Algunas noticias cargan imágenes desde los servidores que las publican. Al solicitar una imagen, el navegador se conecta a ese servidor y le transmite datos técnicos como la dirección IP. Puedes consultar la <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">declaración de privacidad de GitHub</a>."],
+        ["Enlaces a otros sitios", "Al abrir el foro de GitHub, una ficha de itch.io, un vídeo de YouTube o la tienda Retelia, accedes a otro sitio. Esos servicios aplican sus propias políticas y pueden usar cookies. Puedes revisar, bloquear o borrar cookies en la configuración de tu navegador."]
+      ]
+    },
+    "en": {
+      "title": "Cookie policy",
+      "description": "How browser storage works when you visit Caviar Series.",
+      "sections": [
+        ["Cookies and local storage", "Caviar Series’ site code does not store cookies or preferences on your device and does not include analytics or personalised advertising tools. The search feature filters the news archive and may include your query in the page URL."],
+        ["Hosting and external resources", "GitHub Pages hosts the magazine. GitHub says it logs visitor IP addresses for security. Some articles load images from the servers that publish them. When requesting an image, your browser connects to that server and sends technical information such as its IP address. See the <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub Privacy Statement</a>."],
+        ["Links to other websites", "Opening the GitHub forum, an itch.io listing, a YouTube video or the Retelia store takes you to another site. Those services have their own policies and may use cookies. You can review, block or delete cookies in your browser settings."]
+      ]
+    }
+  },
+  {
+    "route": "advertising/",
+    "es": {
+      "title": "Publicidad y transparencia",
+      "description": "Cómo distinguir los anuncios de las noticias y qué ocurre al abrir un enlace comercial.",
+      "sections": [
+        ["Banners de Retelia", "Los banners actuales se identifican con la etiqueta «Publicidad» y la marca Retelia. Aparecen en portada y al final de los artículos. Sus imágenes se sirven desde la revista y sus enlaces llevan a categorías de la tienda."],
+        ["Publicidad y cobertura editorial", "Los espacios comerciales tienen su propia identificación. Si se publica un artículo patrocinado o se añaden enlaces de afiliación, se indicará de forma visible junto al contenido o enlace correspondiente. Las noticias sobre proyectos del equipo se atribuyen a ZX Port Factory, el laboratorio de Slider &amp; Wolfman."],
+        ["Al visitar la tienda", "El banner es un enlace directo. No requiere iniciar sesión en la revista ni añade un rastreador al enlace. Las condiciones, los precios y las compras se gestionan en el sitio del vendedor."]
+      ]
+    },
+    "en": {
+      "title": "Advertising and transparency",
+      "description": "How to identify ads and what happens when you follow a commercial link.",
+      "sections": [
+        ["Retelia banners", "Our current banners show the «Advertisement» label and the Retelia brand. They appear on the home page and after articles. The magazine serves the banner images, and the links take you to the relevant categories in the store."],
+        ["Advertising and editorial coverage", "Commercial placements carry their own labels. If we publish a sponsored story or add affiliate links, we will disclose that alongside the relevant content or link. News about the team’s own projects is attributed to ZX Port Factory, Slider &amp; Wolfman’s development lab."],
+        ["Visiting the store", "Each banner is a direct link. It requires no sign-in on the magazine and adds no tracking parameters to the link. The seller’s website handles terms, pricing and purchases."]
+      ]
+    }
+  }
+]
