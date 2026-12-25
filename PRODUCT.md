@@ -1,6 +1,6 @@
 # Product context
 
-ZX Port Factory is an independent, bilingual retro-gaming magazine and community, not only a catalogue of our own ports. Caviar Series (Slider & Wolfman) remains a distinct studio identity. Readers include retro players, collectors, homebrew developers and enthusiasts across microcomputers, consoles and arcade systems.
+Caviar Series is an independent, bilingual retro-gaming magazine and community, not only a catalogue of our own ports. ZX Port Factory (Slider & Wolfman) is its distinct porting laboratory. Readers include retro players, collectors, homebrew developers and enthusiasts across microcomputers, consoles and arcade systems.
 
 ## Goals
 - Discover trustworthy news, releases, ports, conversions and interviews quickly.

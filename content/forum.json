@@ -228,11 +228,11 @@
   },
   {
     "id": "caviar",
-    "icon": "CX",
+    "icon": "ZX",
     "color": "yellow",
     "es": {
-      "title": "Caviar Series",
-      "description": "El taller de Slider & Wolfman: comparte pruebas, ideas y comentarios sobre nuestros proyectos.",
+      "title": "ZX Port Factory",
+      "description": "El laboratorio de ports y conversiones de Slider & Wolfman: comparte pruebas, ideas y comentarios sobre nuestros proyectos.",
       "topics": [
         "Proyectos y novedades",
         "Versiones beta",
@@ -241,8 +241,8 @@
       ]
     },
     "en": {
-      "title": "Caviar Series",
-      "description": "Slider & Wolfman's workshop: share tests, ideas and feedback about our projects.",
+      "title": "ZX Port Factory",
+      "description": "Slider & Wolfman's porting and conversion lab: share tests, ideas and feedback about our projects.",
       "topics": [
         "Projects and updates",
         "Beta releases",

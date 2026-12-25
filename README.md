@@ -1,4 +1,6 @@
-# ZX Port Factory
+# Caviar Series
+
+Public magazine and retro/AI forum: **Caviar Series**. In-house porting and conversion laboratory: **ZX Port Factory** (Slider & Wolfman). The existing GitHub repository and public URL remain unchanged.
 
 Independent bilingual magazine about retro gaming and development. Caviar Series (Slider & Wolfman) is our own development studio, not the whole editorial scope. All platforms are welcome.
 

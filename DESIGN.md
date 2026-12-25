@@ -1,7 +1,7 @@
-# ZX Port Factory — editorial design
+# Caviar Series — editorial design
 
 ## Direction
-An original bilingual retro-computing magazine with the energy of the 1980s and 1990s print era. ZX Spectrum pixel-inspired masthead, news-first mosaic and chronological editorial feed, warm paper-toned article text, contrasting dark editorial chrome, an original ZX masthead and a restrained spectrum of print-like accents. Do not copy the typography, layout, logos or artwork of an existing magazine.
+An original bilingual retro-computing magazine with the energy of the 1980s and 1990s print era. Owner-supplied Caviar Series masthead, news-first mosaic and chronological editorial feed, warm paper-toned article text, contrasting dark editorial chrome, an original ZX masthead and a restrained spectrum of print-like accents. Do not copy the typography, layout, logos or artwork of an existing magazine.
 
 ## Visual system
 - Dark ink backgrounds: `#181715`, `#22201d`, `#2b2924`. Cream text `#f7f0e2` and muted `#c8bfb0`.
@@ -18,3 +18,5 @@ An original bilingual retro-computing magazine with the energy of the 1980s and 
 - Preserve source credits, routes, search, filters, language controls and RSS.
 - Keep Caviar Series clearly distinguished from independent editorial coverage.
 - Review desktop/tablet/mobile, keyboard operation and reduced motion. Do not automatically rewrite or publish based on detector output; review advice in context.
+
+Brand update (2026-12-25): the magazine and community use Caviar Series; ZX Port Factory is the internal laboratory for ports and conversions. Original logo asset in docs/assets/caviarseries-logo.jpg. Existing routes and canonical origin remain unchanged until a separately verified domain migration.

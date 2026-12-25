@@ -1,7 +1,7 @@
-# ZX Port Factory — SEO editorial y OpenSEO
+# Caviar Series — SEO editorial y OpenSEO
 
 ## Alcance del proyecto
-- Proyecto: ZX Port Factory — revista retro bilingüe (ES/EN).
+- Proyecto editorial: Caviar Series — revista retro bilingüe (ES/EN). El proyecto conectado de OpenSEO y la propiedad de Search Console conservan su identificación original ZX Port Factory y sus URLs.
 - URL pública exacta: https://supertilico2001.github.io/zxportfactory-web/
 - Sitemap: https://supertilico2001.github.io/zxportfactory-web/sitemap.xml
 - Raíz de contenidos en español; `/en/` en inglés. No analizar todo el dominio github.io como si fuera nuestro.
