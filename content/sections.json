@@ -54,6 +54,36 @@
         "https://github.com/ggml-org/llama.cpp/releases",
         "Inferencia local",
         "Local inference"
+      ],
+      [
+        "Hugging Face · blog",
+        "https://huggingface.co/blog",
+        "Modelos abiertos y herramientas de IA local; seleccionar avances útiles para los lectores.",
+        "Open models and local AI tools; select useful developments for readers."
+      ],
+      [
+        "Suno · documentación y novedades",
+        "https://help.suno.com/",
+        "Anuncios oficiales sobre herramientas de música generativa.",
+        "Official generative music tooling announcements."
+      ],
+      [
+        "ElevenLabs · blog",
+        "https://elevenlabs.io/blog",
+        "Novedades de herramientas de voz, sonido y música generativa; seleccionar relevancia creativa.",
+        "Voice, sound and generative music tooling news; select creative relevance."
+      ],
+      [
+        "Stability AI · noticias",
+        "https://stability.ai/news-updates",
+        "Anuncios oficiales de modelos, incluidos herramientas de audio y gráficos.",
+        "Official model announcements, including audio and graphics tooling."
+      ],
+      [
+        "Udio · blog",
+        "https://www.udio.com/blog",
+        "Novedades de herramientas musicales generativas; verificar autoría y condiciones de uso.",
+        "Generative music tool updates; verify authorship and terms."
       ]
     ],
     "briefs": [
@@ -166,6 +196,36 @@
         "https://openmsx.org/",
         "Emulación MSX",
         "MSX emulation"
+      ],
+      [
+        "DOSBox Staging · releases",
+        "https://github.com/dosbox-staging/dosbox-staging/releases",
+        "Versiones oficiales del emulador de PC DOS.",
+        "Official DOS PC emulator releases."
+      ],
+      [
+        "PCem · releases",
+        "https://github.com/sarah-walker-pcem/pcem/releases",
+        "Emulación de ordenadores PC clásicos; versiones oficiales.",
+        "Classic PC emulation; official releases."
+      ],
+      [
+        "86Box · releases",
+        "https://github.com/86Box/86Box/releases",
+        "Versiones oficiales de emulación de ordenadores x86 históricos.",
+        "Official releases for historical x86 PC emulation."
+      ],
+      [
+        "DuckStation · releases",
+        "https://github.com/stenzek/duckstation/releases",
+        "Versiones oficiales del emulador de PlayStation.",
+        "Official PlayStation emulator releases."
+      ],
+      [
+        "MiSTer FPGA · actualizaciones",
+        "https://github.com/MiSTer-devel/Main_MiSTer",
+        "Actividad oficial del proyecto MiSTer; seleccionar novedades con impacto real. Revisión manual para evitar confundir commits con lanzamientos.",
+        "Official MiSTer project activity; select meaningful updates. Manual review avoids confusing commits with releases."
       ]
     ]
   },
@@ -194,6 +254,18 @@
         "https://demozoo.org/",
         "Producciones y cultura demoscene",
         "Demoscene productions and culture"
+      ],
+      [
+        "GOG · preservación",
+        "https://www.gog.com/en/gog-preservation-program",
+        "Programa oficial de preservación de juegos clásicos de PC. RSS de la sala de prensa: seleccionar preservación y PC clásico.",
+        "Official classic PC game preservation programme. Pressroom feed: select preservation and classic PC news."
+      ],
+      [
+        "Computer Emuzone",
+        "https://computeremuzone.com/",
+        "Historia, desarrolladores y videojuegos españoles. Consulta pública editorial; acceso automatizado limitado.",
+        "Spanish video game history and developers. Public editorial review; automated access is limited."
       ]
     ]
   },
@@ -222,6 +294,12 @@
         "https://demozoo.org/",
         "Encuentros y demoparties",
         "Meetups and demoparties"
+      ],
+      [
+        "RetroAcción · noticias",
+        "https://retroaccion.org/noticias",
+        "Fuente directa de eventos y preservación de la retroinformática española. Consulta editorial; acceso automatizado limitado.",
+        "Primary source for Spanish retrocomputing events and preservation. Editorial review; automated access is limited."
       ]
     ]
   },

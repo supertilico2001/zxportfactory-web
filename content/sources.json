@@ -659,28 +659,37 @@
     "name": "Hermes Agent",
     "homepage": "https://github.com/NousResearch/hermes-agent/releases",
     "lang": "en",
-    "mode": "manual",
+    "mode": "rss",
     "topic": "ai-news",
-    "description_es": "Versiones de agentes; consulta editorial de la fuente original.",
-    "description_en": "Agent releases; editorial review of the original source."
+    "description_es": "Versiones de agentes; versiones oficiales.",
+    "description_en": "Agent releases; official releases.",
+    "feed": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
   },
   {
     "name": "Ollama",
     "homepage": "https://github.com/ollama/ollama/releases",
     "lang": "en",
-    "mode": "manual",
+    "mode": "rss",
     "topic": "ai-news",
-    "description_es": "IA local; consulta editorial de la fuente original.",
-    "description_en": "Local AI; editorial review of the original source."
+    "description_es": "IA local; versiones oficiales.",
+    "description_en": "Local AI; official releases.",
+    "feed": "https://github.com/ollama/ollama/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
   },
   {
     "name": "llama.cpp",
     "homepage": "https://github.com/ggml-org/llama.cpp/releases",
     "lang": "en",
-    "mode": "manual",
+    "mode": "rss",
     "topic": "ai-news",
-    "description_es": "Inferencia local; consulta editorial de la fuente original.",
-    "description_en": "Local inference; editorial review of the original source."
+    "description_es": "Inferencia local; versiones oficiales.",
+    "description_en": "Local inference; official releases.",
+    "feed": "https://github.com/ggml-org/llama.cpp/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
   },
   {
     "name": "GB Studio",
@@ -780,5 +789,364 @@
     "topic": "downloads",
     "description_es": "Catálogo del estudio; verifica cada licencia; consulta editorial de la fuente original.",
     "description_en": "Studio catalogue; check individual licences; editorial review of the original source."
+  },
+  {
+    "name": "VOGONS",
+    "homepage": "https://www.vogons.org/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Foro técnico de DOS, Windows clásico y hardware de PC; contrastar los informes de usuarios.",
+    "description_en": "Technical forum for DOS, classic Windows and PC hardware; verify user reports.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "DOSBox Staging · releases",
+    "homepage": "https://github.com/dosbox-staging/dosbox-staging/releases",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Versiones oficiales del emulador de PC DOS.",
+    "description_en": "Official DOS PC emulator releases.",
+    "feed": "https://github.com/dosbox-staging/dosbox-staging/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "ScummVM · noticias",
+    "homepage": "https://www.scummvm.org/news/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Noticias oficiales de compatibilidad, preservación y versiones.",
+    "description_en": "Official compatibility, preservation and release news.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "DOS Games Archive · novedades",
+    "homepage": "https://www.dosgamesarchive.com/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Catálogo y noticias de juegos DOS; verificar derechos de descarga.",
+    "description_en": "DOS game catalogue and updates; verify distribution rights.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "GOG · preservación",
+    "homepage": "https://www.gog.com/en/gog-preservation-program",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Programa oficial de preservación de juegos clásicos de PC. RSS de la sala de prensa: seleccionar preservación y PC clásico.",
+    "description_en": "Official classic PC game preservation programme. Pressroom feed: select preservation and classic PC news.",
+    "feed": "https://www.gog.com/pressroom/feed/",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "PCem · releases",
+    "homepage": "https://github.com/sarah-walker-pcem/pcem/releases",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Emulación de ordenadores PC clásicos; versiones oficiales.",
+    "description_en": "Classic PC emulation; official releases.",
+    "feed": "https://github.com/sarah-walker-pcem/pcem/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "86Box · releases",
+    "homepage": "https://github.com/86Box/86Box/releases",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Versiones oficiales de emulación de ordenadores x86 históricos.",
+    "description_en": "Official releases for historical x86 PC emulation.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Sega Saturn, SHIRO!",
+    "homepage": "https://www.segasaturnshiro.com/",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Actualidad de Sega Saturn, traducciones, homebrew y ports.",
+    "description_en": "Sega Saturn news, translations, homebrew and ports.",
+    "feed": "https://www.segasaturnshiro.com/feed/",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "SegaXtreme",
+    "homepage": "https://segaxtreme.net/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Comunidad de desarrollo Saturn y consolas Sega; verificar anuncios del autor.",
+    "description_en": "Saturn and Sega console development community; verify creator announcements.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "The Dreamcast Junkyard",
+    "homepage": "https://www.thedreamcastjunkyard.co.uk/",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Noticias, entrevistas y nuevos lanzamientos Dreamcast.",
+    "description_en": "Dreamcast news, interviews and new releases.",
+    "feed": "https://www.thedreamcastjunkyard.co.uk/feeds/posts/default?alt=rss",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "Neo-Geo Dev Wiki",
+    "homepage": "https://wiki.neogeodev.org/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Documentación técnica para desarrollo Neo Geo; fuente de contexto, no de noticias por sí sola.",
+    "description_en": "Technical Neo Geo development reference, not a standalone news feed.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "Neo-Geo.com · foro",
+    "homepage": "https://www.neo-geo.com/forums/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Comunidad Neo Geo, hardware y nuevos desarrollos; verificar cada anuncio.",
+    "description_en": "Neo Geo hardware and new-development community; verify each announcement.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Hamster · Arcade Archives",
+    "homepage": "https://www.arcadearchives.com/en/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Fuente primaria de catálogo y lanzamientos Arcade Archives.",
+    "description_en": "Primary source for Arcade Archives catalogue and releases.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "PSX.Dev",
+    "homepage": "https://www.psx.dev/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Comunidad técnica y repositorio de conocimiento para homebrew de PlayStation.",
+    "description_en": "Technical community and knowledge base for PlayStation homebrew.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "PSn00bSDK · releases",
+    "homepage": "https://github.com/Lameguy64/PSn00bSDK/releases",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Versiones del SDK libre de desarrollo para PlayStation original.",
+    "description_en": "Open-source original PlayStation development SDK releases.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "DuckStation · releases",
+    "homepage": "https://github.com/stenzek/duckstation/releases",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Versiones oficiales del emulador de PlayStation.",
+    "description_en": "Official PlayStation emulator releases.",
+    "feed": "https://github.com/stenzek/duckstation/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "MiSTer FPGA · actualizaciones",
+    "homepage": "https://github.com/MiSTer-devel/Main_MiSTer",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Actividad oficial del proyecto MiSTer; seleccionar novedades con impacto real. Revisión manual para evitar confundir commits con lanzamientos.",
+    "description_en": "Official MiSTer project activity; select meaningful updates. Manual review avoids confusing commits with releases.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "MiSTer FPGA · foro",
+    "homepage": "https://misterfpga.org/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Comunidad de núcleos FPGA, compatibilidad y nuevas placas.",
+    "description_en": "FPGA core, compatibility and new-board community.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "JOTEGO · código y cores",
+    "homepage": "https://github.com/jotego/jtcores",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Actividad de cores recreativos FPGA; distinguir cambios de código y lanzamientos. Revisión manual para evitar confundir commits con lanzamientos.",
+    "description_en": "FPGA arcade-core activity; distinguish code changes from releases. Manual review avoids confusing commits with releases.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Analogue · noticias",
+    "homepage": "https://www.analogue.co/announcements",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Anuncios oficiales de hardware FPGA y actualizaciones.",
+    "description_en": "Official FPGA hardware and update announcements.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Ultimate MiSTer · noticias",
+    "homepage": "https://ultimatemister.com/category/news/",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Noticias de cores y hardware FPGA; contrastar fuente primaria y distinguir contenido comercial.",
+    "description_en": "FPGA core and hardware news; verify primary sources and distinguish commercial content.",
+    "feed": "https://ultimatemister.com/category/news/feed/",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "ElevenLabs · blog",
+    "homepage": "https://elevenlabs.io/blog",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Novedades de herramientas de voz, sonido y música generativa; seleccionar relevancia creativa.",
+    "description_en": "Voice, sound and generative music tooling news; select creative relevance.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Stability AI · noticias",
+    "homepage": "https://stability.ai/news-updates",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Anuncios oficiales de modelos, incluidos herramientas de audio y gráficos.",
+    "description_en": "Official model announcements, including audio and graphics tooling.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Suno · documentación y novedades",
+    "homepage": "https://help.suno.com/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Anuncios oficiales sobre herramientas de música generativa.",
+    "description_en": "Official generative music tooling announcements.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Udio · blog",
+    "homepage": "https://www.udio.com/blog",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Novedades de herramientas musicales generativas; verificar autoría y condiciones de uso.",
+    "description_en": "Generative music tool updates; verify authorship and terms.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Furnace · releases",
+    "homepage": "https://github.com/tildearrow/furnace/releases",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Versiones del tracker de chiptune multiplataforma.",
+    "description_en": "Cross-platform chiptune tracker releases.",
+    "feed": "https://github.com/tildearrow/furnace/releases.atom",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Reddit · r/amiga",
+    "homepage": "https://www.reddit.com/r/amiga/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Proyectos y pruebas de la comunidad Amiga; revisar autor, fecha y fuente original.",
+    "description_en": "Amiga community projects and tests; verify author, date and primary source.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Reddit · r/zxspectrum",
+    "homepage": "https://www.reddit.com/r/zxspectrum/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Proyectos y novedades de ZX Spectrum; verificar hechos y fuentes.",
+    "description_en": "ZX Spectrum projects and news; verify facts and sources.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Reddit · r/retrogaming",
+    "homepage": "https://www.reddit.com/r/retrogaming/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Radar transversal de comunidad retro; seleccionar noticias originales verificables.",
+    "description_en": "Cross-platform community radar; select verifiable original news.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Reddit · r/dosgaming",
+    "homepage": "https://www.reddit.com/r/dosgaming/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Comunidad de juegos DOS; separar nostalgia de novedades.",
+    "description_en": "DOS gaming community; distinguish nostalgia from new developments.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Reddit · r/psx_homebrew",
+    "homepage": "https://www.reddit.com/r/psx_homebrew/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Proyectos homebrew de PlayStation; verificar fuente del desarrollador.",
+    "description_en": "PlayStation homebrew projects; verify developer source.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Reddit · r/MiSTerFPGA",
+    "homepage": "https://www.reddit.com/r/MiSTerFPGA/new/",
+    "lang": "en",
+    "mode": "manual",
+    "description_es": "Proyectos y pruebas FPGA; contrastar versiones y hardware real.",
+    "description_en": "FPGA projects and tests; verify releases and actual hardware.",
+    "source_kind": "community",
+    "priority": 1
+  },
+  {
+    "name": "Hugging Face · blog",
+    "homepage": "https://huggingface.co/blog",
+    "feed": "https://huggingface.co/blog/feed.xml",
+    "lang": "en",
+    "mode": "rss",
+    "description_es": "Modelos abiertos y herramientas de IA local; seleccionar avances útiles para los lectores.",
+    "description_en": "Open models and local AI tools; select useful developments for readers.",
+    "source_kind": "primary",
+    "priority": 0
+  },
+  {
+    "name": "Computer Emuzone",
+    "homepage": "https://computeremuzone.com/",
+    "lang": "es",
+    "mode": "manual",
+    "description_es": "Historia, desarrolladores y videojuegos españoles. Consulta pública editorial; acceso automatizado limitado.",
+    "description_en": "Spanish video game history and developers. Public editorial review; automated access is limited.",
+    "source_kind": "editorial",
+    "priority": 1
+  },
+  {
+    "name": "RetroAcción · noticias",
+    "homepage": "https://retroaccion.org/noticias",
+    "lang": "es",
+    "mode": "manual",
+    "description_es": "Fuente directa de eventos y preservación de la retroinformática española. Consulta editorial; acceso automatizado limitado.",
+    "description_en": "Primary source for Spanish retrocomputing events and preservation. Editorial review; automated access is limited.",
+    "source_kind": "primary",
+    "priority": 0
   }
 ]
