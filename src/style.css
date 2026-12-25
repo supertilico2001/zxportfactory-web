@@ -559,7 +559,7 @@ h1,h2,h3{font-weight:700;line-height:1.22;letter-spacing:-.025em}
 .masthead>.wrap{min-height:130px;padding-block:12px;gap:24px}
 .brand{display:block;width:min(470px,100%);flex:0 1 470px;min-width:0}
 .brand-lockup{display:block;position:relative;overflow:hidden;aspect-ratio:1000/270;background:#101116;width:100%}
-.brand-lockup img{position:absolute;width:120%;max-width:none;height:auto;left:-12%;top:-67%;display:block}
+.brand-lockup img{position:absolute;width:110%;max-width:none;height:auto;left:-5%;top:50%;transform:translateY(-50%);display:block}
 .mast-actions{flex:none}
 .nav,.nav.js-ready.menu-expanded .nav-links{background:#191d25;border-color:var(--line)}
 .nav a.active,.nav a:hover{color:var(--cyan)}
