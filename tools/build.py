@@ -160,12 +160,16 @@ def page(lang,r,title,desc,body,story=None):
     # Public Google Search Console URL-prefix ownership tag. Keep on the root homepage.
     verification='<meta name="google-site-verification" content="O1ypfQi3pZvRfkGQRT2_fcWFxoH1zM2W9P3YWhlCb0k" />' if lang=="es" and not r else ""
     home_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"home.css")}">' if not r else ''
+    editorial_style = (
+        f'<link rel="stylesheet" href="{versioned_asset(fd,"editorial.css")}">'
+        if not r or r.startswith('page/') or story else ''
+    )
     archive_assets = ''
     if r == 'news/' or r.startswith('news/page/'):
         archive_assets = (f'<link rel="stylesheet" href="{versioned_asset(fd, "archive-filters.css")}">'
                           f'<script src="{versioned_asset(fd, "archive-filters.js")}" defer></script>')
     ad_style=f'<link rel="stylesheet" href="{versioned_asset(fd,"retelia.css")}">' if not r or story else ''
-    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}{ad_style}<script src="{versioned_asset(fd,"app.js")}" defer></script>{archive_assets}</head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
+    doc=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8">{verification}<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101116"><title>{esc(full_title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{alternate}" href="{BASE+route(alternate,r)}"><link rel="alternate" hreflang="{lang}" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{BASE+route("es",r)}"><link rel="alternate" type="application/rss+xml" href="{lr(lang,fd,"feed.xml")}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Caviar Series"><meta property="og:title" content="{esc(full_title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{esc(share_image)}"><meta property="og:image:alt" content="{esc(share_alt)}"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(full_title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(share_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}"><script type="application/ld+json">{schema}</script><link rel="icon" href="{versioned_asset(fd,"caviarseries-icon.svg")}"><link rel="preload" href="{link(fd,"assets/fonts/zx-spectrum-unicode.woff")}" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{versioned_asset(fd,"style.css")}">{home_style}{ad_style}{editorial_style}<script src="{versioned_asset(fd,"app.js")}" defer></script>{archive_assets}</head><body>{header(lang,r,fd)}<main id="main" class="wrap">{body}</main>{footer(lang,fd)}</body></html>'''
     write(path,doc)
 def image_src(im,fd):
     return link(fd,im['local']) if im.get('local') else im['url']
@@ -477,7 +481,7 @@ for lang in ('es','en'):
             ET.SubElement(i,f'{{{dc}}}date').text=value.isoformat()
     write(route(lang,'feed.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss,encoding='unicode'))
 (OUT/'assets').mkdir(parents=True,exist_ok=True)
-for f in ('style.css','app.js','home.css','retelia.css','archive-filters.css','archive-filters.js'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
+for f in ('style.css','app.js','home.css','editorial.css','retelia.css','archive-filters.css','archive-filters.js'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
 write('.nojekyll','')
 pages=sorted(OUT.rglob('index.html'))
 SITEMAP_NS='http://www.sitemaps.org/schemas/sitemap/0.9'

@@ -28,3 +28,37 @@
 @media(max-width:580px){.cover-section{margin-top:18px}.cover-heading h1{font-size:25px}.cover-heading>a{font-size:13px}.cover-mosaic{gap:12px}.cover-mosaic .card-body{padding:16px}.cover-mosaic .card h2{font-size:27px}.cover-secondary{grid-template-columns:1fr;gap:12px}.cover-secondary .card{display:grid;grid-template-columns:112px minmax(0,1fr)}.cover-secondary .card-art{height:100%;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--accent)}.cover-secondary .card-body{padding:12px}.cover-secondary .card h2{font-size:18px}.cover-secondary .card p{font-size:14px}.section{margin-top:30px}}
 
 #latest{scroll-margin-top:76px}
+
+/* A compact directory keeps the full platform list readable on the cover. */
+.platform-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 8px;
+}
+
+.platform-grid .platform {
+  display: flex;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.platform-grid .platform svg { display: none; }
+
+.platform-grid .platform span {
+  font-size: 14px;
+  line-height: 1.25;
+  overflow-wrap: normal;
+}
+
+.platform-grid .platform:hover {
+  background: var(--panel);
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+@media (max-width: 930px) {
+  .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
