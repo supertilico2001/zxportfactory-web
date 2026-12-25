@@ -1437,5 +1437,83 @@
     "priority": 1,
     "description_es": "Noticias japonesas de consolas retro, recreativas, reediciones y periféricos; filtrar ofertas comerciales.",
     "description_en": "Japanese retro console, arcade, reissue and peripheral news; filter commercial offers."
+  },
+  {
+    "name": "Saberman RetroNews",
+    "homepage": "https://www.youtube.com/@saberman",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCln0gnoHmFVq6REE54IOm4Q",
+    "lang": "en",
+    "mode": "rss",
+    "source_kind": "editorial",
+    "priority": 2,
+    "description_es": "Novedades homebrew y juegos para microordenadores de 8 y 16 bits (canal de vídeo).",
+    "description_en": "Homebrew releases and games for 8- and 16-bit micros (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
+  },
+  {
+    "name": "TuberViejuner",
+    "homepage": "https://www.youtube.com/@TuberViejuner",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWcp1Mwm7_bJ-mVoZb8TdkQ",
+    "lang": "es",
+    "mode": "rss",
+    "source_kind": "editorial",
+    "priority": 2,
+    "description_es": "Retroinformática, hardware antiguo, emulación y consolas portátiles (canal de vídeo).",
+    "description_en": "Retro computing, vintage hardware, emulation and handhelds (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
+  },
+  {
+    "name": "El Spectrumero Javi Ortiz",
+    "homepage": "https://www.youtube.com/@ElSpectrumeroJaviOrtiz",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSaVwN8v8iRnys6aZqEVQqA",
+    "lang": "es",
+    "mode": "rss",
+    "source_kind": "editorial",
+    "priority": 2,
+    "description_es": "ZX Spectrum, homebrew y entrevistas con creadores (canal de vídeo).",
+    "description_en": "ZX Spectrum, homebrew and creator interviews (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
+  },
+  {
+    "name": "Retro Entre Amigos",
+    "homepage": "https://www.youtube.com/@RetroEntreAmigos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVOKzcwKXWZW3P4GvY4H4_g",
+    "lang": "es",
+    "mode": "rss",
+    "source_kind": "community",
+    "priority": 2,
+    "description_es": "Comunidad, pódcast, historia y eventos retro (canal de vídeo).",
+    "description_en": "Community, podcast, retro history and events (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
+  },
+  {
+    "name": "SpineCard",
+    "homepage": "https://www.youtube.com/@SpineCard",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8679JjreNLfSCgA-2Fb4kA",
+    "lang": "es",
+    "mode": "rss",
+    "source_kind": "editorial",
+    "priority": 2,
+    "description_es": "Coleccionismo, consolas clásicas y ferias (canal de vídeo).",
+    "description_en": "Collecting, classic consoles and trade fairs (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
+  },
+  {
+    "name": "JARM",
+    "homepage": "https://www.youtube.com/@JARM",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb0XKayhXq2JdoAHC2nr28Q",
+    "lang": "es",
+    "mode": "rss",
+    "source_kind": "editorial",
+    "priority": 2,
+    "description_es": "Consolas clásicas, retrospectivas y juegos de Nintendo, Sega y PlayStation (canal de vídeo).",
+    "description_en": "Classic consoles, retrospectives and Nintendo, Sega and PlayStation games (video channel).",
+    "verified_at": "2026-12-25",
+    "feed_verified_at": "2026-12-25"
   }
 ]
