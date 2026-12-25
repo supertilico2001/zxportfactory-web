@@ -1797,5 +1797,149 @@
         "OpenClawNode, an optional background node"
       ]
     }
+  },
+  {
+    "slug": "toy-factory-panic-master-system",
+    "date": "2026-12-24",
+    "platform": "Sega Master System · Game Gear",
+    "category": "homebrew",
+    "image": "toy-factory-panic-master-system",
+    "source": "Toy Factory Panic! · Retroplaying BCN",
+    "url": "https://yupikaie.itch.io/toy-factory-panic",
+    "status": "published",
+    "ai_assisted": true,
+    "related_sources": [
+      {
+        "name": "Retroplaying BCN · Toy Factory Panic! (cómo se hizo)",
+        "url": "https://www.retroplayingbcn.es/2026/12/toy-factory-panic-master-system-game-gear.html"
+      },
+      {
+        "name": "devkitSMS · kit de desarrollo para Master System y Game Gear",
+        "url": "https://github.com/sverx/devkitSMS"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "Toy Factory Panic!: un plataformas navideño y gratis para Master System y Game Gear",
+      "seo_title": "Toy Factory Panic!, homebrew gratis para Master System",
+      "summary": "Retroplaying BCN publica gratis en itch.io «Toy Factory Panic!», un plataformas original para Master System y Game Gear con cinco mundos, veinte pantallas y cinco jefes, probado en consolas reales y declarado como asistido por IA.",
+      "subheadings": {
+        "2": "Cinco mundos y cinco jefes",
+        "5": "Probado en consolas reales"
+      },
+      "body": [
+        "Retroplaying BCN ha publicado gratis en itch.io «Toy Factory Panic!», un juego de plataformas original para Master System y Game Gear. Es Nochebuena y las máquinas de la fábrica de juguetes se han vuelto locas: Santa y su duende tienen que recuperar los regalos antes de que se acabe el tiempo. La descarga apareció en la tienda el 24 de diciembre de 2026 y ese mismo día se publicó el artículo que cuenta cómo se hizo.",
+        "La mecánica es la de los plataformas de pantalla fija. En cada pantalla hay que recoger todos los regalos y llegar a la puerta antes de que se agote el reloj; los enemigos se congelan a bolazos de nieve y encadenar regalos llena un medidor que activa el Espíritu Navideño, cinco segundos en los que nada hace daño.",
+        "El contenido son cinco mundos con veinte pantallas: el Taller, con cintas transportadoras y prensas; Dulces, con gominolas que hacen rebotar; Almacén, con suelos de hielo; Empaquetado, con bandejas móviles, y la Torre, con plataformas que aparecen y desaparecen. Cada mundo tiene su propia música y termina en un jefe —Mega Robot, King Ginger, Big Frost, Wrap Imp y Nutcracker— seguido de una fase de bonus con vidas extra.",
+        "En Master System puede jugar una persona o dos a la vez, con opción de 50 y 60 Hz, mientras que la versión de Game Gear está adaptada a la pantalla pequeña y permite elegir entre Santa y el duende. Hay modos normal y difícil, tres continuaciones y contraseñas de cinco letras. Se controla con la cruceta, un botón para saltar y otro para lanzar nieve.",
+        "El juego está hecho con devkitSMS y declarado como asistido por IA: su autor explica en la ficha que Claude intervino en el código, el pixel art y las animaciones, la música y los efectos, los textos y las pruebas automatizadas en emulador, y que él fijó los objetivos, aportó los materiales de partida, jugó en consolas reales y decidió los cambios.",
+        "El propio autor lo ha probado en una Master System y una Game Gear reales y en una Mega Drive con EverDrive, y lo ha completado de principio a fin en emuladores con partidas automáticas. La puntuación máxima no se guarda al apagar la consola. Es un juego hecho por aficionados, gratuito y sin relación con SEGA.",
+        "Los archivos .sms y .gg se descargan desde la página del juego en itch.io, y el artículo de Retroplaying BCN repasa el desarrollo con más detalle."
+      ],
+      "highlights": [
+        "un juego de plataformas original para Master System y Game Gear",
+        "cinco mundos con veinte pantallas",
+        "declarado como asistido por IA"
+      ]
+    },
+    "en": {
+      "title": "Toy Factory Panic!: a free Christmas platformer for Master System and Game Gear",
+      "seo_title": "Toy Factory Panic!, free homebrew for Master System",
+      "summary": "Retroplaying BCN has released «Toy Factory Panic!» for free on itch.io, an original platformer for Master System and Game Gear with five worlds, twenty stages and five bosses, tested on real consoles and declared AI-assisted.",
+      "subheadings": {
+        "2": "Five worlds and five bosses",
+        "5": "Tested on real consoles"
+      },
+      "body": [
+        "Retroplaying BCN has released «Toy Factory Panic!» for free on itch.io, an original platformer for Master System and Game Gear. It is Christmas Eve and the machines in the toy factory have gone crazy: Santa and his elf have to get the presents back before the clock runs out. The download appeared in the store on 24 December 2026 and the article telling how it was made was published the same day.",
+        "The gameplay is single-screen platforming. On each screen you must collect every present and reach the door before time expires; enemies are frozen with snowballs and chaining presents fills a meter that triggers the Christmas Spirit, five seconds during which nothing can hurt you.",
+        "The content is five worlds with twenty stages: the Workshop, with conveyor belts and presses; Sweets, with bouncing jelly beans; the Warehouse, with icy floors; Packing, with moving trays, and the Tower, with platforms that appear and vanish. Each world has its own music and ends in a boss — Mega Robot, King Ginger, Big Frost, Wrap Imp and Nutcracker — followed by a bonus round with extra lives.",
+        "On Master System one person can play or two at once, with 50 and 60 Hz options, while the Game Gear version is tailored to the small screen and lets you pick Santa or the elf. There are normal and hard modes, three continues and five-letter passwords. It is controlled with the D-pad, one button to jump and another to throw snow.",
+        "The game is built with devkitSMS and declared AI-assisted: its author explains on the store page that Claude took part in the code, the pixel art and animations, the music and sound effects, the texts and the automated emulator tests, and that he set the goals, provided the starting assets, played on real consoles and decided what to change.",
+        "The author himself has tested it on a real Master System and Game Gear and on a Mega Drive with an EverDrive, and has completed it from start to finish in emulators with automated play. The high score is not saved when the console is switched off. It is a fan-made game, free and not affiliated with SEGA.",
+        "The .sms and .gg files are downloaded from the game's itch.io page, and the Retroplaying BCN article goes through the development in more detail."
+      ],
+      "highlights": [
+        "an original platformer for Master System and Game Gear",
+        "five worlds with twenty stages",
+        "declared AI-assisted"
+      ]
+    }
+  },
+  {
+    "slug": "stunt-car-racer-mega-drive",
+    "date": "2026-12-24",
+    "platform": "Sega Mega Drive / Genesis",
+    "category": "ports",
+    "image": "stunt-car-racer-mega-drive",
+    "source": "Stunt Car Racer · ShinobiZ",
+    "url": "https://shinobiz72.itch.io/stuntcarracer",
+    "status": "published",
+    "ai_assisted": true,
+    "related_sources": [
+      {
+        "name": "PDRoms · Stunt Car Racer (Sega Genesis Game)",
+        "url": "https://pdroms.de/sega-genesis-megadrive/stunt-car-racer-sega-genesis-game"
+      },
+      {
+        "name": "Stunt Car Racer (Geoff Crammond, 1989) · referencia",
+        "url": "https://en.wikipedia.org/wiki/Stunt_Car_Racer"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "Stunt Car Racer llega a Mega Drive en PAL, pero tendrás que aportar tu propia copia del original",
+      "seo_title": "Stunt Car Racer para Mega Drive: adaptación PAL",
+      "summary": "ShinobiZ publica la versión 1.0 de su adaptación PAL de «Stunt Car Racer» para Mega Drive y Genesis, la conversión del clásico de Geoff Crammond de 1989 que se distribuye como receta de construcción: el juego original no viene incluido y hay que aportar una copia obtenida legalmente.",
+      "subheadings": {
+        "2": "Ocho circuitos y divisiones",
+        "4": "Cómo se construye la ROM"
+      },
+      "body": [
+        "ShinobiZ ha publicado la versión 1.0 de su adaptación PAL de «Stunt Car Racer» para Mega Drive y Genesis, la conversión del juego que Geoff Crammond firmó en 1989 para Amiga y que publicó MicroStyle. La entrega se distribuye como una receta de construcción: el paquete incluye el archivo .SRB y un programa que genera la imagen de cartucho a partir de los archivos del juego original, que no se incluyen.",
+        "La página del proyecto insiste en las condiciones: hay que aportar una copia obtenida legalmente del StuntCarRacer.ipf de Amiga (SPS 0222, MicroStyle 1989, 1.049.486 bytes y CRC32 61C754CB) y el resultado es para uso privado, sin compartirlo, subirlo ni redistribuirlo. El autor no suministra ROMs y pide que no se las pidan.",
+        "El juego mantiene las ocho pistas de la liga original: se empieza en la División 4 y se asciende por puntos, con dos por victoria y uno por la vuelta rápida, hasta que el título de División 1 abre la Super Liga. Las rampas sirven para salvar huecos y un aterrizaje brusco agrieta el coche.",
+        "La adaptación añade partidas guardadas con batería y 30 ranuras, un Salón de la Fama con los récords de cada circuito y un modo para dos a ocho pilotos que se turnan un mismo mando. Los controles usan la cruceta para girar, A para acelerar, B para frenar o dar marcha atrás y C para el turbo, con Start para pausar y para ver el trazado antes de correr.",
+        "El proceso de construcción pide Windows de 64 bits: se descarga el ZIP del juego y el ShinobiZ ROM Builder, se elige el .SRB, se selecciona el IPF propio y se genera el archivo .bin, que se lanza con un mando de tres botones y temporización PAL europea. La versión 1.0 estrena la liga completa, la temporada por turnos y las partidas guardadas, y revisa los menús de control y la parrilla del campeonato.",
+        "La ficha declara asistencia de IA en el código, con Codex, y recuerda que el juego original es de Geoff Crammond y MicroStyle. La entrada de PDRoms que dio a conocer el proyecto está fechada el 24 de diciembre de 2026.",
+        "El paquete se descarga desde la página del proyecto en itch.io, donde también están las instrucciones completas y el aviso legal."
+      ],
+      "highlights": [
+        "una receta de construcción",
+        "las ocho pistas de la liga original",
+        "asistencia de IA en el código"
+      ]
+    },
+    "en": {
+      "title": "Stunt Car Racer comes to Mega Drive in PAL, but you must supply your own copy of the original",
+      "seo_title": "Stunt Car Racer for Mega Drive: a PAL adaptation",
+      "summary": "ShinobiZ releases version 1.0 of his PAL adaptation of «Stunt Car Racer» for Mega Drive and Genesis, a conversion of Geoff Crammond's 1989 classic that ships as a build recipe: the original game is not included and you must supply a lawfully obtained copy.",
+      "subheadings": {
+        "2": "Eight circuits and divisions",
+        "4": "How the ROM is built"
+      },
+      "body": [
+        "ShinobiZ has released version 1.0 of his PAL adaptation of «Stunt Car Racer» for Mega Drive and Genesis, a conversion of the game Geoff Crammond wrote in 1989 for the Amiga and MicroStyle published. The release ships as a build recipe: the package contains the .SRB file and a program that generates the cartridge image from the files of the original game, which are not included.",
+        "The project page is blunt about the terms: you must supply a lawfully obtained copy of the Amiga StuntCarRacer.ipf (SPS 0222, MicroStyle 1989, 1,049,486 bytes, CRC32 61C754CB) and the result is for private use, not to be shared, uploaded or redistributed. The author does not supply ROMs and asks that he not be asked for them.",
+        "The game keeps the eight circuits of the original league: you start in Division 4 and climb on points, two for a win and one for the fastest lap, until the Division 1 title opens the Super League. Ramps get you over gaps and a rough landing cracks your car.",
+        "The adaptation adds battery-backed saves with 30 slots, a Hall of Fame for track records and a mode for two to eight drivers taking turns on one controller. The controls use the D-pad to steer, A to accelerate, B to brake or reverse and C for boost, with Start to pause and to preview the course before racing.",
+        "The build process requires 64-bit Windows: you download the game ZIP and the ShinobiZ ROM Builder, pick the .SRB, select your own IPF and generate the .bin file, which is launched with a three-button pad and European PAL timing. Version 1.0 debuts the full league, the turn-based season and the saved games, and revises the controls menu and the championship grid.",
+        "The store page declares AI assistance with Codex in the code, and notes that the original game is by Geoff Crammond and MicroStyle. The PDRoms entry that brought the project to light is dated 24 December 2026.",
+        "The package is downloaded from the project's itch.io page, which also holds the full instructions and the legal notice."
+      ],
+      "highlights": [
+        "a build recipe",
+        "the eight circuits of the original league",
+        "AI assistance with Codex"
+      ]
+    }
   }
 ]

@@ -523,5 +523,41 @@
     "sha256": "adf511d8e00e1d133b9ddc390b793a3a8e0a432da917b2800a5d5d56f28dcd95",
     "width": 1200,
     "height": 600
+  },
+  "toy-factory-panic-master-system": {
+    "subject_slug": "toy-factory-panic-master-system",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "related",
+    "page": "https://yupikaie.itch.io/toy-factory-panic",
+    "url": "https://img.itch.zone/aW1nLzM0NzU0NzczLmpwZw==/original/Py7HvN.jpg",
+    "credit": "Toy Factory Panic! · Retroplaying BCN · itch.io",
+    "alt_es": "Portada de «Toy Factory Panic!» con el título del juego, Santa y su duende en la fábrica de juguetes y el texto «Master System · Game Gear»",
+    "alt_en": "Cover art for «Toy Factory Panic!» showing the game title, Santa and his elf in the toy factory and the words «Master System · Game Gear»",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Imagen og:image declarada por la propia ficha del autor en itch.io (fuente primaria de la noticia). Revisada visualmente el 25/12/2026 con Gemini 3.5 Flash sobre el archivo original (908x720, sha256 018066af7519…): es la portada promocional del juego, con Santa, el duende, un cascanueces, un muñeco de nieve y juguetes, y el texto «TOY FACTORY PANIC!» y «MASTER SYSTEM · GAME GEAR». No es una captura de pantalla del juego ni de una consola, y así se describe en los textos alternativos. Se enlaza desde el origen y no se copia al repositorio.",
+    "sha256": "018066af7519b2e8c9a552d74da268415c4d34af67e7dd554fe6a4f5f5fcd162",
+    "width": 908,
+    "height": 720
+  },
+  "stunt-car-racer-mega-drive": {
+    "subject_slug": "stunt-car-racer-mega-drive",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "related",
+    "page": "https://shinobiz72.itch.io/stuntcarracer",
+    "url": "https://img.itch.zone/aW1nLzMyNzI5NjM2LnBuZw==/original/ZKJ4TQ.png",
+    "credit": "Stunt Car Racer · ShinobiZ · itch.io",
+    "alt_es": "Portada de la adaptación para Mega Drive de «Stunt Car Racer», con dos coches en una pista elevada de madera y el texto «Sega Mega Drive»",
+    "alt_en": "Cover art for the Mega Drive adaptation of «Stunt Car Racer», with two cars on a raised wooden track and the words «Sega Mega Drive»",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Imagen og:image declarada por la propia ficha del autor en itch.io (fuente primaria de la noticia). Revisada visualmente el 25/12/2026 con Gemini 3.5 Flash sobre el archivo original (630x500, sha256 124d46a73ddf…): es la ilustración de portada de la adaptación, con un bólido rojo y otro azul en una pista elevada y los textos «STUNT CAR RACER», «SEGA MEGA DRIVE» y «ShinobiZ». No es una captura de pantalla del juego en funcionamiento, y así se describe en los textos alternativos. Se enlaza desde el origen y no se copia al repositorio.",
+    "sha256": "124d46a73ddf80bd8c6937f84e71fc5f509e53a1b7b9a63860263beee9dbaadb",
+    "width": 630,
+    "height": 500
   }
 }
