@@ -49,7 +49,7 @@
         "a 64 kB ROM"
       ]
     },
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T09:22:06+01:00",
     "topics": [
       "ai-lab",
       "development"
@@ -115,7 +115,7 @@
         "alternating two-player play"
       ]
     },
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T09:22:06+01:00",
     "topics": []
   },
   {
@@ -177,7 +177,7 @@
         "one-million-token context window"
       ]
     },
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T09:22:06+01:00",
     "topics": [
       "ai-news",
       "development"
@@ -248,7 +248,7 @@
         "modifies internal storage"
       ]
     },
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T06:59:52+01:00",
     "featured": true,
     "topics": [
       "development",
@@ -258,7 +258,7 @@
   {
     "slug": "thea1200-lanzamiento-firmware",
     "date": "2026-12-19",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga",
     "category": "hardware",
     "image": "thea1200-lanzamiento-firmware",
@@ -340,7 +340,7 @@
   {
     "slug": "aircorgi-multiplataforma",
     "date": "2026-12-23",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga · Atari 8-bit · C64 · Amstrad CPC",
     "category": "homebrew",
     "image": "aircorgi-multiplataforma",
@@ -399,7 +399,7 @@
   {
     "slug": "christmas-defender-amiga",
     "date": "2026-12-23",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga",
     "category": "homebrew",
     "image": "christmas-defender-amiga",
@@ -460,7 +460,7 @@
   {
     "slug": "serena-os-amiga-beta",
     "date": "2026-12-23",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga",
     "category": "news",
     "image": "serena-os-amiga-beta",
@@ -519,7 +519,7 @@
   {
     "slug": "road-fighter-a500",
     "date": "2026-12-21",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga",
     "category": "ports",
     "image": "road-fighter-a500",
@@ -582,7 +582,7 @@
   {
     "slug": "project-genesis-spectrum-next",
     "date": "2026-12-21",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "ZX Spectrum Next",
     "category": "homebrew",
     "image": "project-genesis-spectrum-next",
@@ -636,7 +636,7 @@
   {
     "slug": "volt-fox-spectrum",
     "date": "2026-12-21",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "ZX Spectrum 48K/128K",
     "category": "homebrew",
     "image": "volt-fox-spectrum",
@@ -690,7 +690,7 @@
   {
     "slug": "dare-driller-spectrum",
     "date": "2026-12-21",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "ZX Spectrum",
     "category": "homebrew",
     "image": "dare-driller-spectrum",
@@ -744,7 +744,7 @@
   {
     "slug": "hyper-valley-master-system",
     "date": "2026-12-17",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Sega Master System",
     "category": "homebrew",
     "image": "hyper-valley-master-system",
@@ -803,7 +803,7 @@
   {
     "slug": "marble-madness-2-amiga-alpha",
     "date": "2026-12-15",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T05:27:32+01:00",
     "platform": "Commodore Amiga",
     "category": "ports",
     "image": "marble-madness-2-amiga-alpha",
@@ -915,7 +915,8 @@
     "topics": [
       "ai-lab",
       "development"
-    ]
+    ],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "sonic-r-playstation",
@@ -973,7 +974,8 @@
     "topics": [
       "ai-lab",
       "development"
-    ]
+    ],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "fluxdrive-amiga",
@@ -1033,7 +1035,8 @@
       }
     ],
     "modified_at": "2026-12-24",
-    "topics": []
+    "topics": [],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "space-pizza-next",
@@ -1087,7 +1090,8 @@
     "modified_at": "2026-12-24",
     "topics": [
       "development"
-    ]
+    ],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "radical-radial-arcade",
@@ -1144,7 +1148,8 @@
       }
     ],
     "modified_at": "2026-12-24",
-    "topics": []
+    "topics": [],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "guardirock-spectrum",
@@ -1200,12 +1205,13 @@
     "topics": [
       "ai-lab",
       "development"
-    ]
+    ],
+    "published_at": "2026-12-23T11:34:41+01:00"
   },
   {
     "slug": "lakers-vs-celtics-amiga",
     "date": "2026-12-22",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-24T13:47:58+01:00",
     "platform": "Commodore Amiga",
     "category": "ports",
     "image": "lakers-vs-celtics-amiga",
@@ -1291,7 +1297,7 @@
       "ai-lab",
       "development"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T10:33:48+01:00",
     "es": {
       "title": "PURRDITION: un roguelike por turnos con versión propia en siete máquinas",
       "seo_title": "PURRDITION, roguelike para Spectrum, Amiga y C64",
@@ -1358,7 +1364,7 @@
     "topics": [
       "ai-lab"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T10:33:48+01:00",
     "es": {
       "title": "Dust Rally lleva el rally de montaña en 3D al Commodore 64",
       "seo_title": "Dust Rally, rally 3D para Commodore 64",
@@ -1424,7 +1430,7 @@
     "topics": [
       "development"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T10:33:48+01:00",
     "es": {
       "title": "El firmware alternativo del OSSC mejora el vídeo compuesto y S-Video",
       "seo_title": "OSSC: firmware con vídeo compuesto y S-Video",
@@ -1473,7 +1479,7 @@
   {
     "slug": "dalek-attack-archivo-desarrollo",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T11:27:06+01:00",
     "platform": "ZX Spectrum · Commodore Amiga · Atari ST · PC DOS · Commodore 64",
     "category": "preservation",
     "image": "dalek-attack-archivo-desarrollo",
@@ -1538,7 +1544,7 @@
   {
     "slug": "ollama-0-40-26",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T11:27:06+01:00",
     "platform": "Inteligencia artificial / AI",
     "category": "ai-news",
     "image": "ollama-0-40-26",
@@ -1613,7 +1619,7 @@
       "development",
       "preservation"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T11:38:21+01:00",
     "es": {
       "title": "mTCP permite montar imágenes ISO por red en un PC con DOS",
       "seo_title": "mTCP y NetDrive: montar ISO por red en DOS",
@@ -1681,7 +1687,7 @@
     "topics": [
       "emulation"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T11:38:21+01:00",
     "es": {
       "title": "Super ZSNES 0.400 añade emulación del chip SPC7110 y un modo de 120 Hz",
       "seo_title": "Super ZSNES 0.400: SPC7110 y modo de 120 Hz",
@@ -1750,7 +1756,7 @@
       "ai-news",
       "development"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T11:38:21+01:00",
     "es": {
       "title": "AmiCrab 0.9.25: el asistente de IA OpenClaw llega al Workbench del Amiga",
       "seo_title": "AmiCrab 0.9.25: OpenClaw en el Amiga",
@@ -1822,7 +1828,7 @@
       "ai-lab",
       "development"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T12:04:27+01:00",
     "es": {
       "title": "Toy Factory Panic!: un plataformas navideño y gratis para Master System y Game Gear",
       "seo_title": "Toy Factory Panic!, homebrew gratis para Master System",
@@ -1894,7 +1900,7 @@
       "ai-lab",
       "development"
     ],
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T12:04:27+01:00",
     "es": {
       "title": "Stunt Car Racer llega a Mega Drive en PAL, pero tendrás que aportar tu propia copia del original",
       "seo_title": "Stunt Car Racer para Mega Drive: adaptación PAL",
@@ -1945,7 +1951,7 @@
   {
     "slug": "monkey-island-c64-casi-listo",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T12:17:09+01:00",
     "platform": "Commodore 64",
     "category": "ports",
     "image": "monkey-island-c64-casi-listo",
@@ -2029,7 +2035,7 @@
   {
     "slug": "yu-no-saturn-parche-ingles",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T12:17:09+01:00",
     "platform": "Sega Saturn",
     "category": "preservation",
     "image": "yu-no-saturn-parche-ingles",
@@ -2101,7 +2107,7 @@
   {
     "slug": "xilotron-beta-0-5",
     "date": "2026-12-25",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:08:28+01:00",
     "platform": "Windows · Android · Meta Quest 3 / 3S",
     "category": "news",
     "image": "xilotron-beta-0-5",
@@ -2155,7 +2161,7 @@
   {
     "slug": "rbsc-tres-cartuchos-msx",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:13:37+01:00",
     "platform": "MSX",
     "category": "hardware",
     "image": "rbsc-tres-cartuchos-msx",
@@ -2226,7 +2232,7 @@
   {
     "slug": "hermes-agent-1-1-0",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:13:37+01:00",
     "platform": "Inteligencia artificial / AI",
     "category": "ai-news",
     "image": "hermes-agent-1-1-0",
@@ -2289,7 +2295,7 @@
   {
     "slug": "resident-evil-amiga-1200",
     "date": "2026-12-25",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:36:32+01:00",
     "platform": "Commodore Amiga 1200 AGA",
     "category": "ports",
     "image": "resident-evil-amiga-1200",
@@ -2346,7 +2352,7 @@
   {
     "slug": "akuji-the-demon-amiga",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:55:18+01:00",
     "platform": "Commodore Amiga 500 · Sega Mega Drive",
     "category": "ports",
     "image": "akuji-the-demon-amiga",
@@ -2402,7 +2408,7 @@
   {
     "slug": "samera-city-of-thinis",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:55:18+01:00",
     "platform": "ZX Spectrum 128K",
     "category": "homebrew",
     "image": "samera-city-of-thinis",
@@ -2459,7 +2465,7 @@
   {
     "slug": "dungeon-myths-stonehaven",
     "date": "2026-12-25",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:55:18+01:00",
     "platform": "Commodore Amiga (ECS/AGA)",
     "category": "games",
     "image": "dungeon-myths-stonehaven",
@@ -2525,7 +2531,7 @@
   {
     "slug": "hermes-agent-1-1-1",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T14:55:18+01:00",
     "platform": "Inteligencia artificial / AI",
     "category": "ai-news",
     "image": "hermes-agent-1-1-1",
@@ -2581,7 +2587,7 @@
   {
     "slug": "ghouls-n-ghosts-amiga-mvg",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "Commodore Amiga (ECS · AGA · CD32)",
     "category": "ports",
     "image": "ghouls-n-ghosts-amiga-mvg",
@@ -2645,7 +2651,7 @@
   {
     "slug": "toki-c64-remastered",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "Commodore 64",
     "category": "ports",
     "image": "toki-c64-remastered",
@@ -2709,7 +2715,7 @@
   {
     "slug": "msxdev26-fight-hard",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "MSX1",
     "category": "homebrew",
     "image": "msxdev26-fight-hard",
@@ -2765,7 +2771,7 @@
   {
     "slug": "lotus-neo-atari-8bit",
     "date": "2026-12-23",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "Atari 8-bit (XL/XE)",
     "category": "ports",
     "image": "lotus-neo-atari-8bit",
@@ -2829,7 +2835,7 @@
   {
     "slug": "karen-on-board-gx4000",
     "date": "2026-12-25",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "Amstrad GX4000 / CPC Plus",
     "category": "homebrew",
     "image": "karen-on-board-gx4000",
@@ -2891,7 +2897,7 @@
   {
     "slug": "vice-3-11",
     "date": "2026-12-24",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-25T17:12:07+01:00",
     "platform": "Commodore 8 bits (C64 · C128 · VIC-20 · PET · Plus/4)",
     "category": "emulation",
     "image": "vice-3-11",
