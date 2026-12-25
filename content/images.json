@@ -304,5 +304,26 @@
     "sha256": "9e35e7253f9797d513cbdacb2119bfd320eb4138ec9aa008155183feafb88e04",
     "width": 1408,
     "height": 1117
+  },
+  "trapdoor-linux-thea1200": {
+    "subject_slug": "trapdoor-linux-thea1200",
+    "kind": "licensed_photo",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://github.com/TrapdoorWorks/trapdoor-linux/blob/main/docs/menu.png",
+    "url": "https://raw.githubusercontent.com/TrapdoorWorks/trapdoor-linux/main/docs/menu.png",
+    "local": "assets/news/trapdoor-linux-thea1200.png",
+    "credit": "TrapdoorWorks · installer menu",
+    "alt_es": "Menú real del instalador Trapdoor Linux 1.0.0 con ilustración del Amiga y monitor creada por TrapdoorWorks",
+    "alt_en": "Actual Trapdoor Linux 1.0.0 installer menu with Amiga and monitor artwork by TrapdoorWorks",
+    "rights_basis": "MIT licence for original project files, author confirms own drawings; third-party marks remain with owners; copyright and licence notice included alongside image",
+    "license": "MIT · TrapdoorWorks",
+    "license_url": "https://github.com/TrapdoorWorks/trapdoor-linux/blob/main/LICENSE",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Official README identifies this exact image as the installer menu as it appears on the machine screen; visually reviewed. It is not a photograph of the hardware.",
+    "sha256": "c2ba8bd8c536b142bd249d18648d51d2f8386782fce27f4b5c48806abf2a4904",
+    "width": 960,
+    "height": 540
   }
 }
