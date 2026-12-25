@@ -2961,5 +2961,388 @@
         "On the Commodore 64, the release adds emulation of the Digicom/Baycom packet radio modem, support for the Magic Desk Plus cartridge and fixes for MAX Machine memory mapping quirks. The project has also moved its source repository to SourceForge and is asking for Windows and macOS developers to help keep fixing controller-related issues."
       ]
     }
+  },
+  {
+    "slug": "vimms-lair-descargas-malware",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "Preservación de ROM · Windows",
+    "category": "preservation",
+    "image": "vimms-lair-descargas-malware",
+    "source": "Vimm's Lair · aviso del sitio",
+    "url": "https://vimm.net/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Censys (investigación)",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+      },
+      {
+        "name": "Vimm's Lair (aviso del 24 de diciembre)",
+        "url": "https://vimm.net/"
+      }
+    ],
+    "topics": [
+      "preservation",
+      "ai-news"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Un ataque dirigido con agentes de IA cambia las descargas de Vimm's Lair por malware",
+      "seo_title": "Vimm's Lair: descargas cambiadas por malware",
+      "summary": "El sitio de preservación Vimm's Lair cerró tras un ataque que sirvió un instalador malicioso en lugar de sus descargas, y la investigación de Censys atribuye la campaña a un agente de pruebas de penetración dirigido con instrucciones en ruso que también tocó otros cuatro sitios de descargas.",
+      "highlights": [
+        "el 21 de diciembre sufrió un ataque informático con inteligencia artificial generativa",
+        "recomienda cambiar la contraseña a cualquiera que tenga cuenta en sus foros",
+        "añadió un script a las 129.444 páginas de juegos"
+      ],
+      "subheadings": {
+        "2": "Contraseñas y alcance",
+        "3": "Cómo se dirigió el ataque"
+      },
+      "body": [
+        "Vimm's Lair, la web que desde 1997 conserva copias de juegos de consola y manuales escaneados, publicó en su portada que el 21 de diciembre sufrió un ataque informático con inteligencia artificial generativa: el intruso instaló un virus en el servidor y redirigió todas las descargas de Emulation Lair y The Vault para que sirvieran ese archivo. El primer intento se contuvo, pero los ataques siguientes obligaron a cerrar el sitio mientras se aseguraba la máquina.",
+        "El aviso del propio sitio concreta qué llegó a los usuarios: si alguien descargó un fichero llamado «Installer-setup.exe» o «setup-instaler.exe», se trata del virus Mops Stealer y ejecutarlo instala software espía. El archivo solo podía obtenerse descargando una ROM o un emulador, de modo que navegar por el catálogo era seguro. La Vault ya está limpia y sus ficheros vuelven a estar en línea, mientras las subidas siguen paradas.",
+        "La parte incómoda es la base de datos. Según el mismo comunicado, el atacante consiguió acceso a ella y pudo leer las contraseñas guardadas con hash, que pueden llegar a descifrarse, así que recomienda cambiar la contraseña a cualquiera que tenga cuenta en sus foros. El aviso añade que al menos otros seis sitios han sufrido ataques parecidos.",
+        "La investigación de Censys, publicada el 22 de diciembre, pone nombre al método. Un operador que escribe en ruso utilizó el Agentic Offensive Framework y lo condujo a través de PentestCode, un agente abierto de pruebas de penetración, con instrucciones tan cortas como «esperando los resultados de Vimm, lo principal es atrincherarse ahí en silencio para que sea más fácil después».",
+        "Los ficheros de trabajo del propio operador, dejados a la vista en un servidor de Estocolmo, registran la sustitución de descargas en cinco sitios —Vimm's Lair, MyRealGames, Ziperto, Windows10Download y ETS2World— y la copia de datos de cuentas de MemuPlay y de una aplicación de empleo de SoftDeluxe. En Vimm's Lair añadió un script a las 129.444 páginas de juegos, creó un administrador de base de datos, tomó dos cuentas dormidas y dejó disparadores que restauran sus cambios cuando se borran. El cargador, que añade exclusiones al Defender de Windows antes de instalar un bot con cuatro servidores de control, había llegado a VirusTotal 525 veces desde 453 fuentes el 22 de diciembre."
+      ]
+    },
+    "en": {
+      "title": "An AI-agent-driven attack swaps Vimm's Lair downloads for malware",
+      "seo_title": "Vimm's Lair: downloads swapped for malware",
+      "summary": "The preservation site Vimm's Lair shut down after an attack that served a malicious installer instead of its downloads, and Censys research links the campaign to a penetration-testing agent driven by Russian-language instructions that also hit four other download sites.",
+      "highlights": [
+        "it suffered a cyberattack carried out with generative artificial intelligence",
+        "it recommends that anyone with an account on its forums change the password",
+        "added a script to all 129,444 game pages"
+      ],
+      "subheadings": {
+        "2": "Passwords and reach",
+        "3": "How the attack was driven"
+      },
+      "body": [
+        "Vimm's Lair, the site that has preserved console game copies and scanned manuals since 1997, said on its front page that on 21 December it suffered a cyberattack carried out with generative artificial intelligence: the intruder planted a virus on the server and redirected every download from the Emulation Lair and The Vault so that they served that file. The first attempt was contained, but the following attacks forced the site to close while the machine was secured.",
+        "The site's own notice spells out what reached users: anyone who downloaded a file called «Installer-setup.exe» or «setup-instaler.exe» got the Mops Stealer virus, and running it installs spyware. The file could only be obtained by downloading a ROM or an emulator, so browsing the catalogue was safe. The Vault has already been cleaned and its files are back online, while uploads remain offline.",
+        "The database is the uncomfortable part. According to the same statement, the attacker gained access to it and could read the passwords stored as hashes, which can eventually be cracked, so it recommends that anyone with an account on its forums change the password. The notice adds that at least six other sites have suffered similar attacks.",
+        "Censys research, published on 22 December, names the method. A Russian-speaking operator used the Agentic Offensive Framework and drove it through PentestCode, an open penetration-testing agent, with instructions as short as «waiting for the Vimm results, the main thing is to entrench there quietly so it is easier later».",
+        "The operator's own working files, left in the open on a server in Stockholm, record replaced downloads on five sites — Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World — plus account data copied from MemuPlay and from a SoftDeluxe job application. On Vimm's Lair he added a script to all 129,444 game pages, created a database administrator, took over two dormant accounts and left triggers that restore his changes when they are deleted. The loader, which adds Windows Defender exclusions before installing a bot with four control servers, had reached VirusTotal 525 times from 453 sources by 22 December."
+      ]
+    }
+  },
+  {
+    "slug": "metro-wars-master-system",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "Sega Master System · MSX2",
+    "category": "homebrew",
+    "image": "metro-wars-master-system",
+    "source": "Oscar Toledo G. (nanochess)",
+    "url": "https://nanochess.org/metro_wars.html",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "SMS Power (hilo de presentación)",
+        "url": "https://www.smspower.org/forums/21340-NewGameMetroWarsForSegaMasterSystem"
+      },
+      {
+        "name": "Tienda del autor",
+        "url": "https://nanochess.org/store.html"
+      }
+    ],
+    "topics": [
+      "downloads",
+      "development"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Metro Wars lleva los alienígenas al metro de Ciudad de México en Sega Master System",
+      "seo_title": "Metro Wars, run and gun para Master System",
+      "summary": "Óscar Toledo G. publica Metro Wars para Sega Master System, un run and gun ambientado en el metro de Ciudad de México que nació como juego de MSX2, se presentó en la Retrogamefest 5 y agotó sus diez copias físicas.",
+      "highlights": [
+        "las diez copias físicas que llevó se agotaron",
+        "el héroe dispara en ocho direcciones desde un microbús",
+        "la ilustración de la caja y el manual, hecha con Davinci.ai"
+      ],
+      "subheadings": {
+        "1": "Del MSX2 al Master System",
+        "2": "Transparencia y créditos"
+      },
+      "body": [
+        "Óscar Toledo G., conocido en la escena como nanochess, ha publicado Metro Wars para Sega Master System. El juego se presentó el fin de semana en la Retrogamefest 5 de Ciudad de México y, según su autor, las diez copias físicas que llevó se agotaron; está preparando más, atiende pedidos por correo y vende la versión digital en su tienda por 9,90 dólares.",
+        "Metro Wars es un run and gun con el metro de la capital mexicana como escenario: el héroe dispara en ocho direcciones desde un microbús mientras los alienígenas ocupan andenes y túneles. Nació en febrero como proyecto para MSX2 y se presentó al concurso MSXdev'25, donde figuró como entrada número 36, con parallax de varias capas, sprites de tres colores y una paleta elegida entre 512 tonos.",
+        "El juego está escrito con CVBasic, el compilador del propio autor, cuya versión 0.9.3 añade soporte de Sega Game Gear y mejoras para Master System. En el hilo de presentación de SMS Power, Toledo detalla la política de transparencia del foro: no se usó IA para el código, los fondos, la pantalla de título y los gráficos del metro son suyos, los sprites del jugador, enemigos, explosiones y jefes proceden de material comprado en itch.io y adaptado, y la música la compuso su hermano.",
+        "La excepción es la ilustración de la caja y el manual, hecha con Davinci.ai y retocada después para eliminar alucinaciones —cables sobre el metro, la torre más alta flotando, caras fantasma en el microbús y letras falsas—; el autor cifra el trabajo en unas cinco horas la primera noche y tres más al día siguiente, y el crédito aparece en la contraportada.",
+        "La versión de Master System se puede comprar en formato digital por 9,90 dólares en la tienda del autor, y la edición física incluye caja, manual y cartucho. El mismo compilador sirvió antes para llevar el juego a MSX2, y su autor mantiene un libro dedicado a programar para la consola de Sega con CVBasic."
+      ]
+    },
+    "en": {
+      "title": "Metro Wars takes the aliens down to the Mexico City subway on the Sega Master System",
+      "seo_title": "Metro Wars, a Master System run and gun",
+      "summary": "Óscar Toledo G. releases Metro Wars for the Sega Master System, a run and gun set in the Mexico City subway that began life as an MSX2 game, was shown at Retrogamefest 5 and sold out its ten physical copies.",
+      "highlights": [
+        "the ten physical copies he brought sold out",
+        "the hero fires in eight directions from a minibus",
+        "the box and manual illustration, made with Davinci.ai"
+      ],
+      "subheadings": {
+        "1": "From MSX2 to Master System",
+        "2": "Transparency and credits"
+      },
+      "body": [
+        "Óscar Toledo G., known in the scene as nanochess, has released Metro Wars for the Sega Master System. The game was shown last weekend at Retrogamefest 5 in Mexico City and, according to its author, the ten physical copies he brought sold out; he is preparing more, takes orders by e-mail and sells the digital version in his store for 9.90 dollars.",
+        "Metro Wars is a run and gun set in the Mexican capital's subway: the hero fires in eight directions from a minibus while aliens take over platforms and tunnels. It started in February as an MSX2 project and was entered in the MSXdev'25 contest, where it ran as entry number 36, with multi-layer parallax, three-colour sprites and a palette picked from 512 shades.",
+        "The game is written with CVBasic, the author's own compiler, whose 0.9.3 version adds Sega Game Gear support and Master System improvements. In the SMS Power presentation thread, Toledo explains the forum's transparency policy: no AI was used for the code, the backgrounds, the title screen and the subway graphics are his own, the player, enemy, explosion and boss sprites come from material bought on itch.io and adapted, and the music was composed by his brother.",
+        "The exception is the box and manual illustration, made with Davinci.ai and retouched afterwards to remove hallucinations — cables over the subway, the tallest tower floating, ghost faces on the minibus and fake lettering; the author puts the work at about five hours the first night and three more the next day, and the credit appears on the back cover.",
+        "The Master System version can be bought as a digital download for 9.90 dollars in the author's store, and the physical edition includes box, manual and cartridge. The same compiler was used earlier to bring the game to MSX2, and its author keeps a book about programming for Sega's console with CVBasic."
+      ]
+    }
+  },
+  {
+    "slug": "panic-potholer-zx-spectrum",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "ZX Spectrum · ZX Spectrum Next",
+    "category": "homebrew",
+    "image": "panic-potholer-zx-spectrum",
+    "source": "Tomaz Stih (itch.io)",
+    "url": "https://tomazstih.itch.io/panic-potholer",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "downloads",
+      "ai-lab"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Panic Potholer baja a Tomaz Stih a veinte cavernas del ZX Spectrum",
+      "seo_title": "Panic Potholer, nuevo plataformas de Spectrum",
+      "summary": "Tomaz Stih publica Panic Potholer, un plataformas para ZX Spectrum y Spectrum Next con veinte cavernas, homenaje declarado a Manic Miner, demo gratuita y la etiqueta de asistencia de IA en su ficha de itch.io.",
+      "highlights": [
+        "Cuesta 1,99 dólares o más",
+        "una firma extraña: Miner Willy",
+        "veinte cavernas con nadie que lo ayude"
+      ],
+      "subheadings": {
+        "1": "La historia",
+        "3": "Precio, demo y aviso de IA"
+      },
+      "body": [
+        "Tomaz Stih ha puesto a la venta Panic Potholer, un plataformas para ZX Spectrum y ZX Spectrum Next, en su página de itch.io. Cuesta 1,99 dólares o más, se descarga como un archivo comprimido de 52 kilobytes y hay una demostración gratuita de 42 kilobytes para probarlo antes de pagar.",
+        "La historia arranca en una casita blanca del campo donde Billy, el protagonista, encuentra un plano antiguo con un agujero que nadie le había mencionado y una firma extraña: Miner Willy, el personaje de Manic Miner. Billy se pone el casco amarillo y baja: el primer tramo es fácil, pero la roca mojada lo lanza a un río subterráneo que lo deja en una caverna profunda.",
+        "Desde ahí hay que subir por veinte cavernas con nadie que lo ayude, entre pingüinos, flamencos y una sala patrullada por inodoros. La ficha del juego lo etiqueta como plataformas y lo relaciona con Manic Miner, y la pantalla de presentación mantiene la estética de dos colores por celda del Spectrum clásico.",
+        "La ficha de itch.io lleva la etiqueta AI Assisted, que declara asistencia de inteligencia artificial en el desarrollo del juego. El lanzamiento llegó el 25 de diciembre, se puede jugar en ZX Spectrum y en ZX Spectrum Next, y la compra incluye el archivo completo mientras la demostración gratuita permite conocer el control antes de decidirse."
+      ]
+    },
+    "en": {
+      "title": "Panic Potholer drops Tomaz Stih into twenty ZX Spectrum caverns",
+      "seo_title": "Panic Potholer, a new Spectrum platformer",
+      "summary": "Tomaz Stih releases Panic Potholer, a platformer for the ZX Spectrum and Spectrum Next with twenty caverns, a declared nod to Manic Miner, a free demo and an AI-assisted label on its itch.io page.",
+      "highlights": [
+        "It costs 1.99 dollars or more",
+        "a strange signature: Miner Willy",
+        "twenty caverns with nobody to help him"
+      ],
+      "subheadings": {
+        "1": "The story",
+        "3": "Price, demo and AI label"
+      },
+      "body": [
+        "Tomaz Stih has put Panic Potholer, a platformer for the ZX Spectrum and the ZX Spectrum Next, on sale on his itch.io page. It costs 1.99 dollars or more, downloads as a 52-kilobyte compressed file, and a free 42-kilobyte demo is there to try it before paying.",
+        "The story begins in a little white cottage in the countryside, where Billy, the main character, finds an old map with a hole nobody had ever mentioned and a strange signature: Miner Willy, the Manic Miner character. Billy puts on the yellow helmet and goes down: the first stretch is easy, but wet rock throws him into an underground river that drops him into a deep cavern.",
+        "From there he has to climb through twenty caverns with nobody to help him, past penguins, flamingos and a room patrolled by toilets. The game's page tags it as a platformer and links it to Manic Miner, and the title screen keeps the classic Spectrum look of two colours per character cell.",
+        "The itch.io page carries the AI Assisted label, which declares that artificial intelligence was used in the making of the game. The release arrived on 25 December, it runs on the ZX Spectrum and the ZX Spectrum Next, and buying it includes the full file while the free demo lets players learn the controls before deciding."
+      ]
+    }
+  },
+  {
+    "slug": "monster-max-retro-bit",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "Nintendo Game Boy",
+    "category": "games",
+    "image": "monster-max-retro-bit",
+    "source": "Retro-Bit Publishing",
+    "url": "https://retro-bit.com/monster-max/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Old School Gamer Magazine (comunicado)",
+        "url": "https://www.oldschoolgamermagazine.com/monster-max-a-long-lost-game-boy-classic-makes-its-north-american-debut/"
+      }
+    ],
+    "topics": [],
+    "ai_assisted": false,
+    "es": {
+      "title": "Retro-Bit publica Monster Max en Norteamérica más de treinta años después",
+      "seo_title": "Monster Max, edición de coleccionista",
+      "summary": "Retro-Bit Publishing abre la reserva de una edición de coleccionista de Monster Max, el juego isométrico de Rare para Game Boy, con cartucho Heavy Metal Black, caja magnética numerada, manual en color y arte nuevo de Adam de Vries.",
+      "highlights": [
+        "44,99 dólares en Estados Unidos",
+        "más de 600 salas llenas de trampas",
+        "una versión Rockstar Red exclusiva de Limited Run Games"
+      ],
+      "subheadings": {
+        "1": "Un clásico isométrico de Rare",
+        "2": "Qué incluye la edición"
+      },
+      "body": [
+        "Retro-Bit Publishing ha anunciado la primera edición física oficial de Monster Max en Norteamérica, más de treinta años después de su debut en Game Boy. La campaña de reserva dura cinco semanas y termina el 24 de enero de 2027; el precio es de 44,99 dólares en Estados Unidos, 49,99 euros en Europa y 64,99 dólares canadienses.",
+        "Monster Max es un juego isométrico de acción y puzles desarrollado por Jon Ritman y Bernie Drummond con música de David Wise: Max quiere ser una estrella del rock y el tirano Krond ha prohibido la música en todo el planeta, así que el protagonista se matricula en la Mega-Heroes Academy y se enfrenta a más de 600 salas llenas de trampas.",
+        "La edición de coleccionista incluye un cartucho Heavy Metal Black para Game Boy, un estuche magnético de tapa dura numerado y un manual en color, con ilustración nueva del animador Adam de Vries. El calendario del editor sitúa el lanzamiento en 2027, y habrá además una versión Rockstar Red exclusiva de Limited Run Games.",
+        "Retro-Bit señala dos cambios en el contenido: la licencia se ha actualizado para reflejar esta edición y se han eliminado algunos anuncios de otros títulos de Titus Interactive que aparecían durante la secuencia de título. En los créditos de esta edición figuran, entre otros, Ritman, Drummond, Wise y de Vries."
+      ]
+    },
+    "en": {
+      "title": "Retro-Bit releases Monster Max in North America more than thirty years on",
+      "seo_title": "Monster Max, collector's edition",
+      "summary": "Retro-Bit Publishing opens pre-orders for a collector's edition of Monster Max, Rare's isometric Game Boy game, with a Heavy Metal Black cartridge, numbered magnetic case, colour manual and new artwork by Adam de Vries.",
+      "highlights": [
+        "44.99 dollars in the United States",
+        "more than 600 rooms full of traps",
+        "a Rockstar Red version exclusive to Limited Run Games"
+      ],
+      "subheadings": {
+        "1": "An isometric classic from Rare",
+        "2": "What the edition includes"
+      },
+      "body": [
+        "Retro-Bit Publishing has announced the first official physical release of Monster Max in North America, more than thirty years after its Game Boy debut. The pre-order window lasts five weeks and closes on 24 January 2027; the price is 44.99 dollars in the United States, 49.99 euros in Europe and 64.99 Canadian dollars.",
+        "Monster Max is an isometric action and puzzle game developed by Jon Ritman and Bernie Drummond with music by David Wise: Max wants to be a rock star and the tyrant Krond has banned music across the planet, so the hero enrols at the Mega-Heroes Academy and faces more than 600 rooms full of traps.",
+        "The collector's edition includes a Heavy Metal Black cartridge for the Game Boy, a numbered hardcover magnetic case and a full-colour manual, with new artwork by animator Adam de Vries. The publisher's timeline places the release in 2027, and there will also be a Rockstar Red version exclusive to Limited Run Games.",
+        "Retro-Bit points to two changes in the content: the licence has been updated to reflect this edition and some adverts for other Titus Interactive titles that played during the title sequence have been removed. The credits for this edition list Ritman, Drummond, Wise and de Vries, among others."
+      ]
+    }
+  },
+  {
+    "slug": "ariaos4-raspberry-pi-4",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "Commodore Amiga · Raspberry Pi 4",
+    "category": "development",
+    "image": "ariaos4-raspberry-pi-4",
+    "source": "ARiAOS4 · web oficial",
+    "url": "https://www.ariaos4.org/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Novedades de ARiAOS4",
+        "url": "https://www.ariaos4.org/news.html"
+      },
+      {
+        "name": "Amigatronics",
+        "url": "https://amigatronics.com/2026/12/25/ariaos4-raspberry-pi-4/"
+      }
+    ],
+    "topics": [
+      "development",
+      "emulation"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "ARiAOS4 estrena web y aprieta la Raspberry Pi 4 con Vulkan, red y 68k",
+      "seo_title": "ARiAOS4: AmigaOS libre en Raspberry Pi 4",
+      "summary": "El sistema libre compatible con AmigaOS 3 y AmigaOS 4 que se presentó en octubre como AROS4 se llama ya ARiAOS4, tiene web propia y funciona en Raspberry Pi 4 y Pi 400 con Vulkan, OpenGL, red cerca de gigabit, chipset AGA y un compilador JIT para 68k.",
+      "highlights": [
+        "de 16,5 megabytes por segundo a entre 93 y 98",
+        "vulkan.library lleva Vulkan 1.3 al chip gráfico de la Raspberry Pi 4",
+        "los enlaces llegarán con la primera versión pública, que no tiene fecha"
+      ],
+      "subheadings": {
+        "1": "Navegador y red",
+        "3": "Protección de los archivos del sistema"
+      },
+      "body": [
+        "El sistema operativo libre que se presentó en octubre como AROS4 se llama ahora ARiAOS4, tiene web propia en ariaos4.org y es obra de Andrea Palmatè. Está escrito a partir de las fuentes de AROS, se publica bajo la licencia pública de AROS y es compatible con el software de AmigaOS 3 y de AmigaOS 4; arranca en hardware PowerPC y en Raspberry Pi 2, Pi 4 y Pi 400.",
+        "La web del proyecto resume las novedades de las últimas semanas. En la Pi 4 el navegador Odyssey es ya un programa nativo para ARM y abre una ventana en torno a un segundo, donde antes respondía tras minuto y medio, y una descarga HTTP desde internet ha pasado de 16,5 megabytes por segundo a entre 93 y 98, cerca de lo que aguanta el cable de gigabit, tras eliminar la copia de datos en el controlador Ethernet y ampliar la ventana de recepción de TCP.",
+        "El 3D también avanza: vulkan.library lleva Vulkan 1.3 al chip gráfico de la Raspberry Pi 4 junto al OpenGL de mesa.library, y un programa de cada API puede dibujar a la vez, cada uno en su ventana. El núcleo puede repartir el trabajo entre los cuatro núcleos de la placa, aunque permanecen apagados salvo que se indique la palabra de arranque smpon mientras terminan sus pruebas.",
+        "Otra novedad afecta al software clásico: las bibliotecas, comandos, dispositivos, manejadores, clases y módulos del núcleo ya no se pueden sustituir, borrar ni modificar. La copia del instalador se guarda en SYS:Storage/Replaced, la instalación continúa y un aviso lo explica una sola vez; una página nueva de Preferencias, System files, muestra qué programas lo intentaron. Solo el usuario puede desactivar la protección, tras confirmarlo, y el siguiente reinicio la vuelve a activar.",
+        "Para los programas de 68k hay ahora un compilador JIT opcional: en una Pi 4 la prueba SysInfo marca unos 8.000 MIPS frente a 38 con el intérprete, y el chipset AGA del Amiga 1200 y el 4000 ya está disponible para juegos y demos, con AmigaBoot arrancando desde imágenes de disquete. El proyecto avisa de que todavía no hay descarga pública: la web explica cómo grabar la tarjeta SD, pero los enlaces llegarán con la primera versión pública, que no tiene fecha, y las primeras imágenes serán para la Pi 4 y la Pi 400."
+      ]
+    },
+    "en": {
+      "title": "ARiAOS4 launches its website and pushes the Raspberry Pi 4 with Vulkan, networking and 68k",
+      "seo_title": "ARiAOS4: free AmigaOS on a Raspberry Pi 4",
+      "summary": "The free system compatible with AmigaOS 3 and AmigaOS 4 shown in October as AROS4 is now called ARiAOS4, has its own website and runs on the Raspberry Pi 4 and Pi 400 with Vulkan, OpenGL, near-gigabit networking, the AGA chipset and a 68k JIT compiler.",
+      "highlights": [
+        "from 16.5 megabytes per second to between 93 and 98",
+        "vulkan.library brings Vulkan 1.3 to the Raspberry Pi 4's graphics chip",
+        "the links will arrive with the first public release, which has no date"
+      ],
+      "subheadings": {
+        "1": "Browser and networking",
+        "3": "Protecting system files"
+      },
+      "body": [
+        "The free operating system presented in October as AROS4 is now called ARiAOS4, has its own website at ariaos4.org and is the work of Andrea Palmatè. It is written from the AROS sources, is published under the AROS public licence and is compatible with AmigaOS 3 and AmigaOS 4 software; it boots on PowerPC hardware and on the Raspberry Pi 2, Pi 4 and Pi 400.",
+        "The project's website sums up the work of recent weeks. On the Pi 4 the Odyssey browser is now a native ARM program and opens a window in about a second, where it used to answer after a minute and a half, and an HTTP download from the internet has gone from 16.5 megabytes per second to between 93 and 98, close to what a gigabit cable can carry, after removing the data copy in the Ethernet driver and widening the TCP receive window.",
+        "3D is moving too: vulkan.library brings Vulkan 1.3 to the Raspberry Pi 4's graphics chip alongside OpenGL from mesa.library, and one program from each API can draw at the same time, each in its own window. The kernel can spread work across the board's four cores, although they stay off unless the smpon boot word is given while their tests are completed.",
+        "Another change affects classic software: libraries, commands, devices, handlers, classes and kernel modules can no longer be replaced, deleted or modified. The installer's copy is kept in SYS:Storage/Replaced, the installation carries on and a notice explains it once; a new Preferences page, System files, shows which programs tried. Only the user can turn that protection off, after confirming it, and the next restart switches it back on.",
+        "For 68k programs there is now an optional JIT compiler: on a Pi 4 the SysInfo benchmark measures about 8,000 MIPS against 38 with the interpreter, and the AGA chipset of the Amiga 1200 and 4000 is available for games and demos, with AmigaBoot starting them from floppy images. The project warns that there is still no public download: the website explains how to write the SD card, but the links will arrive with the first public release, which has no date, and the first images will be for the Pi 4 and the Pi 400."
+      ]
+    }
+  },
+  {
+    "slug": "anyway-game-boy-music-cartridge",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25T19:26:54+01:00",
+    "platform": "Nintendo Game Boy · Game Boy Color",
+    "category": "hardware",
+    "image": "anyway-game-boy-music-cartridge",
+    "source": "nanu (Kickstarter)",
+    "url": "https://www.kickstarter.com/projects/naninuneno/anyway-a-music-cartridge-for-your-game-boy",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/kickstarter-now-live-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library"
+      }
+    ],
+    "topics": [
+      "development"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "«anyway», el cartucho que convierte la Game Boy en reproductor de música",
+      "seo_title": "anyway: música en la Game Boy con microSD",
+      "summary": "El creador japonés nanu recauda fondos en Kickstarter para anyway, un cartucho con ranura microSD que reproduce MP3, FLAC, WAV y M4A en una Game Boy original, muestra las portadas de los discos y convierte las canciones del usuario en un juego de ritmo.",
+      "highlights": [
+        "12.267 dólares de los 12.357 que pide",
+        "Acepta MP3, WAV con PCM entero, FLAC y M4A con AAC-LC sin convertir nada",
+        "un marco de 64 por 64 píxeles"
+      ],
+      "subheadings": {
+        "1": "Cómo funciona",
+        "3": "Pantalla y sonido"
+      },
+      "body": [
+        "El creador japonés nanu, con base en Tokio, ha lanzado en Kickstarter el proyecto anyway, un cartucho para la Game Boy original con ranura microSD que convierte la consola en un reproductor de música. La campaña arrancó el 24 de diciembre y, al cierre de esta información, había reunido 12.267 dólares de los 12.357 que pide, con 113 patrocinadores y 29 días por delante.",
+        "El funcionamiento es directo: se copian los archivos a la tarjeta microSD, esta entra en el cartucho y el cartucho en la consola. Acepta MP3, WAV con PCM entero, FLAC y M4A con AAC-LC sin convertir nada, construye la biblioteca en el primer arranque y la actualiza al encender la consola cuando se añaden pistas nuevas.",
+        "La interfaz permite navegar por artista, álbum, lista de reproducción o favoritos, repetir, mezclar, continuar donde se dejó, poner un temporizador de apagado y bloquear las teclas. Los menús están en inglés, japonés, francés, alemán, español e italiano, y los títulos y nombres de artista conservan su idioma original.",
+        "Las portadas JPEG se ven en cuatro tonos dentro de un marco de 64 por 64 píxeles en la Game Boy original, mientras que la Game Boy Color elige cuatro colores de la propia carátula, de modo que la paleta cambia con cada disco. El sonido sale por el altavoz de la consola o por una toma estéreo de 3,5 milímetros en el cartucho, con conmutación automática y la opción de pausar al desenchufar los auriculares.",
+        "El cartucho añade además un modo de juego de ritmo que usa las canciones propias del usuario. La campaña es de todo o nada y termina el 23 de enero de 2027; el prototipo se ha mostrado en vídeo y la página incluye un apartado sobre el uso de inteligencia artificial, junto a los apartados habituales de presupuesto y riesgos."
+      ]
+    },
+    "en": {
+      "title": "«anyway», the cartridge that turns the Game Boy into a music player",
+      "seo_title": "anyway: music on the Game Boy with a microSD",
+      "summary": "Japanese creator nanu is crowdfunding anyway on Kickstarter, a cartridge with a microSD slot that plays MP3, FLAC, WAV and M4A on an original Game Boy, shows album covers and turns the player's own songs into a rhythm game.",
+      "highlights": [
+        "12,267 dollars of the 12,357 it asks for",
+        "accepts MP3, integer-PCM WAV, FLAC and M4A with AAC-LC without converting anything",
+        "inside a 64 by 64 pixel frame"
+      ],
+      "subheadings": {
+        "1": "How it works",
+        "3": "Screen and sound"
+      },
+      "body": [
+        "Tokyo-based Japanese creator nanu has launched the anyway project on Kickstarter, a cartridge for the original Game Boy with a microSD slot that turns the console into a music player. The campaign started on 24 December and, at the time of writing, had raised 12,267 dollars of the 12,357 it asks for, with 113 backers and 29 days to go.",
+        "It works in a straightforward way: files are copied to the microSD card, which goes into the cartridge, and the cartridge into the console. It accepts MP3, integer-PCM WAV, FLAC and M4A with AAC-LC without converting anything, builds the library on the first boot and updates it when the console is switched on after new tracks are added.",
+        "The interface allows browsing by artist, album, playlist or favourites, repeat, shuffle, resume where playback stopped, a sleep timer and a key lock. Menus are available in English, Japanese, French, German, Spanish and Italian, and titles and artist names keep their original language.",
+        "JPEG cover art is shown in four shades inside a 64 by 64 pixel frame on the original Game Boy, while the Game Boy Color picks four colours from the cover itself, so the palette changes with every album. Sound comes out of the console's speaker or a 3.5-millimetre stereo jack on the cartridge, with automatic switching and the option to pause when headphones are unplugged.",
+        "The cartridge also adds a rhythm game mode that uses the player's own songs. The campaign is all-or-nothing and ends on 23 January 2027; the prototype has been shown on video and the page includes a section on the use of artificial intelligence, alongside the usual budget and risks sections."
+      ]
+    }
   }
 ]
