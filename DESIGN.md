@@ -10,7 +10,7 @@ An original bilingual retro-computing magazine with the energy of the 1980s and 
 - ZX Spectrum Unicode by Jorge Ferrer (Unlicense) remains in the masthead and retro symbols. Epilogue headlines, IBM Plex Sans navigation and summaries, Bitter article text at 17px desktop / 16px mobile. All fonts and licences are local. Restrained orange (#ffab69 on dark and #9a440b on paper) for key facts, links and subheadings.
 - Authentic atmosphere from generated editorial photographs (CRT retro workshop and music workstation). Each story has a distinct, visually reviewed subject-specific image. Source-declared previews directly link to the original page; licensed related photos and editorial illustrations are labelled accurately. Art is contained without cropping.
 - Intentional hard offset ink shadows on cards, masthead emblem and prominent buttons echo print registration. They are advisory design findings, not a usability failure; keep restrained.
-- Content width 1320px, responsive breakpoints at 1100, 800 and 520px. Independently scrollable navigation with persistent search on small screens.
+- Content width 1320px, responsive breakpoints at 1100, 800 and 520px. Compact single-row desktop navigation with expandable Retro, AI and Media groups; mobile disclosure navigation and persistent search.
 
 ## Quality targets
 - Readable body text and labels, visibly focused controls, sufficient contrast and comfortable touch actions.
