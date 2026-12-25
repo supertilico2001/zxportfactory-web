@@ -2342,5 +2342,240 @@
         "Installing the conversion requires your own copy of the original US PC edition of Resident Evil from 1996. Copy the original USA folder separately, as it is not included in the conversion download. The game is in English and the instructions are available in Spanish and English. The itch.io page has the download and installation steps. The team would love to hear how it runs on your Amiga or emulator and hopes you enjoy the gift."
       ]
     }
+  },
+  {
+    "slug": "akuji-the-demon-amiga",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "Commodore Amiga 500 · Sega Mega Drive",
+    "category": "ports",
+    "image": "akuji-the-demon-amiga",
+    "source": "IcarusLab · itch.io",
+    "url": "https://icaruslab.itch.io/akuji-the-demon-amiga",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "development",
+      "downloads"
+    ],
+    "es": {
+      "title": "Akuji the Demon llega al Amiga 500 y a Mega Drive",
+      "seo_title": "Akuji the Demon para Amiga 500 y Mega Drive",
+      "summary": "IcarusLab publica una conversión gratuita del juego de plataformas de E. Hashimoto para Amigas de 1 MB y añade después una versión para Mega Drive.",
+      "highlights": [
+        "una conversión de Akuji the Demon para Amiga 500",
+        "ocho áreas y cinco jefes",
+        "un A500 con 1 MB"
+      ],
+      "subheadings": {
+        "1": "De un juego gratuito de Windows al 68000",
+        "3": "Qué falta y qué necesitas"
+      },
+      "body": [
+        "IcarusLab ha publicado en itch.io una conversión de Akuji the Demon para Amiga 500 y, en una actualización posterior, también para Sega Mega Drive. Akuji the Demon es un juego de plataformas y exploración que E. Hashimoto (Buster) distribuyó gratis para Windows, y esta versión lo reconstruye para el 68000 de las dos máquinas. La descarga es gratuita y el autor acepta aportaciones voluntarias.",
+        "El port conserva las salas, los enemigos y los diálogos del juego original, y ha convertido su música de MIDI a módulos MOD. Se juega con joystick, con la opción de empujar hacia arriba para saltar, y el guardado se escribe en el propio disco, así que conviene usar un disquete habilitado para escritura. El autor recuerda que el crédito del juego, el arte y la música originales es de E. Hashimoto y que se trata de un proyecto de fan no oficial.",
+        "El desarrollo sigue abierto. Están terminadas ocho áreas y cinco jefes, mientras que el jefe final y el desenlace todavía no están incluidos. El paquete para Amiga es una imagen de disquete ADF de 880 kB y el de Mega Drive ocupa algo más de 800 kB.",
+        "En Amiga basta un A500 con 1 MB (512 kB de chip y 512 kB de slow) o un emulador. La versión de Mega Drive se distribuye como archivo para emulador o cartucho flash. La ficha de itch.io reúne las dos descargas, la lista de cambios y los comentarios, donde el autor responde a las dudas de quienes lo prueban."
+      ]
+    },
+    "en": {
+      "title": "Akuji the Demon arrives on Amiga 500 and Mega Drive",
+      "seo_title": "Akuji the Demon for Amiga 500 and Mega Drive",
+      "summary": "IcarusLab has released a free conversion of E. Hashimoto's platformer for 1 MB Amigas and later added a Mega Drive version.",
+      "highlights": [
+        "an Akuji the Demon conversion on itch.io for the Amiga 500",
+        "Eight areas and five bosses",
+        "an A500 with 1 MB of RAM"
+      ],
+      "subheadings": {
+        "1": "From a free Windows game to the 68000",
+        "3": "What is missing and what you need"
+      },
+      "body": [
+        "IcarusLab has published an Akuji the Demon conversion on itch.io for the Amiga 500 and, in a later update, for the Sega Mega Drive as well. Akuji the Demon is a platformer and exploration game that E. Hashimoto (Buster) gave away for Windows, and this version rebuilds it for the 68000 inside both machines. The download is free and the author accepts voluntary contributions.",
+        "The port keeps the original game's rooms, enemies and dialogue, and its music has been converted from MIDI to MOD modules. It is played with a joystick, with the option of pushing up to jump, and saves are written to the floppy itself, so a write-enabled disk is recommended. The author stresses that all credit for the original game, art and music belongs to E. Hashimoto and that this is an unofficial fan project.",
+        "Development is still open. Eight areas and five bosses are finished, while the final boss and the ending are not in yet. The Amiga package is an 880 kB ADF disk image and the Mega Drive build is a little over 800 kB.",
+        "On the Amiga an A500 with 1 MB of RAM (512 kB chip and 512 kB slow) or an emulator is enough. The Mega Drive build ships as a file for emulators or flash carts. The itch.io page holds both downloads, the changelog and the comments, where the author answers questions from players."
+      ]
+    }
+  },
+  {
+    "slug": "samera-city-of-thinis",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "ZX Spectrum 128K",
+    "category": "homebrew",
+    "image": "samera-city-of-thinis",
+    "source": "Heavy Spectrum · itch.io",
+    "url": "https://heavyspectrum.itch.io/samera-and-the-city-of-thinis",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Samera and the City of Thinis se descarga gratis para Spectrum de 128K",
+      "seo_title": "Samera and the City of Thinis gratis para Spectrum",
+      "summary": "Heavy Spectrum publica la versión digital libre de su acción-aventura egipcia para Spectrum de 128K, editada antes en cinta con el Crash Annual.",
+      "highlights": [
+        "un juego de acción y aventura para ZX Spectrum de 128K",
+        "Ra, Kek, Isis y Thoth",
+        "pierde la experiencia acumulada"
+      ],
+      "subheadings": {
+        "1": "Cuatro templos y una sacerdotisa",
+        "3": "De la cinta a la descarga"
+      },
+      "body": [
+        "Heavy Spectrum ha publicado en itch.io la versión digital de Samera and the City of Thinis, un juego de acción y aventura para ZX Spectrum de 128K que antes solo se había distribuido en cinta como parte del Crash Annual. La descarga es gratuita, con la opción de pagar lo que se quiera, y parte de los ingresos se destina a la asociación MNDA, que trabaja con personas afectadas por la esclerosis lateral amiotrófica.",
+        "El argumento sitúa a Roma intentando apoderarse del poder de Thinis. Los dioses resucitan a la sacerdotisa Samera para impedirlo y el jugador debe reunir los poderes de cuatro dioses, Ra, Kek, Isis y Thoth, abriéndose paso por templos que se desbloquean con códigos. Los escenarios guardan jeroglíficos y círculos rojos: disparar a esos círculos es una de las pistas para encontrar los accesos.",
+        "Los enemigos derrotados otorgan experiencia y Samera sube de nivel, lo que refuerza las armas que recoge. Entre los objetos hay bolas de fuego, hojas arrojadizas y escarabajos que atraviesan rivales, además de ankhes que recuperan salud. Al morir, la sacerdotisa reaparece en el último bastón de escarabajo que haya tocado, pero pierde la experiencia acumulada y vuelve al nivel uno; los puzles ya resueltos permanecen resueltos.",
+        "El control se reparte entre las teclas Q para saltar, O y P para moverse a los lados y M o la barra espaciadora para disparar, con S para la música y J para activar el soporte de joystick Kempston. El juego funciona en un Spectrum de 128K real o en un emulador equivalente.",
+        "Su autor, Matt Birch, señala que no se ha usado inteligencia artificial en el desarrollo y que el proceso de creación se detalla en el Crash Annual 2027. La versión física en cinta sigue a la venta a través de la editorial, y la ficha de itch.io incluye las capturas, el resumen del funcionamiento y el archivo de descarga."
+      ]
+    },
+    "en": {
+      "title": "Samera and the City of Thinis is a free download for the 128K Spectrum",
+      "seo_title": "Samera and the City of Thinis free for the Spectrum",
+      "summary": "Heavy Spectrum has released the free digital edition of its Egyptian action-adventure for the 128K Spectrum, previously a tape release with the Crash Annual.",
+      "highlights": [
+        "an action-adventure game for the 128K ZX Spectrum",
+        "Ra, Kek, Isis and Thoth",
+        "she loses the experience gained"
+      ],
+      "subheadings": {
+        "1": "Four temples and a priestess",
+        "3": "From tape to download"
+      },
+      "body": [
+        "Heavy Spectrum has put out the digital edition of Samera and the City of Thinis on itch.io, an action-adventure game for the 128K ZX Spectrum that had only been distributed on tape as part of the Crash Annual. The download is free on a pay-what-you-want basis, and part of the proceeds goes to MNDA, a charity supporting people affected by motor neurone disease.",
+        "The story has Rome trying to seize the power of Thinis. The gods resurrect the priestess Samera to stop it, and the player must gather the powers of four gods, Ra, Kek, Isis and Thoth, working through temples unlocked with codes. The world hides hieroglyphs and red circles: shooting those circles is one of the clues for finding the entrances.",
+        "Defeated enemies grant experience and Samera levels up, which strengthens the weapons she picks up. The items include fireballs, blades that travel through several opponents and scarab beetles that eat through enemies, plus ankhs that restore health. When she dies, the priestess returns at the last scarab staff she touched, but she loses the experience gained and starts again at level one; puzzles already solved stay solved.",
+        "The controls use Q to jump, O and P to move left and right and M or the space bar to fire, with S toggling the music and J enabling Kempston joystick support. The game runs on real 128K hardware or an equivalent emulator.",
+        "Its author, Matt Birch, says no artificial intelligence was used in the development and that the making of the game is covered in the Crash Annual 2027. The physical tape edition remains on sale through the publisher, and the itch.io page carries the screenshots, a summary of how it plays and the download file."
+      ]
+    }
+  },
+  {
+    "slug": "dungeon-myths-stonehaven",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25",
+    "platform": "Commodore Amiga (ECS/AGA)",
+    "category": "games",
+    "image": "dungeon-myths-stonehaven",
+    "source": "Fancy Factory",
+    "url": "https://fancy-factory.com/dungeon-myths-the-sewers-of-stonehaven/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Fancy Factory · ficha en itch.io / itch.io listing",
+        "url": "https://fancyfactory.itch.io/dungeon-myths-the-sewers-of-stonehaven"
+      },
+      {
+        "name": "Dungeon Myths · web oficial / official site",
+        "url": "https://www.dungeon-myths.com/"
+      }
+    ],
+    "topics": [
+      "development"
+    ],
+    "es": {
+      "title": "Dungeon Myths: un dungeon crawler en primera persona para Amiga",
+      "seo_title": "Dungeon Myths para Amiga ECS y AGA",
+      "summary": "Fancy Factory reconstruye para el Amiga un dungeon crawler en primera persona con arte hecho a mano, música de Fabian Del Priore y cinco mazmorras.",
+      "highlights": [
+        "un dungeon crawler en primera persona para Amiga",
+        "paredes de ilusión y nichos secretos",
+        "2 MB de chip y 2 MB de fast RAM"
+      ],
+      "subheadings": {
+        "1": "Combate en tiempo real y un solo héroe",
+        "3": "Requisitos y calendario"
+      },
+      "body": [
+        "El estudio Fancy Factory está desarrollando Dungeon Myths: The Sewers of Stonehaven, un dungeon crawler en primera persona para Amiga con movimiento por casillas, combate en tiempo real y un héroe único en lugar de un grupo. El proyecto arrancó en 2013 como juego para tabletas y en 2026 se ha reconstruido alrededor del Amiga, que pasa a ser la plataforma original: las versiones para PC y consolas llegarán después como conversiones.",
+        "La historia sigue a Cael, que baja a las alcantarillas de Stonehaven para recuperar las últimas veinticinco páginas del diario de su padre, repartidas por cinco mazmorras. Cada página encontrada abre el tramo siguiente y el avance depende de puzles con placas de presión, palancas, botones ocultos, paredes de ilusión y nichos secretos. La inspiración declarada son los RPG de Westwood de principios de los noventa, con Eye of the Beholder como referencia principal.",
+        "Todo el pixel art y cada nota de la banda sonora son obra humana: el estudio insiste en que no se ha usado arte generado por inteligencia artificial y el compositor Fabian Del Priore firma la música. La progresión se apoya en el equipo, armas, armaduras y anillos, más que en las estadísticas de un grupo, y hay mapa automático y movimiento suave opcional en equipos 68020 o superiores.",
+        "La ficha indica máquinas Amiga ECS o AGA: A500+, A600, A1200, A3000 y A4000 con 2 MB de chip y 2 MB de fast RAM, con AGA recomendado por sus 128 colores. Se juega desde disco duro o con WHDLoad y todavía no hay descarga pública, porque el juego sigue en desarrollo.",
+        "El estudio planea una demo y una campaña de Kickstarter en 2027, y el lanzamiento en 2028 junto a las versiones para PC, Mac, Linux, iOS, PlayStation 5, Xbox Series y Nintendo Switch. La página de Steam ya permite añadirlo a la lista de deseados y el 25 de diciembre el equipo abrió un servidor de Discord para seguir el desarrollo."
+      ]
+    },
+    "en": {
+      "title": "Dungeon Myths: a real-time dungeon crawler built for the Amiga",
+      "seo_title": "Dungeon Myths for ECS and AGA Amigas",
+      "summary": "Fancy Factory is rebuilding a first-person dungeon crawler around the Amiga, with hand-made pixel art, a Fabian Del Priore soundtrack and five dungeons.",
+      "highlights": [
+        "a first-person dungeon crawler for the Amiga",
+        "illusion walls and secret niches",
+        "2 MB chip and 2 MB fast RAM"
+      ],
+      "subheadings": {
+        "1": "Real-time combat and a single hero",
+        "3": "Requirements and schedule"
+      },
+      "body": [
+        "Studio Fancy Factory is working on Dungeon Myths: The Sewers of Stonehaven, a first-person dungeon crawler for the Amiga with grid movement, real-time combat and a single hero instead of a party. The project started in 2013 as a tablet game and in 2026 it was rebuilt around the Amiga, which is now the original platform: PC and console versions will follow as ports.",
+        "The story follows Cael, who descends into the sewers of Stonehaven to recover the last twenty-five pages of his father's diary, spread across five dungeons. Every page found opens the next stretch, and progress depends on puzzles with pressure plates, levers, hidden buttons, illusion walls and secret niches. The stated inspiration is early-1990s Westwood RPGs, with Eye of the Beholder as the main reference.",
+        "Every pixel and every note of the soundtrack is human work: the studio insists no AI-generated art was used and composer Fabian Del Priore signs the music. Progression is driven by equipment, weapons, armour and rings, rather than party stats, and there is an automap plus optional smooth movement on 68020 machines or better.",
+        "The listing specifies ECS or AGA Amiga machines: A500+, A600, A1200, A3000 and A4000 with 2 MB chip and 2 MB fast RAM, with AGA recommended for its 128 colours. It runs from a hard drive or WHDLoad, and there is no public download yet because the game is still in development.",
+        "The studio plans a demo and a Kickstarter campaign in 2027, with a 2028 release alongside versions for PC, Mac, Linux, iOS, PlayStation 5, Xbox Series and Nintendo Switch. The Steam page already accepts wishlists and on 25 December the team opened a Discord server to follow development."
+      ]
+    }
+  },
+  {
+    "slug": "hermes-agent-1-1-1",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "Inteligencia artificial / AI",
+    "category": "ai-news",
+    "image": "hermes-agent-1-1-1",
+    "source": "Nous Research",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "ai-news",
+      "development"
+    ],
+    "es": {
+      "title": "Hermes Agent 1.1.1 corrige el inicio de sesión de las aplicaciones móviles",
+      "seo_title": "Hermes Agent 1.1.1: parche para las apps móviles",
+      "summary": "La versión 1.1.1 es un parche centrado en el inicio de sesión de Hermes Mobile contra pasarelas 1.1.0 y acumula 45 propuestas de cambio desde la versión anterior.",
+      "highlights": [
+        "una versión de mantenimiento que llega dos días después de 1.1.0",
+        "viaja en una cabecera de la respuesta",
+        "275 confirmaciones sin fusiones"
+      ],
+      "subheadings": {
+        "1": "Qué fallaba y cómo se ha corregido",
+        "3": "Cómo actualizar"
+      },
+      "body": [
+        "Nous Research ha publicado Hermes Agent 1.1.1, una versión de mantenimiento que llega dos días después de 1.1.0. El parche arregla el inicio de sesión de las aplicaciones móviles de Hermes cuando se conectan a una pasarela 1.1.0: en Android el proceso fallaba directamente y en iOS la sesión se quedaba bloqueada en cuanto caducaba el primer token de acceso.",
+        "El origen del fallo está en el identificador de sesión que introdujo 1.1.0 en las respuestas de inicio de sesión y de refresco, que las aplicaciones ya distribuidas no sabían leer. A partir de ahora ese identificador viaja en una cabecera de la respuesta, de modo que las aplicaciones instaladas vuelven a funcionar sin necesidad de actualizarlas. El equipo advierte de un caso límite: una conexión entre pasarelas que hubiera iniciado sesión antes del cambio a través de un proxy que sustituya el User-Agent puede perder su identificador en el siguiente refresco, y en ese caso conviene volver a iniciar sesión en esa conexión.",
+        "La nota de versión cifra la ventana abierta desde 1.1.0 en 275 confirmaciones sin fusiones, 604 archivos modificados, 45 propuestas de cambio aceptadas y 30 incidencias cerradas. Entre el trabajo acumulado aparecen los despliegues grandes de subagentes, que se encolan en una ventana móvil con un techo de gasto, la posibilidad de elegir navegador y perfil para navegar con el perfil real, los archivos de vídeo y audio que siguen disponibles en turnos posteriores, una vista de escritorio que explica los fallos de caché de indicaciones y la protección contra actualizaciones revertidas en las AppImage de Linux.",
+        "La actualización se aplica con el comando hermes update o volviendo a ejecutar el instalador; en Docker y Hermes Cloud basta con descargar de nuevo la imagen estable o la más reciente. Las aplicaciones de escritorio se actualizan desde su propio actualizador o descargando el paquete correspondiente, y la versión de la Microsoft Store pasa por la tienda. Las notas completas y curadas de todo el ciclo anterior se publicarán con la versión 1.2.0."
+      ]
+    },
+    "en": {
+      "title": "Hermes Agent 1.1.1 fixes mobile sign-in",
+      "seo_title": "Hermes Agent 1.1.1: mobile sign-in patch",
+      "summary": "Version 1.1.1 is a maintenance patch focused on Hermes Mobile sign-in against 1.1.0 gateways, rolling up 45 pull requests since the previous release.",
+      "highlights": [
+        "a maintenance release that arrives two days after 1.1.0",
+        "travels in a response header",
+        "275 non-merge commits"
+      ],
+      "subheadings": {
+        "1": "What broke and how it was fixed",
+        "3": "How to update"
+      },
+      "body": [
+        "Nous Research has released Hermes Agent 1.1.1, a maintenance release that arrives two days after 1.1.0. The patch fixes sign-in for the Hermes mobile apps when they connect to a 1.1.0 gateway: on Android the process failed outright and on iOS the session got stuck as soon as the first access token expired.",
+        "The cause was the login id that 1.1.0 added to the sign-in and refresh responses, which the released apps could not read. That id now travels in a response header instead, so installed apps work again without an app update. The team flags one edge case: a gateway-to-gateway connection that signed in before the change through a proxy that replaces its User-Agent can lose its stored login id at the next refresh, and in that case the connection should be signed in again.",
+        "The release notes put the window since 1.1.0 at 275 non-merge commits, 604 changed files, 45 merged pull requests and 30 closed issues. The accumulated work includes large subagent fan-outs, which queue in a rolling window with a spend ceiling, a choice of browser and profile for real-profile browsing, video and audio files that stay available on later turns, a desktop view that explains prompt-cache misses and rollback protection for Linux AppImage updates.",
+        "The update is applied with the hermes update command or by re-running the installer; on Docker and Hermes Cloud it is enough to pull the stable or latest image again. Desktop apps update through their own updater or by downloading the matching package, while the Microsoft Store build goes through the store. Full curated notes for the whole previous cycle will ship with version 1.2.0."
+      ]
+    }
   }
 ]
