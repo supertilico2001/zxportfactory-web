@@ -2151,5 +2151,139 @@
         "virtual arcade cabinet"
       ]
     }
+  },
+  {
+    "slug": "rbsc-tres-cartuchos-msx",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "MSX",
+    "category": "hardware",
+    "image": "rbsc-tres-cartuchos-msx",
+    "source": "RBSC",
+    "url": "https://github.com/RBSC/MultiMapperCartridge_2MB",
+    "status": "published",
+    "topics": [
+      "development",
+      "preservation"
+    ],
+    "related_sources": [
+      {
+        "name": "RBSC · MultiMapper 512 KB",
+        "url": "https://github.com/RBSC/MultiMapperCartridge_512KB"
+      },
+      {
+        "name": "RBSC · Small Games Cartridge",
+        "url": "https://github.com/RBSC/SGC"
+      },
+      {
+        "name": "Anuncio de RBSC en MSX Resource Center",
+        "url": "https://www.msx.org/news/en/ho-ho-ho-rbsc-is-open-sourcing-three-msx-cartridge-projects-this-christmas"
+      }
+    ],
+    "es": {
+      "title": "RBSC publica tres diseños de cartucho para MSX",
+      "seo_title": "RBSC: tres cartuchos para MSX",
+      "summary": "Los repositorios documentan el SGC y dos MultiMapper de 512 KB y 2 MB. RBSC autoriza las tiradas pequeñas para uso personal.",
+      "subheadings": {
+        "1": "De una ROM sencilla a varios tipos de mapper",
+        "4": "Qué se conserva y qué permite RBSC"
+      },
+      "body": [
+        "El grupo de hardware RBSC publicó el 24 de diciembre los archivos de tres cartuchos para MSX. Son el Small Games Cartridge, conocido como SGC, y dos variantes de MultiMapper con 512 KB y 2 MB de memoria flash. Los diseños ya tienen repositorios públicos separados, tal como anunció Wierzbowsky en MSX Resource Center.",
+        "El SGC se plantea como el diseño más sencillo. Admite ROM de hasta 64 KB sin mapper y su documentación describe distintas configuraciones de memoria. Con una EEPROM compatible y el adaptador descrito por el equipo, se puede reprogramar con un programador externo. RBSC también documenta variantes de montaje con EPROM. La revisión de la placa y el chip que se elija determinan cómo puede grabarse el cartucho.",
+        "MultiMapper cubre otro caso. Los programas que necesitan más espacio que el visible de una vez seleccionan bloques de memoria mediante un mapper. Disponer de varios modos permite usar la misma familia de placas para software con requisitos distintos. La documentación de la variante de 512 KB enumera Konami4, Konami5, ASCII8 y ASCII16, además de un modo lineal de 64 KB.",
+        "La elección no se reduce a comparar capacidades. Para una ROM pequeña sin bancos, el SGC puede bastar. Para probar software que depende de un mapper hay que comprobar el modo que espera el programa y contrastarlo con la documentación de la variante concreta. Caviar Series no ha montado ni probado las placas.",
+        "La publicación ayuda a conservar algo que un cartucho terminado por sí solo no explica: cómo se construyó, qué piezas utiliza y cómo se configura. RBSC permite fabricar pequeñas tiradas para proyectos personales y pide que se le consulte para el uso comercial. Los repositorios de cada modelo son el punto de partida para revisar sus condiciones, documentación y archivos."
+      ],
+      "highlights": [
+        "512 KB y 2 MB",
+        "ROM de hasta 64 KB sin mapper",
+        "pequeñas tiradas para proyectos personales"
+      ]
+    },
+    "en": {
+      "title": "RBSC publishes three MSX cartridge designs",
+      "seo_title": "RBSC publishes three MSX cartridge designs",
+      "summary": "The repositories cover the SGC and 512 KB and 2 MB MultiMapper boards. RBSC allows small personal runs.",
+      "subheadings": {
+        "1": "From a simple ROM to multiple mapper types",
+        "4": "What the documentation preserves"
+      },
+      "body": [
+        "Hardware group RBSC published the files for three MSX cartridge projects on 24 December. They cover the Small Games Cartridge, or SGC, and two MultiMapper variants with 512 KB and 2 MB of flash memory. Each design now has a public repository, following Wierzbowsky’s announcement on MSX Resource Center.",
+        "The SGC is the simpler design. It accepts mapperless ROMs up to 64 KB, and its documentation describes several memory configurations. A compatible EEPROM can be reprogrammed with an external programmer using the adapter documented by RBSC. The group also describes build options using EPROM. The board and memory device you choose determine which programming method is available.",
+        "MultiMapper serves a different purpose. A program that needs more memory than the computer can see at once can use a mapper to select banks. Supporting different modes lets the same family of boards handle software with different requirements. The 512 KB model’s documentation lists Konami4, Konami5, ASCII8 and ASCII16 alongside a flat 64 KB mode.",
+        "Capacity alone will not settle the choice. The SGC may be enough for a small ROM that does not switch banks. Software that depends on a mapper requires checking the mode the program expects against the documentation for the specific board. Caviar Series has not assembled or tested the designs.",
+        "Making the files available preserves information that a finished cartridge cannot convey on its own: how it was built, which parts it uses and how it is configured. RBSC allows small runs for personal projects and asks anyone planning commercial use to contact the group. Start with the repository for the model you want to explore to review its files, documentation and terms."
+      ],
+      "highlights": [
+        "512 KB and 2 MB",
+        "mapperless ROMs up to 64 KB",
+        "small runs for personal projects"
+      ]
+    }
+  },
+  {
+    "slug": "hermes-agent-1-1-0",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "Inteligencia artificial / AI",
+    "category": "ai-news",
+    "image": "hermes-agent-1-1-0",
+    "source": "Nous Research",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+    "status": "published",
+    "topics": [
+      "ai-news",
+      "development"
+    ],
+    "related_sources": [
+      {
+        "name": "Nous Research · Guía del SDK de plugins",
+        "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide"
+      }
+    ],
+    "es": {
+      "title": "Hermes Agent 1.1.0 estrena un SDK para plugins en Python",
+      "seo_title": "Hermes Agent 1.1.0: SDK para plugins",
+      "summary": "Nous Research incorpora un kit beta para extensiones, pruebas sin conexión y nuevos controles de permisos por herramienta.",
+      "subheadings": {
+        "1": "Extensiones con pruebas sin conexión",
+        "3": "Qué cambia al usar el agente"
+      },
+      "body": [
+        "Nous Research publicó Hermes Agent 1.1.0 el 23 de diciembre. La versión reúne los cambios de las actualizaciones 1.0.1 a 1.0.8 y añade una primera beta del SDK de plugins en Python. También incorpora permisos más granulares, cambios en el manejo de conversaciones largas y mejoras al recuperar trabajo tras una pérdida de conexión.",
+        "El paquete hermes_sdk permite exponer funciones de Python como herramientas del agente y contempla extensiones para comandos, eventos, plataformas de chat y proveedores. Cada perfil puede tener su propia configuración y almacenamiento del plugin. El kit incluye TestHost, con el que los autores pueden probar sus extensiones sin conexión. Según las notas de Nous Research, los plugins existentes siguen funcionando.",
+        "Para un equipo retro, un primer caso de uso sería escribir una herramienta que lea la salida de un ensamblador y la convierta en una lista de errores agrupados por archivo. Su comportamiento se puede probar con registros guardados antes de conectarla a un modelo. Así es más fácil atribuir un fallo al código de la extensión o a la interpretación del agente.",
+        "La actualización permite decidir por herramienta si el agente puede usarla, debe preguntar o tiene el acceso denegado. En conversaciones largas, Hermes prepara en segundo plano un resumen del historial. El fabricante también describe la reanudación de una petición interrumpida por una caída de red. Son cambios de funcionamiento comunicados por el equipo, y no hemos medido su rendimiento de forma independiente.",
+        "Los instaladores de escritorio cubren macOS en Apple Silicon, Windows y Linux. Antes de usar el SDK en un flujo diario, conviene probar una extensión con datos de ejemplo y comprobar qué permisos solicita. La versión exacta y la guía de desarrollo están enlazadas en las fuentes."
+      ],
+      "highlights": [
+        "SDK de plugins en Python",
+        "probar sus extensiones sin conexión",
+        "en segundo plano un resumen del historial"
+      ]
+    },
+    "en": {
+      "title": "Hermes Agent 1.1.0 introduces a Python plugin SDK",
+      "seo_title": "Hermes Agent 1.1.0: plugin SDK",
+      "summary": "Nous Research introduces a beta toolkit for extensions, offline testing and more granular tool permissions.",
+      "subheadings": {
+        "1": "Build and test extensions offline",
+        "3": "What changes when using the agent"
+      },
+      "body": [
+        "Nous Research released Hermes Agent 1.1.0 on 23 December. The release documents the changes shipped in patches 1.0.1 through 1.0.8 and introduces the first beta of its Python plugin SDK. It also brings more granular permissions, changes to how long conversations are handled and improvements to recovering work after a connection drops.",
+        "The hermes_sdk package lets developers expose Python functions as agent tools. It also supports extensions for commands, events, chat platforms and providers. Plugins can have their own settings and storage for each profile. The kit includes TestHost for running plugin tests offline. Nous Research says existing plugins continue to work.",
+        "A retro development team could start with a small tool that reads assembler output and groups errors by file. Saved logs provide inputs for testing that tool before connecting it to a model. This makes it easier to tell whether an error originates in the extension or in the agent’s interpretation of its output.",
+        "The update adds per-tool controls for allowing an action, asking the user or denying access. For long chats, Hermes prepares a summary of the conversation in the background. The project also reports that an interrupted request can resume after the network comes back. These are changes documented by Nous Research. We have not independently measured their performance.",
+        "Desktop installers cover macOS on Apple Silicon, Windows and Linux. A practical first step is to test a small extension with sample data and check which permissions it requests before adding it to a daily workflow. The links below point to the exact release and the developer guide."
+      ],
+      "highlights": [
+        "Python plugin SDK",
+        "running plugin tests offline",
+        "per-tool controls"
+      ]
+    }
   }
 ]

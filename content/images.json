@@ -612,5 +612,41 @@
     "sha256": "f99d4c4683b2a2d295636e8a9ee0ec4a493fa9867b534c351dbc20c8cbb89400",
     "width": 1200,
     "height": 675
+  },
+  "rbsc-tres-cartuchos-msx": {
+    "subject_slug": "rbsc-tres-cartuchos-msx",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "related",
+    "page": "https://github.com/RBSC/MultiMapperCartridge_2MB",
+    "url": "https://opengraph.githubassets.com/13afdc5911489b89376c23807218a0f7aa07717933173ddca3615b6f9721c4c0/RBSC/MultiMapperCartridge_2MB",
+    "credit": "RBSC · GitHub",
+    "alt_es": "Tarjeta del repositorio del cartucho MultiMapper de 2 MB para MSX",
+    "alt_en": "Repository card for the 2 MB MSX MultiMapper cartridge",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Tarjeta og:image declarada por la página oficial del proyecto en GitHub. Revisada visualmente y enlazada de forma remota. La tarjeta identifica el proyecto; no es una foto ni una captura de uso.",
+    "sha256": "44a3049136c4f554cbc805603529f88a30649012b59fdc84912f0d899377e4ab",
+    "width": 1200,
+    "height": 600
+  },
+  "hermes-agent-1-1-0": {
+    "subject_slug": "hermes-agent-1-1-0",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+    "url": "https://opengraph.githubassets.com/a38ff5748f6e6663971f228b0771d06a14cab18b6c6389192b88cbe27f34ffbb/NousResearch/hermes-agent/releases/tag/v1.1.0",
+    "credit": "Nous Research · GitHub",
+    "alt_es": "Tarjeta oficial del lanzamiento Hermes Agent 1.1.0",
+    "alt_en": "Official Hermes Agent 1.1.0 release card",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Tarjeta og:image declarada por la página oficial del proyecto en GitHub. Revisada visualmente y enlazada de forma remota. La tarjeta identifica el proyecto; no es una foto ni una captura de uso.",
+    "sha256": "6fe1cf7680449a1988f05a5a4db3f7e5125731a94eb56f920e2075648022f761",
+    "width": 1200,
+    "height": 600
   }
 }
