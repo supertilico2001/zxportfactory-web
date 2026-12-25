@@ -1270,5 +1270,204 @@
       "development",
       "studio"
     ]
+  },
+  {
+    "slug": "purrdition-multiplataforma",
+    "date": "2026-12-25",
+    "platform": "ZX Spectrum · Spectrum Next · Amstrad CPC · MSX · C64 · Amiga · Mega Drive",
+    "category": "homebrew",
+    "image": "purrdition-multiplataforma",
+    "source": "purrmafrost · itch.io",
+    "url": "https://purrmafrost.itch.io/purrdition",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Cascade64 · Commodore News",
+        "url": "https://www.cascade64.de/cnews.php#7430"
+      }
+    ],
+    "ai_assisted": true,
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "PURRDITION: un roguelike por turnos con versión propia en siete máquinas",
+      "seo_title": "PURRDITION, roguelike para Spectrum, Amiga y C64",
+      "summary": "Un gato al que le queda una sola vida baja a los nueve círculos del infierno gatuno en un roguelike por turnos que se distribuye como código nativo para siete ordenadores clásicos y para el navegador.",
+      "subheadings": {
+        "1": "Un turno tuyo, un turno suyo",
+        "4": "Versiones propias, no emuladas"
+      },
+      "body": [
+        "PURRDITION es un roguelike por turnos para un jugador publicado en itch.io por el creador que firma como purrmafrost. La premisa es sencilla: un gato ha gastado ocho de sus nueve vidas y baja a los nueve círculos del infierno gatuno a recuperarlas. El juego se distribuye en versiones nativas para ZX Spectrum, ZX Spectrum Next, Amstrad CPC, MSX, Commodore 64, Amiga y Mega Drive, además de una versión que se ejecuta en el navegador.",
+        "El sistema es de turnos estrictos: el jugador hace una acción y después cada adversario hace la suya con las mismas reglas. No hay tiradas de dados, porque las casillas que van a hacer daño se marcan antes de moverse. El gato puede arañar, bufar y abalanzarse, empujar a los enemigos contra muros, agua, agujeros o fuego, y usar lo que lleva en la boca.",
+        "El recorrido son 27 pisos repartidos en nueve círculos, desde el cuenco vacío hasta un perro de tres cabezas que duerme por turnos. Hay once monstruos, cada uno con una costumbre propia: el pato de goma rebota, la aspiradora arrastra al gato y el niño pequeño quiere abrazarlo. La tecla H hace que cada criatura explique su comportamiento. Liberar una vida cura al protagonista y le enseña un truco, y además dispara la alarma.",
+        "Hay tres dificultades (gatito, gato y tigre) y una partida completa ronda los 450 turnos, alrededor de media hora. En el título se puede escribir cualquier palabra y esa palabra se convierte en mazmorra: la misma palabra y el mismo tipo de gato producen los mismos 27 pisos en todas las máquinas, de modo que dos jugadores en ordenadores distintos pueden bajar al mismo infierno y comparar.",
+        "Cada versión es código máquina para su propia máquina, con sus colores y su sonido. La ficha detalla los requisitos: Amiga de 512K con Kickstart 1.2 o posterior y disco de arranque automático; Commodore 64 en PAL y NTSC en formato .d64 y .prg; Amstrad CPC 664, 6128 o 464 con unidad de disco, con 64K suficientes; MSX, MSX2, MSX2+ y turbo R con 16K de RAM y cartucho ASCII8 de 128K; ZX Spectrum de 48K y 128K en .tap y .tzx, con música solo en el modelo de 128K; Spectrum Next en su modo de 256 colores; y Mega Drive y Genesis con cartucho de 256K. La versión de navegador es un único archivo que funciona sin conexión.",
+        "El autor declara abiertamente que el juego se hizo con Claude: el código, los gráficos, la música y los textos son trabajo de la IA junto al propietario de la página, que es quien cobra. Antes de publicarlo, un programa automático jugó la partida completa en emuladores de las siete máquinas y comparó cada movimiento con la versión de navegador. El propio autor advierte de que todavía no se ha probado en hardware real ni en un Amiga 1200, y ofrece los archivos de demostración para quien quiera comprobarlo.",
+        "Los tres primeros círculos son gratuitos y se pueden jugar en la propia página. El juego completo cuesta 4,99 dólares, con precio de lanzamiento de 3,99 hasta el 5 de enero de 2027, e incluye las versiones de las siete máquinas y la del navegador."
+      ],
+      "highlights": [
+        "las casillas que van a hacer daño se marcan antes de moverse",
+        "un único archivo que funciona sin conexión",
+        "no se ha probado en hardware real"
+      ]
+    },
+    "en": {
+      "title": "PURRDITION: a turn-based roguelike with a native build on seven machines",
+      "seo_title": "PURRDITION, a roguelike for Spectrum, Amiga and C64",
+      "summary": "A cat with a single life left descends through the nine circles of cat hell in a turn-based roguelike shipped as native code for seven classic computers and for the browser.",
+      "subheadings": {
+        "1": "Your turn, then theirs",
+        "4": "Native builds, not emulated"
+      },
+      "body": [
+        "PURRDITION is a single-player turn-based roguelike published on itch.io by the creator working as purrmafrost. The premise is simple: a cat has spent eight of its nine lives and descends into the nine circles of cat hell to steal them back. The game ships as native builds for the ZX Spectrum, ZX Spectrum Next, Amstrad CPC, MSX, Commodore 64, Amiga and Mega Drive, plus a version that runs in the browser.",
+        "The system uses strict turns: the player takes one action and then every opponent takes one, always by the same rules. There are no dice, because the squares that will do damage are marked before you move. The cat can scratch, hiss and pounce, push enemies into walls, water, holes or fire, and use whatever it is carrying in its mouth.",
+        "The journey covers 27 floors across nine circles, from the empty bowl down to a three-headed dog that sleeps in turns. There are eleven monsters, each with one simple habit: the rubber duck bounces, the vacuum pulls the cat in and the toddler wants a hug. Pressing H makes each creature explain itself. Freeing a life heals the cat and teaches it a trick, and it also sets off the alarm.",
+        "There are three difficulties (kitten, cat and tiger) and a full run takes about 450 turns, roughly half an hour. On the title screen you can type any word and that word becomes your dungeon: the same word and the same kind of cat produce the same 27 floors on every machine, so two players on different computers can descend into the same hell and compare.",
+        "Every build is machine code for its own machine, with its own colours and its own sound. The store page lists the requirements: a 512K Amiga with Kickstart 1.2 or later and a self-booting disk; Commodore 64 in PAL and NTSC as .d64 and .prg; Amstrad CPC 664, 6128 or 464 with a disk drive, where 64K is enough; MSX, MSX2, MSX2+ and turbo R with 16K of RAM and a 128K ASCII8 cartridge; ZX Spectrum 48K and 128K as .tap and .tzx, with music only on the 128K; Spectrum Next in its 256-colour mode; and Mega Drive and Genesis with a 256K cartridge. The browser version is a single file that works offline.",
+        "The author states openly that the game was made with Claude: the code, graphics, music and texts are AI work together with the owner of the page, who receives the money. Before release, a program played the whole game in emulators of all seven machines and compared every move with the browser version. The author notes that it has not yet been tested on real hardware or on an Amiga 1200, and offers the demo files for anyone who wants to check.",
+        "The first three circles are free and playable on the page itself. The full game costs $4.99, with a launch price of $3.99 until 5 January 2027, and includes the builds for all seven machines plus the browser version."
+      ],
+      "highlights": [
+        "the squares that will do damage are marked before you move",
+        "a single file that works offline",
+        "has not yet been tested on real hardware"
+      ]
+    }
+  },
+  {
+    "slug": "dust-rally-c64",
+    "date": "2026-12-25",
+    "platform": "Commodore 64",
+    "category": "homebrew",
+    "image": "dust-rally-c64",
+    "source": "rafelai · itch.io",
+    "url": "https://rafelai.itch.io/dust-rally",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Cascade64 · Commodore News",
+        "url": "https://www.cascade64.de/cnews.php#7431"
+      }
+    ],
+    "ai_assisted": true,
+    "topics": [
+      "ai-lab"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "Dust Rally lleva el rally de montaña en 3D al Commodore 64",
+      "seo_title": "Dust Rally, rally 3D para Commodore 64",
+      "summary": "Un rally de montaña en 3D con doce trazados, un torneo de tres copas y sonido de SID, publicado como descarga gratuita para Commodore 64 y con 16 MB de REU entre sus requisitos.",
+      "subheadings": {
+        "2": "Torneo, récord y SID",
+        "4": "Un archivo .reu y asistencia de IA declarada"
+      },
+      "body": [
+        "Dust Rally es un rally de montaña en 3D para el Commodore 64, publicado como descarga gratuita por el autor que firma como rafelai. El juego utiliza un modo gráfico real de la máquina y dibuja los coches como sprites de pixel art, según la descripción de su propio creador.",
+        "La propuesta son doce trazados de montaña repartidos entre valle, roca y glaciar, algunos de los cuales cruzan más de un escenario en la misma carrera. Además del modo libre hay un torneo con tres copas de cuatro carreras cada una contra tres rivales, con medallas de oro, plata y bronce, y un modo de récord sobre un trazado vacío en el que solo compiten el jugador y el cronómetro.",
+        "El apartado sonoro se apoya en el SID, con efectos de motor, derrape y choque. La portada del juego resume sus cifras: doce trazados, tres copas y 16 MB de REU. La ficha en itch.io indica que la descarga es un archivo .reu de 16 MB, es decir, una imagen preparada para la unidad de expansión de memoria REU, una pieza de hardware que amplía la RAM del Commodore 64 y que varios proyectos recientes vuelven a aprovechar.",
+        "El autor declara asistencia de inteligencia artificial en el código, los gráficos, el sonido y los textos, y la etiqueta correspondiente aparece en la propia ficha del juego. Es un ejemplo más de proyectos para máquinas clásicas que documentan abiertamente el uso de herramientas actuales, una práctica cada vez más frecuente en la escena homebrew.",
+        "El lanzamiento aparece también recogido por el agregador Commodore News de Cascade64, que lo sitúa el 25 de diciembre de 2026 y enlaza directamente a la página del autor. La descarga es gratuita y el juego no tiene versión de pago."
+      ],
+      "highlights": [
+        "doce trazados de montaña repartidos entre valle, roca y glaciar",
+        "un archivo .reu de 16 MB",
+        "una imagen preparada para la unidad de expansión de memoria REU"
+      ]
+    },
+    "en": {
+      "title": "Dust Rally brings 3D mountain rallying to the Commodore 64",
+      "seo_title": "Dust Rally, a 3D rally game for the Commodore 64",
+      "summary": "A 3D mountain rally with twelve tracks, a three-cup tournament and SID sound, released as a free download for the Commodore 64 and requiring 16 MB of REU memory.",
+      "subheadings": {
+        "2": "Tournament, time trial and SID",
+        "4": "A .reu file and a disclosed AI credit"
+      },
+      "body": [
+        "Dust Rally is a 3D mountain rally for the Commodore 64, released as a free download by the author working as rafelai. The game uses a real graphics mode of the machine and draws the cars as pixel art sprites, according to the creator's own description.",
+        "It offers twelve mountain tracks across valley, rock and glacier settings, some of which cross more than one landscape in a single race. Alongside the free-run mode there is a tournament with three cups of four races each against three rivals, with gold, silver and bronze to win, and a track record mode on an empty course where only the player and the clock compete.",
+        "The sound relies on the SID chip, with engine, skid and crash effects. The cover art sums up the numbers: twelve tracks, three cups and 16 MB of REU. The itch.io page states that the download is a 16 MB .reu file, that is, an image prepared for the REU memory expansion unit, a piece of hardware that extends the Commodore 64's RAM and that several recent projects are using again.",
+        "The author discloses artificial intelligence assistance in the code, graphics, sound and texts, and the corresponding label appears on the game's own page. It is one more example of classic-machine projects that openly document the use of current tools, an increasingly common practice in the homebrew scene.",
+        "The release is also listed by the Cascade64 Commodore News aggregator, which dates it 25 December 2026 and links directly to the author's page. The download is free and there is no paid version of the game."
+      ],
+      "highlights": [
+        "twelve mountain tracks across valley, rock and glacier settings",
+        "a 16 MB .reu file",
+        "an image prepared for the REU memory expansion unit"
+      ]
+    }
+  },
+  {
+    "slug": "ossc-cvbs-firmware-update",
+    "date": "2026-12-24",
+    "platform": "Hardware de vídeo · OSSC",
+    "category": "hardware",
+    "image": "ossc-cvbs-firmware-update",
+    "source": "RetroRGB",
+    "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "OSSC-CVBS · firmware alternativo de manfredi90",
+        "url": "https://github.com/manfredi90/OSSC-CVBS"
+      },
+      {
+        "name": "RetroRGB · artículo original del firmware CVBS",
+        "url": "https://retrorgb.com/ossc-composite-s-video-native-support.html"
+      }
+    ],
+    "topics": [
+      "development"
+    ],
+    "published_at": "2026-12-25",
+    "es": {
+      "title": "El firmware alternativo del OSSC mejora el vídeo compuesto y S-Video",
+      "seo_title": "OSSC: firmware con vídeo compuesto y S-Video",
+      "summary": "El desarrollador manfredi90 actualiza su firmware alternativo para el OSSC original con más compatibilidad de pantallas y capturadoras, resolución estándar en Line4x y corrección de las barras verticales en NES y Famicom.",
+      "subheadings": {
+        "1": "Qué cambia en esta versión",
+        "4": "Cómo actualizar"
+      },
+      "body": [
+        "El desarrollador manfredi90 ha publicado una actualización de su firmware alternativo para el OSSC original, la conocida placa de conversión y escalado de vídeo para máquinas retro. Esta versión añade soporte de vídeo compuesto y S-Video y mejora la compatibilidad con pantallas y tarjetas de captura, incluidos los monitores CRT. No es el firmware oficial del OSSC, sino un desarrollo independiente.",
+        "El cambio principal afecta al reloj de salida, que ahora sigue suavemente la señal de origen y mantiene la misma longitud en todas las líneas. En la práctica, pantallas que antes no mostraban imagen o que solo funcionaban con el reloj de muestreo en modo Line-locked deberían funcionar ahora con los ajustes por defecto. El mismo ajuste corrige una ligera curvatura en la parte superior de la imagen que aparecía en algunos CRT de 15 kHz.",
+        "El modo Line4x pasa a ofrecer 1280×960, y 1280×1152 en PAL, igual que el firmware oficial, en lugar de 720×960, de modo que capturadoras y monitores reconocen la señal como resolución estándar. También se han corregido las barras verticales que aparecían en zonas de color con NES y Famicom en los modos Line2x, Line3x y Line4x, aplicando un filtro de antialias a la luminancia. El artículo de RetroRGB atribuye el diagnóstico a divanikus, que aportó capturas detalladas.",
+        "RetroRGB señala además un ajuste fino de la salida para evitar el rizo de sincronismo, un problema frecuente en monitores BVM. Eso importa a quien use este firmware para convertir vídeo compuesto o S-Video a RGB, el mismo uso que se da a otros transcodificadores cuando el monitor solo acepta RGB.",
+        "El firmware se distribuye desde el repositorio OSSC-CVBS de manfredi90 en GitHub. El aviso importante para quien ya lo tuviera instalado es que, si había cambiado el reloj de muestreo a Line-locked para conseguir imagen, debe volver a dejarlo en «27MHz xtal» dentro del menú avanzado de CVBS y guardar, porque los ajustes se conservan al actualizar.",
+        "La nota de RetroRGB incluye una prueba propia: una pantalla que antes era incompatible con este firmware funciona correctamente tras la actualización. El medio también precisa que el cambio de resolución no afecta al rendimiento, pero sí facilita la captura, porque 240p y 480p se sobreexcansionan horizontalmente y las salidas Line3x y Line4x se presentan ahora como resoluciones estándar."
+      ],
+      "highlights": [
+        "que ahora sigue suavemente la señal de origen",
+        "1280×960, y 1280×1152 en PAL",
+        "los ajustes se conservan al actualizar"
+      ]
+    },
+    "en": {
+      "title": "The OSSC alternative firmware improves composite and S-Video support",
+      "seo_title": "OSSC: firmware with composite and S-Video support",
+      "summary": "Developer manfredi90 updates his alternative firmware for the original OSSC with better display and capture-card compatibility, standard resolutions in Line4x and a fix for vertical bars on the NES and Famicom.",
+      "subheadings": {
+        "1": "What changes in this version",
+        "4": "How to update"
+      },
+      "body": [
+        "Developer manfredi90 has posted an update to his alternative firmware for the original OSSC, the well-known video conversion and scaling board for retro machines. This version adds composite and S-Video support and improves compatibility with displays and capture cards, including CRT monitors. It is not the official OSSC firmware, but an independent development.",
+        "The main change affects the output clock, which now smoothly follows the source signal and keeps every line the same length. In practice, displays that previously showed no picture, or only worked with the sample clock set to Line-locked, should now work with the default settings. The same change fixes a slight bend at the top of the picture seen on some 15 kHz CRTs.",
+        "Line4x now outputs 1280×960, and 1280×1152 in PAL, matching the official firmware instead of 720×960, so capture devices and monitors recognise it as a standard resolution. The update also fixes the vertical bars that appeared on coloured areas with the NES and Famicom in Line2x, Line3x and Line4x, by running the luma through an anti-alias filter. The RetroRGB article credits the diagnosis to divanikus, who supplied detailed captures.",
+        "RetroRGB also notes a fine adjustment to the output to help prevent sync curl, a common problem on BVM monitors. That matters to anyone using this firmware to turn composite or S-Video into RGB, the same job other transcoders do when a monitor only accepts RGB.",
+        "The firmware is distributed from manfredi90's OSSC-CVBS repository on GitHub. The important note for anyone already running it is that, if you had switched the sample clock to Line-locked to get a picture, you should set it back to \"27MHz xtal\" in the CVBS advanced menu and save, because settings are kept when updating.",
+        "The RetroRGB write-up includes a hands-on test: a display that was previously incompatible with this firmware now works fine after the update. The site also notes that the resolution change makes no difference to performance but does make capturing easier, because 240p and 480p are overscanned horizontally and the Line3x and Line4x outputs now present as standard resolutions."
+      ],
+      "highlights": [
+        "the output clock, which now smoothly follows the source signal",
+        "1280×960, and 1280×1152 in PAL",
+        "settings are kept when updating"
+      ]
+    }
   }
 ]
