@@ -38,6 +38,11 @@
         "La base es Debian 13 y el emulador es Amiberry, configurado para iniciarse al encender el equipo. TrapdoorWorks ofrece paquetes separados para la instalación inicial y para actualizar una máquina que ya tenga Trapdoor. El proyecto no distribuye las ROM Kickstart ni el firmware de fábrica. Para emular Amiga hay que aportar las ROM correspondientes.",
         "La instalación exige abrir la carcasa y modifica el almacenamiento interno. El equipo indica que ha probado en hardware real la copia de seguridad completa y la restauración al sistema de fábrica. El número de máquinas probadas sigue siendo reducido y quedan por comprobar casos de bloques NAND defectuosos y el comportamiento en caliente con la carcasa cerrada. La copia de seguridad es el punto de partida antes de plantearse la instalación.",
         "El interés de Trapdoor está en poder trastear con Debian desde el mismo equipo que arranca Amiberry. Por ahora es un proyecto para aficionados cómodos con las pruebas de hardware. Seguiremos las experiencias en otras unidades y los resultados de restauración antes de valorar su uso diario."
+      ],
+      "highlights": [
+        "versión 1.0.0 de Trapdoor Linux",
+        "Debian 13",
+        "modifica el almacenamiento interno"
       ]
     },
     "en": {
@@ -52,6 +57,11 @@
         "The system is based on Debian 13 and starts the Amiberry emulator on boot. TrapdoorWorks provides separate packages for initial installation and for updating a machine already running Trapdoor. The project ships without Kickstart ROMs or the factory firmware. Users must supply the appropriate ROMs to emulate an Amiga.",
         "Installation requires opening the case and modifies internal storage. The developers report testing a full backup and restoration to the factory system on real hardware. They have tried it on very few units, and tests for some NAND bad-block cases and operation under heat with the case closed remain outstanding. Make a full backup before considering installation.",
         "Trapdoor makes it possible to experiment with Debian on the same machine that boots Amiberry. At this stage it is a project for enthusiasts comfortable testing hardware. Results from other units and recovery tests will help assess whether it is ready for everyday use."
+      ],
+      "highlights": [
+        "version 1.0.0 of Trapdoor Linux",
+        "Debian 13",
+        "modifies internal storage"
       ]
     },
     "published_at": "2026-12-25",

@@ -24,6 +24,7 @@
       const match = (filter === 'all' || (filter === 'ai' && card.dataset.ai === 'true') || card.dataset.category === filter || (filter === 'console' && isConsole) || platform.includes(normalize(filter))) && normalize(card.innerText+' '+card.dataset.platform).includes(term);
       card.hidden=!match; if(match) visible++;
     }
+    for (const group of document.querySelectorAll('.date-group')) group.hidden = ![...group.querySelectorAll('.card')].some(card => !card.hidden);
     const empty=document.querySelector('#empty-results');
     if(empty) empty.hidden=visible!==0;
     const count=document.querySelector('#result-count');

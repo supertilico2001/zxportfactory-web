@@ -1,134 +1,28 @@
-/* Homepage-only refinement: compact magazine cover, clear editorial rhythm. */
-::selection{background:var(--accent);color:var(--ink)}
-
-.topbar>.wrap{min-height:38px}
-.masthead>.wrap{min-height:98px;padding-block:14px}
-.nav a{min-height:49px}
-.hero-grid{margin-top:24px;gap:20px;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr)}
-.hero{
-  min-height:450px;
-  background-position:65% center;
-  align-items:flex-end;
-}
-.hero::before{
-  background:linear-gradient(90deg,rgba(13,12,11,.94),rgba(17,16,15,.70) 34%,rgba(17,16,15,.13) 76%,transparent),
-    linear-gradient(0deg,rgba(9,8,6,.86),transparent 60%);
-}
-.hero-copy{padding:clamp(24px,3.2vw,42px);max-width:76%}
-.hero h1{font-size:clamp(52px,5.75vw,86px);line-height:.91;letter-spacing:0;text-wrap:balance}
-.hero p{font-size:17px;line-height:1.55;max-width:42ch;margin:16px 0 20px}
-.hero .button{min-height:48px}
-.brief{
-  display:flex;
-  flex-direction:column;
-  border-top-width:5px;
-  padding:18px 22px 10px;
-}
-.brief-head{padding-bottom:10px;gap:10px;align-items:flex-end}
-.brief-head h2{font-size:32px}
-.brief-head span{font-size:12px;white-space:nowrap}
-.brief-item{padding:13px 0;flex:1}
-.brief-item .meta{font-size:12px;line-height:1.35}
-.brief-item h3{font-size:25px;line-height:1.08;margin:6px 0 4px;text-wrap:pretty}
-.brief-item time{font-size:12px}
-.brief-item:last-child{padding-bottom:8px}
-.brief a:focus-visible,.card a:focus-visible{outline-color:#843329}
-.card-art:focus-visible{outline-color:var(--accent)}
-.section{margin-top:42px}
-.section-head{padding-bottom:10px;margin-bottom:16px;align-items:flex-end}
-.section-head h2{font-size:clamp(31px,3.25vw,44px);text-wrap:balance}
-.section-head a{min-height:44px;display:inline-flex;align-items:center;justify-content:flex-end;white-space:nowrap}
-.filters{gap:7px;margin-bottom:16px}
-.news-grid{gap:20px}
-.card{box-shadow:2px 2px 0 #594e3c}
-.card:hover{transform:translateY(-2px);box-shadow:3px 4px 0 #837050}
-.card-body{gap:10px;padding:20px}
-.card h3{font-size:clamp(26px,2.5vw,34px);line-height:1.1;text-wrap:pretty}
-.card p{line-height:1.58}
-.card-source a{min-height:44px;display:inline-flex;align-items:center}
-.platform-grid{gap:10px}
-.platform{min-height:108px;padding:18px 16px}
-.feature-stack .feature{padding:18px}
-.footer{margin-top:52px}
-
-@media(max-width:1100px){
-  .hero-grid{grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);gap:16px}
-  .hero-copy{max-width:94%;padding:28px}
-  .hero h1{font-size:clamp(55px,6.1vw,76px)}
-  .brief{padding:16px 18px 8px}
-  .brief-head{flex-wrap:wrap}
-  .brief-item h3{font-size:23px}
-}
-@media(max-width:800px){
-  .masthead>.wrap{min-height:88px}
-  .hero-grid{grid-template-columns:1fr;gap:16px;margin-top:18px}
-  .hero{min-height:370px;background-position:65% center}
-  .hero-copy{max-width:75%;padding:28px}
-  .hero h1{font-size:clamp(55px,9vw,76px)}
-  .brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px}
-  .brief-head{grid-column:1/-1}
-  .brief-item{padding:6px 10px 4px 0;border-right:1px solid var(--paper-line);border-bottom:0}
-  .brief-item h3{font-size:23px}
-  .brief-item:last-child{border-right:0;padding-bottom:4px;padding-right:0}
-  .section{margin-top:36px}
-  .news-grid{gap:16px}
-  .card-body{padding:17px}
-}
-@media(max-width:520px){
-  .topbar>.wrap{min-height:39px}
-  .masthead>.wrap{min-height:77px;padding-block:12px}
-  .brand-title{font-size:clamp(25px,7.6vw,38px)}
-  .brand small{margin-top:5px}
-  .nav.js-ready .menu-open{min-height:48px}
-  .hero-grid{margin-top:14px;gap:14px}
-  .hero{min-height:348px;background-position:66% 40%}
-  .hero::before{background:linear-gradient(0deg,rgba(14,12,9,.99),rgba(14,12,9,.87) 24%,rgba(16,14,11,.50) 66%,rgba(16,14,11,.06))}
-  .hero-copy{max-width:100%;padding:21px}
-  .hero h1{font-size:clamp(44px,11.8vw,60px);text-wrap:initial}
-  .hero p{font-size:16px;line-height:1.5;margin:13px 0 16px}
-  .hero .button{min-height:46px}
-  .brief{display:block;padding:15px 16px 6px}
-  .brief-head{align-items:baseline}
-  .brief-head h2{font-size:30px}
-  .brief-item{border-right:0;border-bottom:1px solid var(--paper-line);padding:11px 0}
-  .brief-item h3{font-size:24px;line-height:1.1}
-  .brief-item:last-child{padding-bottom:8px}
-  .section{margin-top:32px}
-  .section-head{gap:8px;margin-bottom:13px;padding-bottom:8px}
-  .section-head h2{font-size:32px;text-wrap:initial}
-  .section-head a{font-size:14px}
-  .filters{gap:6px;margin-bottom:15px}
-  .news-grid{grid-template-columns:1fr;gap:18px}
-  .card-body{padding:19px}
-  .card h3{font-size:31px}
-  .platform{min-height:104px;padding:15px 12px}
-  .feature-stack .feature{padding:16px}
-  .footer{margin-top:36px}
-}
-@media(max-width:350px){
-  .brand-title{font-size:25px}
-  .hero-copy{padding:18px}
-  .hero h1{font-size:43px}
-  .section-head h2{font-size:29px}
-}
-@media(prefers-reduced-motion:reduce){
-  .card:hover,.button:hover,.button:active{transform:none}
-}
-
-/* Compact Spectrum typography for the cover. */
-.hero h1{font-size:clamp(30px,3.7vw,48px);line-height:1.12;text-wrap:balance}
-.hero p{font-size:15px;max-width:42ch}
-.brief-head h2{font-size:21px}
-.brief-item h3{font-size:17px;line-height:1.28}
-.section-head h2{font-size:clamp(20px,2.1vw,29px)}
-.section-head a{white-space:normal;font-size:12px}
-.card h3{font-size:clamp(18px,1.65vw,23px);line-height:1.32}
-@media(max-width:800px){.hero h1{font-size:clamp(30px,5.2vw,43px)}.card h3{font-size:20px}}
-@media(max-width:520px){
- .brand-title{font-size:clamp(15px,4.7vw,20px)}
- .hero h1{font-size:clamp(27px,7vw,34px);text-wrap:balance}
- .hero p{font-size:14px}
- .brief-item h3{font-size:17px}
- .section-head h2{font-size:20px}
- .card h3{font-size:19px}
-}
+/* A news-first cover, with the original ZX masthead and a chronological feed. */
+.cover-section{margin-top:24px}
+.cover-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 14px}
+.cover-heading h1{font-size:clamp(24px,3vw,35px)}
+.cover-heading>a{color:var(--orange);font-size:14px;font-weight:600}
+.cover-mosaic{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.cover-mosaic .card{background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:none}
+.cover-mosaic .card:hover{transform:none;border-color:var(--orange);box-shadow:none}
+.cover-mosaic .card-art{border-bottom:2px solid var(--accent);aspect-ratio:16/9}
+.cover-mosaic .card-body{padding:22px;gap:12px}
+.cover-mosaic .card-meta{color:var(--muted)}
+.cover-mosaic .card-meta .category{color:var(--orange)}
+.cover-mosaic .card h2{font-size:clamp(25px,3vw,40px);line-height:1.16}
+.cover-mosaic .card h2 a:hover{color:var(--orange)}
+.cover-mosaic .card p{color:var(--muted);font-size:16px;line-height:1.6}
+.cover-mosaic .card-source{color:var(--muted);border-color:var(--line)}
+.cover-mosaic .card-source a{color:var(--orange)}
+.cover-secondary{display:grid;gap:18px;grid-template-rows:repeat(2,minmax(0,1fr))}
+.cover-secondary .card{display:grid;grid-template-columns:minmax(105px,40%) minmax(0,1fr)}
+.cover-secondary .card-art{height:100%;min-height:0;aspect-ratio:auto;border:0;border-right:2px solid var(--accent)}
+.cover-secondary .card-body{padding:16px;gap:7px}
+.cover-secondary .card h2{font-size:clamp(18px,1.8vw,23px)}
+.cover-secondary .card p{font-size:14px}
+.cover-secondary .card-source{padding-top:7px;font-size:11px}
+.cover-secondary .card-source a{font-size:13px}
+.section{margin-top:38px}
+@media(max-width:950px){.cover-mosaic{grid-template-columns:minmax(0,1fr)}.cover-secondary{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.cover-secondary .card{display:flex}.cover-secondary .card-art{height:auto;aspect-ratio:16/9;border-right:0;border-bottom:2px solid var(--accent)}}
+@media(max-width:580px){.cover-section{margin-top:18px}.cover-heading h1{font-size:25px}.cover-heading>a{font-size:13px}.cover-mosaic{gap:12px}.cover-mosaic .card-body{padding:16px}.cover-mosaic .card h2{font-size:27px}.cover-secondary{grid-template-columns:1fr;gap:12px}.cover-secondary .card{display:grid;grid-template-columns:112px minmax(0,1fr)}.cover-secondary .card-art{height:100%;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--accent)}.cover-secondary .card-body{padding:12px}.cover-secondary .card h2{font-size:18px}.cover-secondary .card p{font-size:14px}.section{margin-top:30px}}

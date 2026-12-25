@@ -491,3 +491,64 @@ h1,h2,h3{font-weight:400;line-height:1.2;letter-spacing:-.03em;text-wrap:pretty}
 .forum-footnote{font-size:11px;color:var(--muted);margin:18px 0 0;line-height:1.7}
 @media(max-width:900px){.forum-welcome{flex-direction:column;align-items:flex-start}.forum-layout{grid-template-columns:minmax(0,1fr)}.forum-side{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.forum-page{padding:18px 0 30px}.forum-welcome{padding:18px 16px}.forum-actions{width:100%;flex-direction:column}.forum-toolbar label{width:100%}.forum-toolbar input{width:100%}.forum-toolbar a{margin-left:0}.forum-table-head{grid-template-columns:1fr;}.forum-table-head span:last-child{display:none}.forum-row{grid-template-columns:40px minmax(0,1fr);padding:12px;gap:10px}.forum-symbol{width:36px;height:36px;font-size:9px}.forum-row .forum-activity,.forum-subrow .forum-activity{grid-column:2;padding-left:0;border:0}.forum-subrow{grid-template-columns:22px minmax(0,1fr);padding:10px 12px 10px 34px}.forum-side{grid-template-columns:1fr}.forum-row h3{font-size:15px}}
+
+/* Editorial redesign: readable press typography, the original pixel identity in the masthead. */
+@font-face{font-family:Epilogue;src:url('fonts/epilogue.woff') format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:Bitter;src:url('fonts/bitter.woff') format('woff');font-weight:100 900;font-display:swap}
+:root{--display:Epilogue,system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',monospace;--retro:'ZX Spectrum Unicode',monospace;--orange:#ffab69;--paper-orange:#9a440b}
+body{font-size:16px;line-height:1.6;letter-spacing:normal}
+h1,h2,h3{font-weight:700;line-height:1.22;letter-spacing:-.025em}
+.brand-title,.brand-title strong,.brand-mark{font-family:var(--retro);font-weight:400}
+.brand-title{letter-spacing:-.055em}
+.brand small{letter-spacing:.015em}
+.nav-links{gap:clamp(12px,1.3vw,20px)}
+.nav a,.search-open,.menu-open,.filter,.button,.button-secondary,.platform span{font-family:var(--body);font-weight:600;font-size:15px;letter-spacing:normal}
+.nav a{font-size:14px;min-height:48px}
+.topbar,.meta,.card-meta,.card-meta .category,.eyebrow,.studio-tag,.image-label,.card-source,.brief-item time{letter-spacing:0;font-family:var(--body);font-size:13px}
+.section-head h2{font-size:clamp(24px,2.4vw,33px);text-transform:none}
+.section-head a{font-size:14px;letter-spacing:0;font-weight:600}
+.page-head h1{font-size:clamp(30px,4vw,46px)}
+.article h1{font-size:clamp(30px,4vw,48px);line-height:1.16}
+.article .lead{font-size:19px;line-height:1.6}
+.article-body{font-family:Bitter,Georgia,serif;font-size:17px;line-height:1.85;letter-spacing:normal;padding:32px clamp(20px,4vw,48px);max-width:850px}
+.article-body p{margin:0 0 1.25em}
+.article-body p:last-child{margin-bottom:0}
+.article-body h2{font-family:var(--display);font-size:clamp(21px,2.2vw,27px);color:var(--paper-orange);line-height:1.35;letter-spacing:-.02em}
+.article-body a,.story-highlight{color:var(--paper-orange)}
+.story-highlight{font-weight:700}
+.prose{font-size:16px;line-height:1.75}
+.forum-welcome h1,.forum-section h2,.forum-row h3,.forum-subrow h3,.forum-side-card h2{letter-spacing:normal}
+.forum-row p,.forum-subrow p,.forum-side-card p,.forum-side-card li{font-size:14px}
+.forum-symbol{font-family:var(--retro)}
+.forum-row h3,.forum-subrow h3{line-height:1.35}
+.minor strong{font-weight:600}
+.editorial-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,290px);gap:30px;align-items:start}
+.editorial-layout>div{min-width:0}
+.news-feed{display:block}
+.date-group{margin-bottom:24px}
+.feed-date{font:600 14px/1.5 var(--body);color:var(--orange);border-bottom:1px solid var(--line);padding:0 0 9px;margin:0 0 4px;letter-spacing:.02em}
+.news-feed .card{display:grid;grid-template-columns:minmax(150px,30%) minmax(0,1fr);align-items:start;border:0;border-bottom:1px solid var(--line);padding:17px 0;gap:20px;background:none;color:var(--text);box-shadow:none}
+.news-feed .card:hover{transform:none;box-shadow:none}
+.news-feed .card-art{width:100%;border:1px solid var(--line);aspect-ratio:16/10;align-self:start}
+.news-feed .card-body{padding:0;gap:7px;min-width:0}
+.news-feed .card-meta{color:var(--muted);font-size:12px}
+.news-feed .card-meta .category{color:var(--orange);font-weight:600}
+.news-feed .card h3{font-size:clamp(19px,2vw,25px);line-height:1.26;letter-spacing:-.025em}
+.news-feed .card h3 a:hover{color:var(--orange)}
+.news-feed .card p{color:var(--muted);font-size:15px;line-height:1.55}
+.news-feed .card-source{color:var(--muted);padding-top:2px;border:0;font-size:12px;align-items:baseline}
+.news-feed .card-source .source-name{display:inline;margin:0 0 0 8px}
+.news-feed .card-source a{color:var(--orange);padding:4px 0;font-size:14px}
+.editorial-rail{display:grid;gap:16px}
+.rail-panel{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);padding:18px}
+.rail-panel h2{font-size:19px;margin:0 0 13px}
+.rail-panel p{font-size:15px;color:var(--muted);margin:0 0 14px}
+.rail-links{display:grid}
+.rail-links a{display:flex;justify-content:space-between;gap:8px;align-items:center;border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.rail-panel a:hover{color:var(--orange);text-decoration:underline}
+.rail-studio{border-top-color:var(--cyan)}
+.rail-studio>a,.rail-kicker{color:var(--orange);font-size:14px;font-weight:600}
+.rail-kicker{display:block;margin-bottom:8px}
+@media(max-width:900px){.editorial-layout{grid-template-columns:minmax(0,1fr);gap:22px}.editorial-rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media(max-width:580px){.editorial-rail{grid-template-columns:1fr}.news-feed .card{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:14px 0}.news-feed .card h3{font-size:18px}.news-feed .card p{font-size:14px}.news-feed .card-source{gap:5px}.news-feed .card-source .source-name{display:block;margin:0}.story-media .image-label{font-size:9px;padding:3px 4px;bottom:3px;right:3px}.article-body{font-size:16px;line-height:1.8;letter-spacing:normal;padding:24px 18px}.article .lead{font-size:17px}}
+@media(max-width:365px){.news-feed .card{grid-template-columns:88px minmax(0,1fr)}.news-feed .card h3{font-size:17px}}
