@@ -2577,5 +2577,383 @@
         "The update is applied with the hermes update command or by re-running the installer; on Docker and Hermes Cloud it is enough to pull the stable or latest image again. Desktop apps update through their own updater or by downloading the matching package, while the Microsoft Store build goes through the store. Full curated notes for the whole previous cycle will ship with version 1.2.0."
       ]
     }
+  },
+  {
+    "slug": "ghouls-n-ghosts-amiga-mvg",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "Commodore Amiga (ECS · AGA · CD32)",
+    "category": "ports",
+    "image": "ghouls-n-ghosts-amiga-mvg",
+    "source": "Modern Vintage Gamer (itch.io)",
+    "url": "https://modernvintagegamer.itch.io/ghouls-n-ghosts-amiga",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Indie Retro News",
+        "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-modern-vintage-gamer.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Ghouls 'n Ghosts llega a la Amiga ECS con el motor de Mega Drive",
+      "seo_title": "Ghouls 'n Ghosts para Amiga ECS, AGA y CD32",
+      "summary": "Dimitris Giannakis publica un port nativo del Ghouls 'n Ghosts de Mega Drive para Amiga ECS, AGA y CD32: la página no incluye el juego y hay que fabricar los discos con la ROM propia.",
+      "highlights": [
+        "el juego de Sega podía correr en un Amiga ECS con un 68000 a 7 MHz y 2 MB de memoria",
+        "dedica el quinto a la ventana de paralaje",
+        "sube de 42,53 a 46,96 al añadir 4 MB de memoria rápida"
+      ],
+      "subheadings": {
+        "1": "Tres ediciones y un constructor propio",
+        "3": "Qué corrige la versión 1.3"
+      },
+      "body": [
+        "El programador y divulgador Dimitris Giannakis, conocido como Modern Vintage Gamer, ha publicado una conversión nativa del Ghouls 'n Ghosts de Mega Drive para la familia Amiga. La página no reparte ningún binario del juego: el usuario descarga Ghoul Builder V1.3, una aplicación de Windows de 64 bits, y es ella la que fabrica los discos a partir de su propia ROM de Mega Drive, que el programa verifica antes de escribir nada. El objetivo declarado era comprobar si el juego de Sega podía correr en un Amiga ECS con un 68000 a 7 MHz y 2 MB de memoria a una velocidad digna, y el autor considera que lo ha conseguido, aunque con matices.",
+        "El constructor genera tres ediciones. La ECS funciona en cualquier Amiga de 68000 con 1 MB de chip y 1 MB de slow o 2 MB de chip; la AGA pide un A1200 o equivalente con 68020 y 2 MB de chip, y la de CD32 convierte el juego AGA en un disco compacto arrancable con control por mando y dieciséis pistas de audio. La versión ECS se queda en cinco planos de bits, 32 colores, y dedica el quinto a la ventana de paralaje, de modo que conserva el balanceo de los árboles y la lluvia del primer nivel. La AGA recurre al doble plano de juego y sacrifica algo de fidelidad de color a cambio de un ritmo casi perfecto: el autor probó una variante de seis planos y 64 colores y la descartó por lenta.",
+        "Las notas de versión incluyen medidas propias. En PAL, la media de fotogramas por segundo sube de 42,53 a 46,96 al añadir 4 MB de memoria rápida en un 68000 a 7 MHz, y el juego mantiene la banda sonora original de Tim Follin junto a la de Mega Drive, con soporte de PAL y NTSC en las tres ediciones. Los momentos más cargados siguen acusando el esfuerzo del procesador, sobre todo la avalancha de subjefes del nivel 5, y el autor lo asume como el precio de portar un juego de Mega Drive sin un chip gráfico equivalente al de Sega.",
+        "La versión 1.3 corrige el bloqueo que ocurría en la rueda giratoria de fuego a mitad del segundo nivel, y llega después de que la 1.2 añadiera la silueta del hechizo de lanza y comprimiera el ejecutable del primer disco. Los siete disquetes de 880 KB reparten el arranque, los cinco niveles y el desenlace con Loki, y también se pueden generar paquetes para disco duro y para WHDLoad.",
+        "La ficha del juego declara que el desarrollo ha contado con asistencia de inteligencia artificial en código y texto. Se trata de una conversión no oficial de un título de Capcom cuya adaptación a Mega Drive firmó Sega, y el autor recuerda que hay otros ports del mismo juego en marcha para Amiga, en concreto los de PC Engine y X68000 para AGA, con objetivos distintos al suyo, centrado en los usuarios de ECS."
+      ]
+    },
+    "en": {
+      "title": "Ghouls 'n Ghosts comes to ECS Amiga with the Mega Drive engine",
+      "seo_title": "Ghouls 'n Ghosts: Amiga ECS, AGA and CD32 port",
+      "summary": "Dimitris Giannakis releases a native port of Mega Drive's Ghouls 'n Ghosts for ECS, AGA and CD32 Amigas, built from the player's own ROM with a Windows tool.",
+      "highlights": [
+        "could run on an ECS Amiga with a 7 MHz 68000 and 2 MB of RAM",
+        "with the fifth reserved for the parallax window",
+        "rise from 42.53 to 46.96 when 4 MB of Fast RAM is added"
+      ],
+      "subheadings": {
+        "1": "Three editions and a builder of your own",
+        "3": "What version 1.3 fixes"
+      },
+      "body": [
+        "Programmer and video essayist Dimitris Giannakis, better known as Modern Vintage Gamer, has released a native conversion of Mega Drive's Ghouls 'n Ghosts for the Amiga family. The page ships no game binaries at all: players download Ghoul Builder V1.3, a 64-bit Windows application, and the tool builds the disks from their own Mega Drive ROM, which it checks before writing anything. The stated goal was to find out whether Sega's game could run on an ECS Amiga with a 7 MHz 68000 and 2 MB of RAM at a decent speed, and the author believes it does, with caveats.",
+        "The builder produces three editions. ECS runs on any 68000 Amiga with 1 MB chip plus 1 MB slow RAM or 2 MB chip RAM; AGA asks for an A1200 or equivalent with a 68020 and 2 MB chip RAM, and the CD32 build turns the AGA game into a bootable disc with pad controls and sixteen CD audio tracks. The ECS version stays in five bitplanes, 32 colours, with the fifth reserved for the parallax window, so Level 1 keeps its swaying trees and rain. AGA uses dual playfield mode and trades some colour fidelity for near-flawless speed: a six-bitplane, 64-colour test was dropped for being too slow.",
+        "The release notes include the author's own measurements. In PAL, average frames per second rise from 42.53 to 46.96 when 4 MB of Fast RAM is added to a 7 MHz 68000, and the game keeps Tim Follin's original Amiga soundtrack alongside the Mega Drive score, with PAL and NTSC support in all three editions. Busier moments still tax the processor, especially the notorious Level 5 sub-boss rush, which the author accepts as the price of porting a Mega Drive game without an equivalent graphics chip.",
+        "Version 1.3 fixes a crash at the rotating fire wheel midway through Level 2, and follows 1.2, which added Arthur's lance-spell silhouette and compressed the executable on disk 1. The seven 880 KB floppies split the boot, the five stages and the Loki ending, and the builder can also produce hard-drive and WHDLoad packages.",
+        "The game page declares that development used AI assistance for code and text. This is an unofficial conversion of a Capcom title whose Mega Drive port was handled by Sega, and the author notes that other Ghouls 'n Ghosts ports are in the works for the Amiga, namely PC Engine and X68000 versions for AGA with different goals from his ECS-focused release."
+      ]
+    }
+  },
+  {
+    "slug": "toki-c64-remastered",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "Commodore 64",
+    "category": "ports",
+    "image": "toki-c64-remastered",
+    "source": "Davide Bottino (itch.io)",
+    "url": "https://daves-retro-forge.itch.io/toki-c64-remastered",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Indie Retro News",
+        "url": "https://www.indieretronews.com/2026/12/toki-c64-remastered-another-big-hitter.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Toki C64 Remastered rehace la conversión de Ocean con 700 sprites nuevos",
+      "seo_title": "Toki C64 Remastered: la versión de Ocean, rehecha",
+      "summary": "Un equipo de la escena del Commodore 64 publica un remaster gratuito del Toki de Ocean de 1991, con sprites y fondos redibujados, la banda sonora del arcade en SID y cuatro niveles de dificultad.",
+      "highlights": [
+        "más de 700 sprites redibujados desde cero",
+        "pierde hasta un 70% de fotogramas descartados",
+        "una asistencia que los responsables declaran sin ambigüedad"
+      ],
+      "subheadings": {
+        "1": "Un juego casi nuevo por dentro",
+        "3": "Presentación, créditos y aviso legal"
+      },
+      "body": [
+        "El proyecto lo inició Davide Bottino, creador de juegos retro y periodista de Zzap! Italia, el 6 de febrero de 2023, y ya está disponible como descarga de precio libre en formato de cartucho EasyFlash para Commodore 64 PAL. No es una conversión nueva desde el arcade, sino una revisión a fondo de la versión que Ocean publicó en 1991: más de 700 sprites redibujados desde cero, fondos rehechos dentro del mismo número de piezas gráficas que el original y la textura del tercer nivel adaptada de la versión de NES.",
+        "El juego también cambia por dentro. El control admite dos botones, con el salto en el segundo, y disparo rápido al tocar el botón; las cajas de colisión se han reajustado fotograma a fotograma, los jefes de los niveles 1 y 2 están reescritos y algunos tramos de los niveles 3, 4 y 5 se han rediseñado. Se añaden cuatro niveles de dificultad, continuaciones ilimitadas y un desplazamiento que pierde hasta un 70% de fotogramas descartados en los tramos más cargados, además del rayo del quinto nivel que faltaba en la versión de 1991.",
+        "En el apartado sonoro, Aldo Chiummo, responsable de la música de A Pig Quest, ha convertido la banda sonora completa del arcade al chip SID junto a buena parte de los efectos. Con un solo SID el menú permite elegir entre música y efectos; con dos SID suenan a la vez. El cartucho funciona en VICE, en cartuchos Kung Fu Flash y Ultimate II+ y desde una unidad USB en el C64 Ultimate, y no hay soporte para máquinas NTSC.",
+        "La presentación se completa con la intro animada, el mapa entre niveles, la pantalla de continuación, el final con desfile de personajes y un menú de opciones. En los créditos de programación figuran herramientas de inteligencia artificial junto a los nombres de la escena que se fueron sumando al proyecto, una asistencia que los responsables declaran sin ambigüedad. El lanzamiento se presenta como un trabajo de aficionados hecho como homenaje y sin autorización de los titulares: Toki pertenece a Microids y la conversión de 1991 a Ocean Software.",
+        "Los autores mantienen un dosier interactivo en tokiremastered.davidebottino.it donde cada personaje, jefe y objeto del original se puede comparar con su versión nueva, animado con los datos del propio juego y con opción de verlo fotograma a fotograma."
+      ]
+    },
+    "en": {
+      "title": "Toki C64 Remastered rebuilds Ocean's 1991 conversion with 700 new sprites",
+      "seo_title": "Toki C64 Remastered: Ocean's conversion, rebuilt",
+      "summary": "A team of Commodore 64 scene coders releases a free remaster of Ocean's 1991 Toki, with redrawn sprites and backgrounds, the arcade soundtrack converted to SID and four difficulty levels.",
+      "highlights": [
+        "more than 700 sprites redrawn from scratch",
+        "with up to 70% fewer dropped frames",
+        "an assistance the authors state without ambiguity"
+      ],
+      "subheadings": {
+        "1": "Almost a new game underneath",
+        "3": "Presentation, credits and disclaimer"
+      },
+      "body": [
+        "The project was started by Davide Bottino, a retro game creator and Zzap! Italia journalist, on 6 February 2023, and is now available as a name-your-own-price download in EasyFlash cartridge format for PAL Commodore 64 machines. It is not a new conversion from the arcade, but a thorough overhaul of the version Ocean published in 1991: more than 700 sprites redrawn from scratch, backgrounds rebuilt within the same number of graphic tiles as the original and Level 3's texture adapted from the NES release.",
+        "The game also changes under the hood. Two-button controllers are supported, with the jump on the second button, and rapid fire when tapping the fire button; collision boxes were redone frame by frame, the Level 1 and 2 bosses were rewritten and sections of Levels 3, 4 and 5 were redesigned. Four difficulty levels, unlimited continues and smoother scrolling are in, with up to 70% fewer dropped frames in the busiest sections, plus the Level 5 lightning that the 1991 version was missing.",
+        "On the audio side, Aldo Chiummo, who wrote the music for A Pig Quest, has converted the complete arcade soundtrack to the SID chip along with most of the sound effects. With a single SID the options menu lets players choose between music and effects; with a second SID both play together. The cartridge runs in VICE, on Kung Fu Flash and Ultimate II+ cartridges and from a USB stick on the C64 Ultimate, and NTSC machines are not supported.",
+        "The presentation now includes the animated intro, the map between levels, the continue screen, the ending with the character parade and an options menu. The coding credits list AI tools next to the scene coders who joined the project over time, an assistance the authors state without ambiguity. The release is presented as a fan-made tribute, not authorised by the rights holders: Toki belongs to Microids and the 1991 conversion to Ocean Software.",
+        "The authors keep an interactive dossier at tokiremastered.davidebottino.it where every original character, boss and item can be compared with its new version, animated with the game's own data and with a frame-by-frame option."
+      ]
+    }
+  },
+  {
+    "slug": "msxdev26-fight-hard",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "MSX1",
+    "category": "homebrew",
+    "image": "msxdev26-fight-hard",
+    "source": "MSXdev",
+    "url": "https://www.msxdev.org/2026/12/24/msxdev26-34-fight-hard/",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Fight Hard, entrada 34 de MSXdev26, lleva la lucha uno contra uno al MSX1",
+      "seo_title": "Fight Hard: MSXdev26 suma un juego de lucha para MSX1",
+      "summary": "El concurso MSXdev26 recibe su entrada número 34, un juego de combates uno contra uno para MSX1 de 32 KB firmado por Nicola Brogelli y descargable gratis.",
+      "highlights": [
+        "un juego de combates para MSX1 firmado por Nicola Brogelli",
+        "Street Fighter nunca llegó de forma oficial a la plataforma",
+        "se financian con donaciones"
+      ],
+      "subheadings": {
+        "1": "Inspiración en los clásicos del género",
+        "3": "Un certamen con dos décadas de recorrido"
+      },
+      "body": [
+        "El concurso MSXdev26 ha recibido su entrada número 34: Fight Hard, un juego de combates para MSX1 firmado por Nicola Brogelli que ocupa 32 KB de cartucho y funciona en máquinas con 16 KB de memoria. La propuesta es un combate uno contra uno, contra la máquina o entre dos jugadores, con torneo y varios niveles de dificultad que llegan hasta un modo extremo para quien quiera más castigo.",
+        "El repertorio de golpes incluye jab, puñetazo directo, uppercut, patada alta y patada recta, y el jugador elige luchador antes de cada combate. En la ficha del concurso se recuerda que el género apenas tuvo presencia en MSX porque Street Fighter nunca llegó de forma oficial a la plataforma, y que la intención del autor es cubrir ese hueco con controles simples y asaltos rápidos.",
+        "El binario se puede descargar desde la propia entrada del concurso y también se puede jugar en el navegador a través de The File-Hunter o desde la aplicación de MSXdev. Como el resto de participantes, la entrada opta a los premios del certamen, que se financian con donaciones y con el patrocinio de recompensas físicas.",
+        "MSXdev es el concurso de referencia para el desarrollo casero en la familia MSX y encadena ediciones desde 2004. Cada entrega se publica en su web con ficha técnica, capturas y descarga, y esta trigésimo cuarta llegó el 24 de diciembre con el certamen todavía abierto a más participantes."
+      ]
+    },
+    "en": {
+      "title": "Fight Hard, MSXdev26 entry 34, brings one-on-one fighting to MSX1",
+      "seo_title": "Fight Hard joins MSXdev26 with an MSX1 fighter",
+      "summary": "MSXdev26 receives its 34th entry, a 32 KB one-on-one fighting game for MSX1 by Nicola Brogelli, free to download and playable online.",
+      "highlights": [
+        "a fighting game for MSX1 by Nicola Brogelli",
+        "Street Fighter was never officially released for the platform",
+        "which are funded by donations"
+      ],
+      "subheadings": {
+        "1": "Drawn from the genre's classics",
+        "3": "A contest with two decades behind it"
+      },
+      "body": [
+        "MSXdev26 has taken delivery of its 34th entry: Fight Hard, a fighting game for MSX1 by Nicola Brogelli that fits in a 32 KB cartridge and runs on machines with 16 KB of memory. It offers one-on-one bouts against the computer or a second player, a tournament mode and several difficulty levels, up to an extra-hard setting for those who want more punishment.",
+        "The move list includes jabs, straight punches, uppercuts, high kicks and straight kicks, and players pick their fighter before each bout. The contest entry notes that the genre barely existed on MSX because Street Fighter was never officially released for the platform, and that the author set out to fill that gap with simple controls and quick rounds.",
+        "The binary can be downloaded from the contest entry itself and played in the browser through The File-Hunter or from the MSXdev games app. Like every other participant, the entry competes for the contest prizes, which are funded by donations and by physical rewards from sponsors.",
+        "MSXdev is the reference contest for homebrew development on the MSX family and has run editions since 2004. Each entry is published on its website with technical details, screenshots and a download, and this 34th one arrived on 24 December with the contest still open to more participants."
+      ]
+    }
+  },
+  {
+    "slug": "lotus-neo-atari-8bit",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "Atari 8-bit (XL/XE)",
+    "category": "ports",
+    "image": "lotus-neo-atari-8bit",
+    "source": "Marek «Poison» Pešout (AtariAge)",
+    "url": "https://forums.atariage.com/topic/395919-lotus-neo-rc1-new-racing-game-128kb-by-poison-ai-asisted/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Atariteca",
+        "url": "https://www.atariteca.net.pe/2026/12/lotus-neo-lleva-las-carreras-de-lotus.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Lotus Neo lleva Lotus Esprit Turbo Challenge al Atari 8-bit con intro cinematográfica",
+      "seo_title": "Lotus Neo: Lotus Esprit Turbo Challenge en Atari 8-bit",
+      "summary": "Marek «Poison» Pešout publica la primera candidata de Lotus Neo, una adaptación mejorada de Lotus Esprit Turbo Challenge para Atari XL/XE con 32 carreras, intro de 18 escenas y desarrollo asistido por IA.",
+      "highlights": [
+        "18 escenas animadas con estética de cómic",
+        "32 carreras repartidas en tres campeonatos más un modo de práctica",
+        "pide pruebas en hardware real"
+      ],
+      "subheadings": {
+        "1": "Intro, motor y contenido",
+        "3": "Requisitos y pruebas pendientes"
+      },
+      "body": [
+        "Marek Pešout, conocido en la escena como Poison y con más de tres décadas componiendo para el chip POKEY, ha publicado la primera candidata de Lotus Neo, su adaptación mejorada de Lotus Esprit Turbo Challenge para los Atari XL/XE. Es su primer proyecto de desarrollo de videojuegos y el anuncio está firmado como conversión asistida por inteligencia artificial, dentro del subforo de desarrollo con IA de AtariAge.",
+        "La pieza más llamativa es una intro cinematográfica compuesta por 18 escenas animadas con estética de cómic y aire de cine negro, narración con voz digitalizada y efectos de sonido propios, todo ejecutado en el propio hardware del Atari 8-bit. El motor de carreras se ha reescrito por completo, con colinas y curvas dinámicas y sensación de perspectiva, y el contenido incluye 32 carreras repartidas en tres campeonatos más un modo de práctica.",
+        "Los gráficos se han rehecho casi por entero: coches, animaciones, objetos de la cuneta y obstáculos, además de diez diseños distintos de salpicadero con instrumentos animados y ecualizadores de música. Se pueden elegir juegos de horizontes originales o nuevos, y hay pantallas nuevas de título, menús, vista previa de circuitos, resultados y podio, con transiciones de fundido.",
+        "La banda sonora parte de la versión de Atari ST y se ha adaptado para el POKEY, con efectos nuevos y detección automática de una segunda unidad para configuraciones estéreo. La inteligencia de los rivales, la física de colisiones y el sistema de repostaje también se han retocado, y se han añadido tabla de récords y estadísticas de carrera. Para repostar hay que frenar y detenerse en el lado derecho de la carretera, en las zonas marcadas con carteles de GAS.",
+        "El juego exige un Atari XL/XE con al menos 128 KB de memoria, norma PAL y un cartucho AtariMax de 1 MB del tipo CAR 42, con el POKEY estéreo como opción. El autor lo da por completo en funciones y pide pruebas en hardware real: busca comentarios sobre compatibilidad, rendimiento, jugabilidad y calidad de sonido antes de cerrar la versión final."
+      ]
+    },
+    "en": {
+      "title": "Lotus Neo brings Lotus Esprit Turbo Challenge to the Atari 8-bit with a cinematic intro",
+      "seo_title": "Lotus Neo: Lotus Esprit Turbo Challenge on Atari 8-bit",
+      "summary": "Marek «Poison» Pešout releases the first release candidate of Lotus Neo, an enhanced Atari XL/XE adaptation of Lotus Esprit Turbo Challenge with 32 races, an 18-scene intro and AI-assisted development.",
+      "highlights": [
+        "18 animated comic-book scenes with a film noir mood",
+        "32 races across three championships plus a practice mode",
+        "asking for testing on real hardware"
+      ],
+      "subheadings": {
+        "1": "Intro, engine and content",
+        "3": "Requirements and pending tests"
+      },
+      "body": [
+        "Marek Pešout, known in the scene as Poison and with more than three decades of composing for the POKEY chip, has published the first release candidate of Lotus Neo, his enhanced adaptation of Lotus Esprit Turbo Challenge for Atari XL/XE machines. It is his first game development project, and the announcement is signed as an AI-assisted conversion inside AtariAge's AI development sub-forum.",
+        "The standout piece is a cinematic intro made of 18 animated comic-book scenes with a film noir mood, digitised voice narration and custom sound effects, all running on the Atari 8-bit hardware itself. The racing engine has been completely redesigned, with dynamic hills and curves and a sense of perspective, and the content includes 32 races across three championships plus a practice mode.",
+        "The visuals have been almost entirely redrawn: cars, animations, roadside objects and hazards, plus ten different dashboard designs with animated instruments and music equalisers. Players can pick original or brand-new horizon sets, and there are new title, menu, track preview, results and podium screens with fade transitions.",
+        "The soundtrack is based on the Atari ST version and has been adapted for POKEY, with new sound effects and automatic detection of a second chip for stereo setups. Opponent AI, collision physics and the refuelling system have also been reworked, and high scores and race statistics have been added. To refuel, drivers must slow down and stop on the right-hand side of the road in areas marked with GAS signs.",
+        "The game requires an Atari XL/XE with at least 128 KB of RAM, PAL video and a 1 MB AtariMax cartridge of type CAR 42, with stereo POKEY optional. The author considers it feature-complete and is asking for testing on real hardware: he wants feedback on compatibility, performance, gameplay and sound quality before finalising the release."
+      ]
+    }
+  },
+  {
+    "slug": "karen-on-board-gx4000",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25",
+    "platform": "Amstrad GX4000 / CPC Plus",
+    "category": "homebrew",
+    "image": "karen-on-board-gx4000",
+    "source": "MLH (itch.io)",
+    "url": "https://mlh199.itch.io/karen-on-board-amstrad",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "MLH · Cosmic Spark (itch.io)",
+        "url": "https://mlh199.itch.io/cosmic-spark"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Karen on Board estrena el GX4000 con un taxi sin techo y una pasajera insufrible",
+      "seo_title": "Karen on Board: nuevo juego de conducción para GX4000",
+      "summary": "MLH publica Karen on Board, un juego de conducción arcade para Amstrad GX4000 con 26 fases, ocho finales y el objetivo de llevar a una pasajera exigente por la costa antes de que se acabe el tiempo.",
+      "highlights": [
+        "un cartucho completo de 512 KB al precio mínimo de un dólar",
+        "26 fases y ocho finales distintos",
+        "para los gráficos y las pruebas"
+      ],
+      "subheadings": {
+        "1": "Tres mundos y un epílogo",
+        "3": "Dos cartuchos en un solo día"
+      },
+      "body": [
+        "El desarrollador MLH ha publicado Karen on Board, un juego de conducción arcade para el Amstrad GX4000 que se distribuye como un cartucho completo de 512 KB al precio mínimo de un dólar. La premisa es tan simple como el título: se conduce un taxi descapotable y la pasajera, Karen, no deja de comentarlo. El objetivo es llevarla por la costa antes de que se agote el reloj, eligiendo camino en cada bifurcación y procurando que no pierda la paciencia.",
+        "El juego se divide en tres mundos y un epílogo. El primero recorre la costa, con playas, amapolas, acantilados de creta, campos de lavanda, un castillo y un embarcadero con feria. El segundo repite los mismos lugares de noche, y el tercero plantea la vuelta a casa en plena Navidad, con nieve cayendo, carreteras resbaladizas y comercios que cierran a las seis. Hay un cuarto tramo, un año después, que solo se desbloquea llegando al final.",
+        "La estructura suma 26 fases y ocho finales distintos, con tres melodías en la radio del taxi, cambio manual o automático, cuatro niveles de dificultad que llegan hasta muy difícil y las quejas de Karen locutadas durante el trayecto. El control se limita a izquierda y derecha para girar, el primer botón de disparo para acelerar y el segundo para frenar; en modo manual, arriba y abajo cambian de marcha.",
+        "El mismo autor publicó el mismo día otro cartucho para GX4000, Cosmic Spark, de género de acción, con lo que el catálogo casero de la consola de Amstrad suma dos lanzamientos en una sola jornada. En la ficha del juego se declara que se han usado herramientas de inteligencia artificial para los gráficos y las pruebas."
+      ]
+    },
+    "en": {
+      "title": "Karen on Board brings a roofless taxi and an impossible passenger to the GX4000",
+      "seo_title": "Karen on Board: new Amstrad GX4000 driving game",
+      "summary": "MLH releases Karen on Board, an arcade driving game for the Amstrad GX4000 with 26 stages, eight endings and the job of getting a demanding passenger down the coast before time runs out.",
+      "highlights": [
+        "a full 512 KB cartridge at a minimum price of one dollar",
+        "26 stages and eight different endings",
+        "for graphics and testing"
+      ],
+      "subheadings": {
+        "1": "Three worlds and an epilogue",
+        "3": "Two cartridges in a single day"
+      },
+      "body": [
+        "Developer MLH has released Karen on Board, an arcade driving game for the Amstrad GX4000 distributed as a full 512 KB cartridge at a minimum price of one dollar. The premise is as simple as the title: you drive a roofless taxi and the passenger, Karen, keeps pointing that out. The job is to get her down the coast before the clock runs out, picking a road at every fork and trying to keep her patience intact.",
+        "The game is split into three worlds plus an epilogue. The first covers the coast, with beaches, poppies, chalk cliffs, lavender fields, a castle and a funfair pier. The second repeats the same places after dark, and the third stages the drive home during the Christmas rush, with falling snow, slippery roads and shops shutting at six. A fourth stretch, one year later, only unlocks once you get there.",
+        "The structure adds up to 26 stages and eight different endings, with three tunes on the taxi radio, manual or automatic gears, four difficulty levels up to very hard and Karen's spoken complaints during the trip. Controls are limited to left and right for steering, the first fire button to accelerate and the second to brake; in manual mode, up and down shift gears.",
+        "The same author published another GX4000 cartridge the same day, the action game Cosmic Spark, which takes Amstrad's console homebrew catalogue to two releases in a single day. The game listing declares that AI tools were used for graphics and testing."
+      ]
+    }
+  },
+  {
+    "slug": "vice-3-11",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "Commodore 8 bits (C64 · C128 · VIC-20 · PET · Plus/4)",
+    "category": "emulation",
+    "image": "vice-3-11",
+    "source": "VICE Team",
+    "url": "https://vice-emu.sourceforge.io/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "VICE-Team · versión 3.11.0 en GitHub",
+        "url": "https://github.com/VICE-Team/svn-mirror/releases/tag/3.11.0"
+      },
+      {
+        "name": "Emu-France · lista de cambios",
+        "url": "https://www.emu-france.com/news/146754-ordi-vice-v3-11-0/"
+      }
+    ],
+    "topics": [
+      "emulation",
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "VICE 3.11 estrena el diálogo de mandos en su interfaz GTK y devuelve reSIDfp",
+      "seo_title": "VICE 3.11: mandos en el menú y regreso de reSIDfp",
+      "summary": "El emulador de Commodore de 8 bits VICE llega a la versión 3.11 con un diálogo para asignar botones de mando, perfiles para controladores habituales, hasta diez chips SID y el regreso de reSIDfp.",
+      "highlights": [
+        "un diálogo para asignar botones y direcciones de los mandos modernos",
+        "eleva a diez el número máximo de chips SID",
+        "la emulación del módem de radio paquete Digicom/Baycom"
+      ],
+      "subheadings": {
+        "1": "Perfiles de mando y cambios en SDL",
+        "3": "Unidades de disco y carga automática"
+      },
+      "body": [
+        "El equipo de VICE ha publicado la versión 3.11 de su emulador de la familia Commodore de 8 bits, disponible para Windows de 64 bits con interfaz GTK3 o SDL2, para macOS en Apple Silicon e Intel y como código fuente, además de paquetes DEB para Linux. La nota de versión destaca una novedad muy pedida: la interfaz GTK3 incorpora por fin un diálogo para asignar botones y direcciones de los mandos modernos, algo que en la 3.10 había que resolver editando un perfil a mano.",
+        "El proyecto acompaña ese diálogo con archivos de mapeo para varios controladores habituales, guardados en el directorio data/joymaps, e invita a los usuarios a enviar los suyos si el suyo no está cubierto. En la variante SDL también se ha reordenado la interfaz de asignación: los botones y sus correspondencias se muestran siempre completos, el nombre no cambia al seleccionar otro mando y se añaden opciones de paletas y de cargar y guardar mapas. Además, la entrada del mando se sigue leyendo en pausa, de modo que un botón configurado puede sacar al emulador de ese estado.",
+        "El apartado de sonido trae el regreso de reSIDfp, ahora a partir de la librería libresidfp del repositorio de Leandros, y eleva a diez el número máximo de chips SID, corrigiendo la salida de audio cuando había más de cuatro activos y permitiendo elegir un modelo distinto para cada chip adicional. También se han corregido varios fallos de USBSID y se ha recuperado la emulación del teclado de piano del cartucho SFX Sound Expander.",
+        "En las unidades de disco se ha reescrito la lógica de reposo, con modos que ahora funcionan como se esperaba, y cuando hay más de una unidad activa se ejecutan instrucción a instrucción por turnos, lo que permite la comunicación entre unidades. Hay correcciones en la 1541, la 1571 y la unidad de cinta 1520, y la carga automática estrena la opción de línea de comandos -keybuf-after-load para decidir cuándo se rellena el búfer de teclado.",
+        "En el Commodore 64 se añaden la emulación del módem de radio paquete Digicom/Baycom, el soporte del cartucho Magic Desk Plus y ajustes en el mapeo de memoria de la MAX Machine. El proyecto también ha trasladado su repositorio de código a SourceForge y pide ayuda a desarrolladores de Windows y macOS para seguir corrigiendo los problemas relacionados con los mandos."
+      ]
+    },
+    "en": {
+      "title": "VICE 3.11 adds a controller mapping dialog to its GTK build and brings back reSIDfp",
+      "seo_title": "VICE 3.11: controller setup and reSIDfp return",
+      "summary": "The VICE 8-bit Commodore emulator reaches version 3.11 with a dialog for mapping modern controllers, profiles for common gamepads, up to ten SID chips and the return of reSIDfp.",
+      "highlights": [
+        "a dialog for assigning buttons and directions on modern controllers",
+        "the maximum number of SID chips rises to ten",
+        "emulation of the Digicom/Baycom packet radio modem"
+      ],
+      "subheadings": {
+        "1": "Controller profiles and SDL changes",
+        "3": "Disk drives and autostart"
+      },
+      "body": [
+        "The VICE team has released version 3.11 of its emulator for the 8-bit Commodore family, available for 64-bit Windows with either a GTK3 or SDL2 interface, for Apple Silicon and Intel Macs and as source code, plus DEB packages for Linux. The release notes highlight a long-requested feature: the GTK3 interface finally includes a dialog for assigning buttons and directions on modern controllers, something 3.10 users had to solve by editing a profile by hand.",
+        "The project ships that dialog alongside mapping files for several common controllers, kept in the data/joymaps directory, and invites users to send in their own if their pad is not covered. The SDL build also reworks the mapping interface: buttons and their assignments are always shown in full, the naming no longer changes when another controller is selected and paddles plus load/save mapping options are added. Controller input is also polled while paused, so a mapped button can take the emulator out of that state.",
+        "On the audio side, reSIDfp is back, now built on the libresidfp library from Leandros' repository, and the maximum number of SID chips rises to ten, fixing audio output when more than four were enabled and allowing a different SID model per extra chip. Several USBSID bugs have been fixed and emulation of the SFX Sound Expander piano keyboard cartridge has been restored.",
+        "The drive idle logic has been refactored, with all modes now behaving as intended, and when more than one drive is enabled they run instruction by instruction in round robin, which makes drive-to-drive communication possible. There are fixes for the 1541, the 1571 and the 1520 datasette, and autostart gains a -keybuf-after-load command line option to decide when the keyboard buffer is filled.",
+        "On the Commodore 64, the release adds emulation of the Digicom/Baycom packet radio modem, support for the Magic Desk Plus cartridge and fixes for MAX Machine memory mapping quirks. The project has also moved its source repository to SourceForge and is asking for Windows and macOS developers to help keep fixing controller-related issues."
+      ]
+    }
   }
 ]
