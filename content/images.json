@@ -648,5 +648,23 @@
     "sha256": "6fe1cf7680449a1988f05a5a4db3f7e5125731a94eb56f920e2075648022f761",
     "width": 1200,
     "height": 600
+  },
+  "resident-evil-amiga-1200": {
+    "subject_slug": "resident-evil-amiga-1200",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://caviarseries.itch.io/resident-evil-amiga",
+    "url": "https://img.itch.zone/aW1nLzM0ODE4OTY3LnBuZw==/original/B%2FFOIx.png",
+    "credit": "Slider & Wolfman · ZX Port Factory (juego original © Capcom)",
+    "alt_es": "Pantalla de título de Resident Evil en la ficha de la conversión para Amiga 1200",
+    "alt_en": "Resident Evil title screen from the Amiga 1200 conversion listing",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Vista previa og:image declarada en la ficha de itch.io del propio equipo. Revisada visualmente y enlazada al origen, sin copiarla al repositorio.",
+    "sha256": "dcea2b09d24f083a5b6276337655c2b38e8802abb23556cb380e916a583162ea",
+    "width": 630,
+    "height": 500
   }
 }

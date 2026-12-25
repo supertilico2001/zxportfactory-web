@@ -2285,5 +2285,62 @@
         "per-tool controls"
       ]
     }
+  },
+  {
+    "slug": "resident-evil-amiga-1200",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25",
+    "platform": "Commodore Amiga 1200 AGA",
+    "category": "ports",
+    "image": "resident-evil-amiga-1200",
+    "source": "Slider & Wolfman · ZX Port Factory",
+    "url": "https://caviarseries.itch.io/resident-evil-amiga",
+    "status": "published",
+    "topics": [
+      "development",
+      "studio"
+    ],
+    "es": {
+      "title": "Resident Evil llega al Amiga 1200 como regalo de Navidad",
+      "seo_title": "Resident Evil llega al Amiga 1200",
+      "summary": "Slider & Wolfman publican una conversión no oficial para Amiga AGA. Requiere una copia propia de la edición estadounidense del juego de PC.",
+      "subheadings": {
+        "1": "Cómo se ha adaptado al 68030",
+        "3": "Qué necesitas para jugar"
+      },
+      "highlights": [
+        "regalo de Navidad",
+        "detalle de los personajes",
+        "copia propia de la edición estadounidense"
+      ],
+      "body": [
+        "Slider & Wolfman han publicado el 25 de diciembre su conversión no oficial de Resident Evil para Amiga 1200 AGA. Es el regalo de Navidad de ZX Port Factory para la comunidad Amiga y para los seguidores del clásico de terror de Capcom. Se puede explorar la mansión Spencer con Jill Valentine o Chris Redfield, como en el juego de 1996.",
+        "Uno de los retos del equipo fue conservar el aspecto y el ritmo del original con los recursos de un Amiga acelerado. Para reducir el trabajo durante la partida, el equipo preparó de antemano los fondos, las máscaras de los escenarios, efectos sonoros y algunas posturas de los enemigos, y los dejó en disco. Eso permite dedicar más tiempo a representar los elementos en movimiento.",
+        "El menú gráfico ofrece cuatro perfiles: AUTO, LOW, MEDIUM y HIGH. El modo automático ajusta el detalle de los personajes según el rendimiento de cada escena. Los fondos, las puertas y los objetos mantienen el mismo aspecto al cambiar de perfil. La tecla F muestra los fotogramas por segundo y el nivel de detalle activo, de modo que cada jugador puede comprobar qué ajuste le funciona mejor.",
+        "La ficha indica un Amiga 1200 o compatible AGA en PAL, un 68030 a 50 MHz y 8 MB de Fast RAM. Se recomienda Kickstart 3.1 y no se requiere FPU. El juego necesita unos 465 MB libres en disco, más 242 MB si se añaden los vídeos opcionales. En FS-UAE, el equipo comprobó la entrada al comedor con ambos personajes usando Kickstart 3.1. Con la ROM interna de AROS observó errores gráficos al entrar con Jill.",
+        "Para instalar la conversión necesitas una copia propia de la edición estadounidense de Resident Evil para PC de 1996. La carpeta USA del original se añade por separado porque no está incluida en la descarga. El juego está en inglés y las instrucciones, en español e inglés. La ficha de itch.io reúne la descarga y los pasos de instalación. El equipo quiere conocer cómo os va en vuestro Amiga o emulador y espera que disfrutéis del regalo."
+      ]
+    },
+    "en": {
+      "title": "Resident Evil for Amiga 1200 is a Christmas gift for horror fans",
+      "seo_title": "Resident Evil arrives on Amiga 1200",
+      "summary": "Slider & Wolfman have released an unofficial Amiga AGA conversion. You’ll need your own copy of the original US PC edition.",
+      "subheadings": {
+        "1": "Adapting the game to a 68030",
+        "3": "What you need to play"
+      },
+      "highlights": [
+        "Christmas gift",
+        "character detail",
+        "your own copy of the original US PC edition"
+      ],
+      "body": [
+        "Slider & Wolfman released their unofficial Amiga 1200 AGA conversion of Resident Evil on 25 December. The project is ZX Port Factory’s Christmas gift to Amiga users and fans of Capcom’s survival horror classic. Players can explore the Spencer Mansion as Jill Valentine or Chris Redfield, as in the 1996 game.",
+        "One of the team’s challenges was retaining the look and pace of the original within the limits of an accelerated Amiga. To reduce the work done during play, the developers prepared the backgrounds, scenery masks, sound effects and some enemy poses ahead of time and stored them on disk. That leaves more time for drawing the moving elements.",
+        "The graphics menu offers four presets: AUTO, LOW, MEDIUM and HIGH. The automatic preset changes character detail according to how each scene runs. Backgrounds, doors and objects keep their appearance across the presets. Pressing F displays the frame rate and the active detail level, so players can see how the settings behave on their own setup.",
+        "The listing specifies a PAL Amiga 1200 or compatible AGA system with a 50 MHz 68030 and 8 MB of Fast RAM. Kickstart 3.1 is recommended. An FPU is not required. Allow roughly 465 MB of disk space, plus 242 MB for optional videos. The developers checked that both characters could enter the dining room in FS-UAE using Kickstart 3.1. Using the built-in AROS ROM, they observed graphical glitches when Jill entered.",
+        "Installing the conversion requires your own copy of the original US PC edition of Resident Evil from 1996. Copy the original USA folder separately, as it is not included in the conversion download. The game is in English and the instructions are available in Spanish and English. The itch.io page has the download and installation steps. The team would love to hear how it runs on your Amiga or emulator and hopes you enjoy the gift."
+      ]
+    }
   }
 ]
