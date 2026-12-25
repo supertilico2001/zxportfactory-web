@@ -2097,5 +2097,59 @@
         "No large language models were used"
       ]
     }
+  },
+  {
+    "slug": "xilotron-beta-0-5",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25",
+    "platform": "Windows · Android · Meta Quest 3 / 3S",
+    "category": "news",
+    "image": "xilotron-beta-0-5",
+    "source": "Alucine Soft",
+    "url": "https://altair28.github.io/xilotron/",
+    "status": "published",
+    "topics": [
+      "development"
+    ],
+    "es": {
+      "title": "Xilotrón entra en beta con un final jugable y estrena versión XR",
+      "seo_title": "Xilotrón Beta 0.5: final y XR",
+      "summary": "El arcade espacial de Alucine Soft se puede jugar de principio a fin y añade una recreativa de realidad mixta para Meta Quest 3 y 3S.",
+      "subheadings": {
+        "1": "THORAX y un desenlace para la quinta fase",
+        "3": "Una recreativa en el salón"
+      },
+      "body": [
+        "Alucine Soft ha dado por cerrada la fase alfa de Xilotrón. Con la Beta 0.5, su arcade espacial de desplazamiento lateral se puede jugar de principio a fin. La nueva secuencia arranca al vencer al Coloso de Vharak y cierra el recorrido de cinco fases. El estudio ofrece descargas para Windows y Android, además de una edición de realidad mixta para Meta Quest 3 y Quest 3S.",
+        "La quinta fase incorpora a THORAX, un miniboss que aparece antes del Coloso. El combate final estrena efectos para el ataque de plasma y una entrada que hace temblar la pantalla con cada pisada. El viaje de regreso lleva un tema musical nuevo y los créditos muestran imágenes de las cinco fases. El estudio también recoge ajustes de dificultad, retoques gráficos y correcciones de errores.",
+        "Las bombas pasan a infligir 40 puntos de daño y pueden despejar el plasma del primer superboss. También pueden eliminar de golpe una formación de interceptores esmeralda mientras entra en pantalla. El momento de soltar la bomba cobra así más peso cuando coinciden proyectiles y enemigos.",
+        "En la edición XR puedes colocar una máquina recreativa virtual en tu habitación, cambiar su tamaño y guardar la posición. Se puede jugar con la palanca y los botones virtuales, con mandos Touch o con un mando Xbox por Bluetooth. Los asteroides y fragmentos pueden traspasar el plano de la pantalla y las luces de la máquina reaccionan a la música. La web oficial reúne las descargas y las notas completas de la beta."
+      ],
+      "highlights": [
+        "se puede jugar de principio a fin",
+        "40 puntos de daño",
+        "máquina recreativa virtual"
+      ]
+    },
+    "en": {
+      "title": "Xilotrón enters beta with a playable ending and a new XR edition",
+      "seo_title": "Xilotrón Beta 0.5 adds an ending and XR",
+      "summary": "Alucine Soft’s space shooter is now playable from start to finish, with a mixed-reality arcade cabinet for Meta Quest 3 and 3S.",
+      "subheadings": {
+        "1": "THORAX and a proper finale for stage five",
+        "3": "An arcade cabinet in your living room"
+      },
+      "body": [
+        "Alucine Soft has wrapped up the alpha phase of Xilotrón. Beta 0.5 makes the side-scrolling space shooter playable from start to finish. Defeating the Colossus of Vharak now triggers an ending sequence, completing the five-stage run. The studio offers downloads for Windows and Android, alongside a mixed-reality edition for Meta Quest 3 and Quest 3S.",
+        "Stage five gains THORAX, a miniboss who shows up before the Colossus. The final fight adds new visual effects to the boss’s plasma attack, while its footsteps shake the screen as it enters. There is also new music for the return journey and a credits sequence featuring images from all five stages. The studio lists difficulty adjustments, graphical improvements and bug fixes.",
+        "Bombs now deal 40 points of damage and can clear plasma shots fired by the first major boss. A well-timed blast can also wipe out an entire formation of emerald interceptors as they enter the screen. That gives players another reason to save a bomb for the moment when enemy fire and incoming ships overlap.",
+        "The XR edition lets you place a virtual arcade cabinet in your room, resize it and save its position. Players can use the virtual stick and buttons, Touch controllers or a Bluetooth Xbox controller. Asteroids and debris can move beyond the cabinet’s screen, and its lighting reacts to the soundtrack. The developer’s website has the downloads and complete beta notes."
+      ],
+      "highlights": [
+        "playable from start to finish",
+        "40 points of damage",
+        "virtual arcade cabinet"
+      ]
+    }
   }
 ]

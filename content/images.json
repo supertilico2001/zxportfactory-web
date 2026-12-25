@@ -595,5 +595,22 @@
     "sha256": "975721fa1c6eb9b860b1d5a2c3c0198e7b56c503d796baf78ee169ba38106456",
     "width": 398,
     "height": 225
+  },
+  "xilotron-beta-0-5": {
+    "subject_slug": "xilotron-beta-0-5",
+    "kind": "editorial_illustration",
+    "relation": "related",
+    "page": "https://altair28.github.io/xilotron/",
+    "local": "assets/news/xilotron-beta-0-5.webp",
+    "credit": "Caviar Series",
+    "alt_es": "Gráfica de Xilotrón Beta 0.5 con un visor estilizado y las plataformas de la beta",
+    "alt_en": "Xilotrón Beta 0.5 graphic with a stylised headset and the beta platforms",
+    "rights_basis": "original_caviar_series_editorial_illustration",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Gráfica editorial original basada en el anuncio de la beta. No utiliza recursos del juego ni reproduce una captura.",
+    "sha256": "f99d4c4683b2a2d295636e8a9ee0ec4a493fa9867b534c351dbc20c8cbb89400",
+    "width": 1200,
+    "height": 675
   }
 }
