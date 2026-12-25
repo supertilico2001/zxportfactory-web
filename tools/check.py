@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re, json, posixpath
 from image_policy import validate_images
+from publication import publication_key
 from archive import archive_count,archive_route,archive_slice
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
@@ -35,9 +36,7 @@ def expected_visual(story,rel_page):
     return posixpath.relpath(im['local'],str(rel_page.parent)) if im.get('local') else im['url']
 pages={page.resolve():parse(page) for page in ROOT.rglob('*.html')}
 for prefix in ('','en/'):
-    # El orden editorial es el de build.py: primero lo último publicado
-    # (published_at y, dentro del día, orden de alta en content/news.json).
-    ordered=sorted(stories,key=lambda a:(a.get('published_at') or a['date'],_pos[a['slug']]),reverse=True)
+    ordered=sorted(stories,key=lambda a:publication_key(a,_pos[a['slug']]),reverse=True)
     for n in range(1,archive_count(ordered)+1):
         archive=Path(prefix+archive_route(n)+'index.html')
         actual=pages[(ROOT/archive).resolve()].story_visuals

@@ -2,11 +2,12 @@
 """Build a static, bilingual editorial website. Only published records are rendered."""
 from pathlib import Path
 import json, html, shutil, posixpath, hashlib, re
-from datetime import date
+from datetime import date, datetime, timezone
 from xml.etree import ElementTree as ET
-from email.utils import formatdate
+from email.utils import format_datetime
 from urllib.parse import urlencode
 from image_policy import validate_images
+from publication import local_publication, publication, publication_day as pubday, publication_key
 from forum import render_forum
 from archive import PAGE_SIZE, archive_route, archive_count, archive_slice
 
@@ -17,15 +18,12 @@ REPO='https://github.com/supertilico2001/zxportfactory-web'
 FORUM=REPO+'/discussions'
 ITCH='https://caviarseries.itch.io/'
 ITCH_CATALOGUE=ITCH+'zx-port-factory'
-# Orden editorial: lo último PUBLICADO va primero. Manda la fecha de publicación
-# (published_at) y, dentro del mismo día, el orden en que se dio de alta en
-# content/news.json (las noticias se añaden al final). Así una noticia de un asunto
-# antiguo publicada hoy no se hunde por detrás de otras del mismo día.
 _raw=json.loads((ROOT/'content/news.json').read_text())
-_pubpos={a['slug']:i for i,a in enumerate(_raw)}
-def pubday(a):return a.get('published_at') or a['date']
-def pubkey(a):return (pubday(a),_pubpos.get(a['slug'],-1))
-items=sorted([a for a in _raw if a['status']=='published'],key=pubkey,reverse=True)
+items=[a for _,a in sorted(
+    ((i,a) for i,a in enumerate(_raw) if a['status']=='published'),
+    key=lambda row: publication_key(row[1],row[0]),
+    reverse=True,
+)]
 images=json.loads((ROOT/'content/images.json').read_text())
 sources=json.loads((ROOT/'content/sources.json').read_text())
 music=[m for m in json.loads((ROOT/'content/music.json').read_text()) if m.get('status')=='published']
@@ -64,6 +62,14 @@ def date_fmt(lang,d):
     v=date.fromisoformat(d)
     m=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'] if lang=='es' else ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
     return f'{v.day} {m[v.month-1]} {v.year}'
+def publication_label(lang, story):
+    value = local_publication(story)
+    if not isinstance(value, datetime):
+        return date_fmt(lang, value.isoformat())
+    day = date_fmt(lang, value.date().isoformat())
+    clock = value.strftime('%H:%M %Z')
+    return f'<time datetime="{esc(story["published_at"])}">{day} {tr(lang, "a las", "at")} {clock}</time>'
+
 def date_full(lang,d):
     v=date.fromisoformat(d)
     return date_fmt(lang,d)
@@ -188,7 +194,11 @@ def card(lang,a,fd,heading="h3"):
     # A source-declared social preview is a link to that exact source, not a local copy.
     art_target=im["page"] if im["kind"]=="source_preview" else target
     art_action=tr(lang,"Abrir la fuente","Open source") if im["kind"]=="source_preview" else tr(lang,"Leer noticia","Read story")
-    return f'''<article class="card" data-ai="{str(bool(a.get('ai_assisted'))).lower()}" data-category="{esc(a["category"])}" data-platform="{esc(a["platform"])}" data-topics="{esc(" ".join(a.get("topics",[])))}"><a class="card-art story-media" href="{esc(art_target)}" rel="noopener noreferrer" aria-label="{art_action}: {esc(a[lang]["title"])}">{visual(lang,im,fd)}<span class="image-label">{image_label(lang,im)} ↗</span></a><div class="card-body"><div class="card-meta"><span class="category">{cat(lang,a["category"])}</span><span>{esc(a["platform"])}</span>{ai_label}</div><{heading}><a href="{target}">{esc(a[lang]["title"])}</a></{heading}><p>{esc(a[lang]["summary"])}</p><div class="card-source"><span><time datetime="{a["date"]}">{date_fmt(lang,a["date"])}</time><span class="source-name">{esc(a["source"])}</span></span><a href="{target}" aria-label="{tr(lang,"Leer","Read")}: {esc(a[lang]["title"])}">{tr(lang,"Leer","Read")} →</a></div></div></article>'''
+    if isinstance(publication(a), datetime):
+        card_date = publication_label(lang,a)
+    else:
+        card_date = f'<time datetime="{a["date"]}">{date_fmt(lang,a["date"])}</time>'
+    return f'''<article class="card" data-ai="{str(bool(a.get('ai_assisted'))).lower()}" data-category="{esc(a["category"])}" data-platform="{esc(a["platform"])}" data-topics="{esc(" ".join(a.get("topics",[])))}"><a class="card-art story-media" href="{esc(art_target)}" rel="noopener noreferrer" aria-label="{art_action}: {esc(a[lang]["title"])}">{visual(lang,im,fd)}<span class="image-label">{image_label(lang,im)} ↗</span></a><div class="card-body"><div class="card-meta"><span class="category">{cat(lang,a["category"])}</span><span>{esc(a["platform"])}</span>{ai_label}</div><{heading}><a href="{target}">{esc(a[lang]["title"])}</a></{heading}><p>{esc(a[lang]["summary"])}</p><div class="card-source"><span>{card_date}<span class="source-name">{esc(a["source"])}</span></span><a href="{target}" aria-label="{tr(lang,"Leer","Read")}: {esc(a[lang]["title"])}">{tr(lang,"Leer","Read")} →</a></div></div></article>'''
 def filters(lang):
     groups = [
         ('Retro', 'Retro', ('games', 'ports', 'homebrew', 'hardware', 'arcade')),
@@ -306,7 +316,7 @@ for lang in ('es','en'):
     # Real crawlable pages; search fetches the complete archive only when needed.
     archive_dir=route(lang,'news/').rstrip('/')
     total=archive_count(items)
-    archive_index=[{'slug':a['slug'],'date':a['date'],'day':date_fmt(lang,a['date']),
+    archive_index=[{'slug':a['slug'],'date':pubday(a),'day':date_fmt(lang,pubday(a)),
         'category':a['category'],'platform':a['platform'],'topics':a.get('topics',[]),
         'ai':bool(a.get('ai_assisted')),'text':a[lang]['title']+' '+a[lang]['summary']+' '+a['source']+' '+a['platform'],
         'html':card(lang,a,archive_dir)} for a in items]
@@ -407,19 +417,26 @@ for lang in ('es','en'):
         ai_label=f' / <span class="category">{cat(lang,"ai")}</span>' if a.get('ai_assisted') else ''
         extra=''.join(f'<li><a href="{esc(q["url"])}" rel="noopener noreferrer">{esc(q["name"])} ↗</a></li>' for q in a.get('related_sources',[]))
         extra=f'<p><strong>{tr(lang,"Más fuentes","Further sources")}</strong></p><ul>{extra}</ul>' if extra else ''
-        published=f' · {tr(lang,"Publicado","Published")}: {date_fmt(lang,a["published_at"])}' if a.get('published_at') else ''
+        published=f' · {tr(lang,"Publicado","Published")}: {publication_label(lang,a)}' if a.get('published_at') else ''
         body=f'''<article class="article"><div class="meta"><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias","News")}</a> / <span class="category">{cat(lang,a["category"])}</span> / {esc(a["platform"])}{ai_label}</div><h1>{esc(a[lang]["title"])}</h1><p class="lead">{esc(a[lang]["summary"])}</p><div class="meta">{tr(lang,"Fecha de la fuente","Source date")}: {date_fmt(lang,a["date"])}{published} · {readtime} · {tr(lang,"Fuente:","Source:")} {esc(a["source"])}</div>{story_figure(lang,im,fd)}<div class="article-body">{paras}</div><div class="source-box"><strong>{tr(lang,"Fuente original","Original source")}</strong><p><a href="{esc(a["url"])}" rel="noopener noreferrer">{esc(a["source"])} — {tr(lang,"Leer noticia original","Read original story")} ↗</a></p>{extra}</div><a class="button-secondary" href="{lr(lang,fd,"community/")}">{tr(lang,"Comentar en el foro","Discuss in the forum")} →</a></article>'''
         body+=retelia_banner(lang,fd,'article')
         related=sorted((b for b in items if b['slug']!=a['slug']),key=lambda b:(b['platform']==a['platform'],b['category']==a['category'],b['date']),reverse=True)[:3]
         if related:
             body+=f'<section class="section prose"><h2>{tr(lang,"Sigue explorando la escena retro","Keep exploring the retro scene")}</h2><ul>'+''.join(f'<li><a href="{lr(lang,fd,"news/"+b["slug"]+"/")}">{esc(b[lang]["title"])}</a> · {esc(b["platform"])}</li>' for b in related)+'</ul></section>'
         page(lang,r,a[lang]['title'],a[lang]['summary'],body,story=a)
+    dc='http://purl.org/dc/elements/1.1/'
+    ET.register_namespace('dc',dc)
     rss=ET.Element('rss',{'version':'2.0'});chan=ET.SubElement(rss,'channel')
     for k,v in [('title','Caviar Series'),('link',BASE+route(lang)),('description',tr(lang,'Noticias retro e IA','Retro and AI news')),('language',lang)]:ET.SubElement(chan,k).text=v
     for a in items:
         i=ET.SubElement(chan,'item')
         u=BASE+route(lang,'news/'+a['slug']+'/')
-        for k,v in [('title',a[lang]['title']),('link',u),('guid',u),('description',a[lang]['summary']),('pubDate',date.fromisoformat(a.get('published_at',a['date'])).strftime('%a, %d %b %Y 00:00:00 GMT'))]:ET.SubElement(i,k).text=v
+        for k,v in [('title',a[lang]['title']),('link',u),('guid',u),('description',a[lang]['summary'])]:ET.SubElement(i,k).text=v
+        value=publication(a)
+        if isinstance(value,datetime):
+            ET.SubElement(i,'pubDate').text=format_datetime(value.astimezone(timezone.utc),usegmt=True)
+        else:
+            ET.SubElement(i,f'{{{dc}}}date').text=value.isoformat()
     write(route(lang,'feed.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss,encoding='unicode'))
 (OUT/'assets').mkdir(parents=True,exist_ok=True)
 for f in ('style.css','app.js','home.css','retelia.css','archive-filters.css','archive-filters.js'):shutil.copyfile(ROOT/'src'/f,OUT/'assets'/f)
