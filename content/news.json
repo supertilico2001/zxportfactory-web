@@ -1941,5 +1941,161 @@
         "AI assistance with Codex"
       ]
     }
+  },
+  {
+    "slug": "monkey-island-c64-casi-listo",
+    "date": "2026-12-23",
+    "published_at": "2026-12-25",
+    "platform": "Commodore 64",
+    "category": "ports",
+    "image": "monkey-island-c64-casi-listo",
+    "source": "Joachim Ljunggren (The Sarge) · Pixeldust",
+    "url": "https://pixeldust.se/",
+    "status": "published",
+    "topics": [
+      "development"
+    ],
+    "related_sources": [
+      {
+        "name": "Anuncio del autor en X (23 dic 2026)",
+        "url": "https://x.com/j_ljunggren/status/2135758532603510854"
+      },
+      {
+        "name": "Indie Retro News · el proyecto para C64",
+        "url": "https://www.indieretronews.com/2026/12/the-secret-of-monkey-island-project-for.html"
+      },
+      {
+        "name": "RetroManiac · la conversión encara su recta final",
+        "url": "https://www.retromaniacmagazine.com/2026/12/la-conversion-no-oficial-de-monkey.html"
+      },
+      {
+        "name": "Retro Game Wire · Monkey Island C64 conversion nears completion",
+        "url": "https://retrogamewire.com/monkey-island-c64-conversion-nears-completion/"
+      },
+      {
+        "name": "The Secret of Monkey Island (Lucasfilm Games, 1990) · referencia",
+        "url": "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island"
+      }
+    ],
+    "es": {
+      "title": "The Secret of Monkey Island para Commodore 64: todo el pixel art está terminado",
+      "seo_title": "Monkey Island para C64: arte terminado",
+      "summary": "El equipo de la conversión no oficial de «The Secret of Monkey Island» para Commodore 64 da por terminado el arte y trabaja en los silencios del original.",
+      "subheadings": {
+        "1": "Tres personas y un clásico de 1990",
+        "3": "Qué queda por hacer",
+        "5": "Un proyecto no oficial"
+      },
+      "body": [
+        "El 23 de diciembre de 2026, Joachim Ljunggren —conocido en la escena como The Sarge— anunció en su cuenta de X que la conversión no oficial de «The Secret of Monkey Island» para Commodore 64 está prácticamente lista. En su mensaje resumió el estado del trabajo: todo el pixel art está hecho, quedan detalles menores de código y la mayor parte del esfuerzo que resta se dedica a rellenar los silencios del juego original.",
+        "Firmado por tres personas, el proyecto se muestra en público desde mediados de 2024. Ljunggren dibuja a mano cada escenario, animación y personaje para adaptarlos al hardware de 8 bits; Andreas Larsson, Jackasser, se ocupa del código, y Benni Dibb, Nordischsound, de la música. El original lo publicó Lucasfilm Games en 1990: una aventura gráfica construida sobre el motor SCUMM que se convirtió en referencia del género. La ironía del proyecto salta a la vista, porque SCUMM nació precisamente en los microordenadores de 8 bits y Monkey Island nunca tuvo versión oficial para el Commodore 64.",
+        "Trasladar una aventura de ese tamaño a una máquina con 64 kilobytes de memoria y disquetera no es un ejercicio de conversión rutinario: obliga a redibujar gráficos, comprimir recursos y reorganizar pantallas. Eso explica por qué el trabajo se ha alargado varios años y por qué cada avance se sigue con atención en la escena del C64.",
+        "Lo que queda está acotado. Además de los ajustes de código que el autor califica de menores, el grueso pendiente es sonoro: el juego original dejaba muchos momentos sin música ni efectos, y el equipo quiere cubrirlos con ambiente para que la máquina no suene vacía. No hay una fecha de lanzamiento publicada; el anuncio se despide con un «feliz Navidad» del equipo, sin comprometer un día concreto.",
+        "La cobertura que rodea al anuncio añade matices. Indie Retro News describe una aventura ya recorrible desde el arranque hasta los créditos, con remates pendientes, y RetroManiac sitúa el proyecto en su recta final. Ninguna de esas publicaciones ofrece una fecha de estreno, y el autor tampoco la ha dado.",
+        "Como toda conversión no oficial, el proyecto no cuenta con una autorización expresa del titular de los derechos del juego original, y el equipo no ha anunciado condiciones de distribución. Cuando llegue el lanzamiento lo publicaremos con las condiciones que fijen sus autores. Caviar Series no ha probado ni distribuido el juego.",
+        "Los avances se publican en la cuenta de X de Joachim Ljunggren y en la web de su estudio, Pixeldust, donde el proyecto figura entre sus trabajos de pixel art. Ahí aparecerán los enlaces de descarga cuando el equipo los publique."
+      ],
+      "highlights": [
+        "todo el pixel art está hecho",
+        "rellenar los silencios del juego original",
+        "No hay una fecha de lanzamiento"
+      ]
+    },
+    "en": {
+      "title": "The Secret of Monkey Island for the Commodore 64: all the pixel art is finished",
+      "seo_title": "Monkey Island for C64: the art is done",
+      "summary": "The team behind the unofficial Commodore 64 conversion of «The Secret of Monkey Island» says the artwork is finished, with ambience and minor code work left.",
+      "subheadings": {
+        "1": "Three people and a 1990 classic",
+        "3": "What is left to do",
+        "5": "An unofficial project"
+      },
+      "body": [
+        "On 23 December 2026 Joachim Ljunggren, known in the scene as The Sarge, announced on his X account that the unofficial Commodore 64 conversion of «The Secret of Monkey Island» is almost ready. His message summarised the state of the work: all the pixel art is done, some minor code items remain, and most of the effort still to come goes into filling the silent parts of the original game.",
+        "The project is the work of three people and has been shown publicly since mid-2024. Ljunggren hand-draws every backdrop, animation and character to fit 8-bit hardware; Andreas Larsson, Jackasser, handles the code, and Benni Dibb, Nordischsound, writes the music. Lucasfilm Games published the original in 1990: a point-and-click adventure built on the SCUMM engine that became a reference point for the genre. The irony is hard to miss, because SCUMM was born on 8-bit micros while Monkey Island never saw an official Commodore 64 release.",
+        "Moving an adventure of that size onto a machine with 64 kilobytes of memory and a floppy drive is no routine conversion: it forces the team to redraw graphics, compress assets and reorganise screens. That is why the effort has stretched over several years, and why every update is followed closely in the C64 scene.",
+        "What remains is limited in scope. Beyond the code fixes the author calls minor, most of the pending work is audio: the original left many moments without music or effects, and the team intends to cover them with ambience so the machine does not sound empty. No release date has been announced; the message signs off with a Merry Christmas from the Monkey Island team and no commitment to a specific day.",
+        "Coverage around the announcement adds detail. Indie Retro News describes an adventure already playable from the opening to the credits with finishing touches pending, and RetroManiac places the project in its final stretch. Neither outlet reports a launch date, and the author has not given one either.",
+        "Like any unofficial conversion, the project has no express authorisation from the owner of the original game's rights, and the team has not announced distribution terms. When the release arrives we will report it under the conditions its authors set. Caviar Series has neither tested nor distributed the game.",
+        "Progress is posted on Joachim Ljunggren's X account and on the website of his studio, Pixeldust, where the project appears among his pixel-art work. Download links will appear there once the team publishes them."
+      ],
+      "highlights": [
+        "all the pixel art is done",
+        "filling the silent parts of the original game",
+        "No release date has been announced"
+      ]
+    }
+  },
+  {
+    "slug": "yu-no-saturn-parche-ingles",
+    "date": "2026-12-24",
+    "published_at": "2026-12-25",
+    "platform": "Sega Saturn",
+    "category": "preservation",
+    "image": "yu-no-saturn-parche-ingles",
+    "source": "AKONTECH · RHDI (Romhack.ing)",
+    "url": "https://romhack.ing/database/content/entry/snRzv1oPRDiSDQ75sjNXHg/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english",
+    "status": "published",
+    "topics": [
+      "preservation"
+    ],
+    "related_sources": [
+      {
+        "name": "SEGA Saturn, SHIRO! · Fan Translation of Yu-No Comes to Saturn Version",
+        "url": "https://www.segasaturnshiro.com/2026/12/24/fan-translation-of-yu-no-comes-to-saturn-version/"
+      },
+      {
+        "name": "Retro Game Wire · Yu-No gets English fan translation on Sega Saturn",
+        "url": "https://retrogamewire.com/yu-no-gets-english-fan-translation-on-sega-saturn/"
+      }
+    ],
+    "es": {
+      "title": "Yu-No recibe una traducción al inglés para Sega Saturn sin recurrir a modelos de lenguaje",
+      "seo_title": "Yu-No en inglés para Saturn",
+      "summary": "AKONTECH publica el parche 1.0 que traduce al inglés la versión de Sega Saturn de Yu-No, con la banda sonora de PC-98 y mejoras de calidad.",
+      "subheadings": {
+        "1": "De TLWiki al Saturn",
+        "3": "Mejoras de calidad de vida",
+        "4": "Una traducción sin modelos de lenguaje"
+      },
+      "body": [
+        "El 24 de diciembre de 2026, el grupo AKONTECH publicó la versión 1.0 de un parche de traducción al inglés para la versión de Sega Saturn de «Kono Yo no Hate de Koi o Utau Shoujo Yu-No». Se distribuye como archivos xdelta que se aplican con Delta Patcher, uno por cada disco y pista de la edición japonesa, y su ficha está en RHDI, la base de datos de Romhack.ing, que registra la publicación el 24 de diciembre de 2026 y la etiqueta como traducción completa.",
+        "El texto parte en su mayor parte de la traducción que TLWiki realizó en 2011 para la versión de Windows del juego. Como el port de Saturn incluye líneas nuevas y diferencias respecto a Windows y PC-98, AKONTECH añadió ediciones propias y recurrió a una persona adicional para traducir lo que faltaba; el grupo explica en los créditos que esa persona pidió que su nombre no apareciera por ninguna parte.",
+        "Yu-No es una referencia de la novela visual japonesa. ELF lo publicó para PC-98 en diciembre de 1996; un año después llegó a Saturn y en diciembre de 2000 pasó a Windows. En 2019 recibió una localización oficial al inglés en Steam con el título «YU-NO: A girl who chants love at the bound of this world», además de versiones japonesas para PlayStation 4 y Vita en 2017 y para Switch en 2019. La edición de Saturn nunca se publicó fuera de Japón, que es justo lo que cubre este trabajo, despedido con una felicitación por el 30 aniversario del original.",
+        "El parche no se limita al idioma. Incluye la banda sonora de PC-98 con ajustes de volumen propios, sube el volumen de la música por defecto, reduce de forma notable los tiempos de carga y amplía el registro de diálogo para que conserve todas las líneas y no solo las que tienen voz. También permite ver los puntos interactivos mientras se juega y cambia el salto de texto con el ratón: el botón central muestra las zonas activas y mantener pulsado el derecho acelera el texto. Con mando, el botón Y cumple la función del botón central.",
+        "En la descripción del parche se lee una frase explícita: «No large language models were used for any purpose in development of this patch, including programming». Dicho en castellano: no se utilizaron modelos de lenguaje grandes en ningún aspecto del desarrollo, tampoco en la programación. Es una declaración de los autores que Caviar Series no ha auditado, pero importa en un momento en el que abundan las traducciones de aficionados generadas con traducción automática: aquí el punto de partida es un trabajo humano de 2011 y las líneas añadidas se encargaron a una persona.",
+        "No es el primer intento. Según SEGA Saturn, SHIRO!, un miembro de SegaXtreme llamado Deadsnare estudió el año pasado cómo insertar la traducción de TLWiki en la versión de Saturn, pero el trabajo nunca llegó a completarse. La versión que ahora se publica se presenta como una traducción terminada.",
+        "Como es habitual en este tipo de proyectos, no se distribuye el juego: solo los archivos de parcheo, que exigen una copia propia de los discos japoneses de Saturn. Caviar Series no ha probado el parche ni distribuye el juego original. La ficha en RHDI reúne las instrucciones, las capturas y el registro de la versión 1.0."
+      ],
+      "highlights": [
+        "un parche de traducción al inglés",
+        "la banda sonora de PC-98",
+        "no se utilizaron modelos de lenguaje grandes"
+      ]
+    },
+    "en": {
+      "title": "Yu-No gets an English translation for the Sega Saturn with no language models involved",
+      "seo_title": "Yu-No in English for Saturn",
+      "summary": "AKONTECH releases version 1.0 of a patch translating the Sega Saturn version of Yu-No into English, with the PC-98 soundtrack and quality-of-life changes.",
+      "subheadings": {
+        "1": "From TLWiki to the Saturn",
+        "3": "Quality-of-life changes",
+        "4": "A translation without language models"
+      },
+      "body": [
+        "On 24 December 2026 the group AKONTECH released version 1.0 of an English translation patch for the Sega Saturn version of «Kono Yo no Hate de Koi o Utau Shoujo Yu-No». It ships as xdelta files applied with Delta Patcher, one per disc and track of the Japanese edition, and its page lives on RHDI, Romhack.ing's database, which records the release on 24 December 2026 and tags it as a complete translation.",
+        "The text is largely a port of the translation TLWiki produced in 2011 for the Windows version. Because the Saturn port contains new lines and differences from the Windows and PC-98 releases, AKONTECH added edits of its own and brought in an extra translator for what was missing; the credits note that this person asked not to have their name attached anywhere.",
+        "Yu-No is a landmark Japanese visual novel. ELF published it for the PC-98 in December 1996; it reached the Saturn a year later and moved to Windows in December 2000. In 2019 it received an official English localisation on Steam as «YU-NO: A girl who chants love at the bound of this world», along with Japanese PlayStation 4 and Vita versions in 2017 and a Switch release in 2019. The Saturn edition never shipped outside Japan, which is what this work addresses; the group signs off wishing the original a happy 30th anniversary.",
+        "The patch is more than a language swap. It includes the PC-98 soundtrack with its own volume settings, raises the music volume by default, cuts load times substantially and expands the dialogue backlog so it keeps every line rather than only voiced ones. It also lets you see interactable hotspots while playing and changes mouse text-skipping: the middle button shows the active areas and holding the right button speeds up the text. On a controller, the Y button does the middle-button job.",
+        "The patch description carries one explicit sentence: «No large language models were used for any purpose in development of this patch, including programming». That is the authors' own statement and Caviar Series has not audited it, but it matters at a time when fan translations increasingly lean on machine translation: here the starting point is human work from 2011 and the added lines were commissioned from a person.",
+        "It is not the first attempt. According to SEGA Saturn, SHIRO!, a SegaXtreme member called Deadsnare looked into inserting TLWiki's translation into the Saturn version last year, but the work was never completed. The release now published presents itself as a finished translation.",
+        "As usual with projects of this kind, the game itself is not distributed: only the patch files, which require your own copy of the Japanese Saturn discs. Caviar Series has not tested the patch and does not distribute the original game. The RHDI page collects the instructions, the screenshots and the version 1.0 record."
+      ],
+      "highlights": [
+        "an English translation patch",
+        "the PC-98 soundtrack",
+        "No large language models were used"
+      ]
+    }
   }
 ]

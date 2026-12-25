@@ -559,5 +559,41 @@
     "sha256": "124d46a73ddf80bd8c6937f84e71fc5f509e53a1b7b9a63860263beee9dbaadb",
     "width": 630,
     "height": 500
+  },
+  "monkey-island-c64-casi-listo": {
+    "subject_slug": "monkey-island-c64-casi-listo",
+    "kind": "source_preview",
+    "origin": "report",
+    "relation": "exact",
+    "page": "https://www.indieretronews.com/2026/12/the-secret-of-monkey-island-project-for.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB_S6CkRBvHTP_-Jw7YY5NcPY152pk6oqsKOOC_3bAaIwLytQwU7GfWnBVTmWMAbsXegRXCM-Xqjw7l2OFYE_xf5R6_MUeSOVs8_5VCNY5g6U0-eG3A7RPdtP-k57lHUIJ15yR2txMFP9gT6d5ms3pfxQv7GbePhVrzO_l0uCAKiNQwZQBEbDh6txenDE/w1200-h630-p-k-no-nu/secret.jpg",
+    "credit": "Indie Retro News · arte de título del proyecto Monkey Island para Commodore 64",
+    "alt_es": "Arte de título en pixel art publicado con la cobertura del proyecto de conversión de The Secret of Monkey Island para Commodore 64",
+    "alt_en": "Pixel-art title artwork published with the coverage of the Commodore 64 conversion project for The Secret of Monkey Island",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Open Graph image declared by the linked source for its report on this project. Reviewed with vision: pixel-art title lettering over a nocturnal volcanic landscape, as published by the report; it is not presented as a capture of a running build. Linked from the origin, not copied into the repository.",
+    "sha256": "b513a6d1c632fbd622c8d12d241fb4f9832737831f55ad0cfdd3ea689597fc34",
+    "width": 1024,
+    "height": 630
+  },
+  "yu-no-saturn-parche-ingles": {
+    "subject_slug": "yu-no-saturn-parche-ingles",
+    "kind": "source_preview",
+    "origin": "report",
+    "relation": "exact",
+    "page": "https://www.segasaturnshiro.com/2026/12/24/fan-translation-of-yu-no-comes-to-saturn-version/",
+    "url": "https://i0.wp.com/www.segasaturnshiro.com/wp-content/uploads/2026/12/YuNoEnglish_banner.png?fit=398%2C225&ssl=1",
+    "credit": "AKONTECH · cartel del parche en inglés de YU-NO, publicado por SEGA Saturn, SHIRO!",
+    "alt_es": "Cartel del parche de traducción al inglés de YU-NO para Sega Saturn, con el título del juego, su lema en inglés y el rótulo English Patch",
+    "alt_en": "Banner for the English translation patch of YU-NO for the Sega Saturn, showing the game title, its English tagline and the words English Patch",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-25",
+    "evidence": "Open Graph image declared by the linked source for its report on this release. Reviewed with vision: it is the patch group's own bilingual banner announcing the English patch, not a screenshot of the game running. Linked from the origin, not copied into the repository.",
+    "sha256": "975721fa1c6eb9b860b1d5a2c3c0198e7b56c503d796baf78ee169ba38106456",
+    "width": 398,
+    "height": 225
   }
 }
