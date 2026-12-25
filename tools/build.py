@@ -110,7 +110,7 @@ def header(lang,r,fd):
 <nav class="nav" aria-label="{tr(lang,"Navegación principal","Main navigation")}"><div class="wrap"><button class="menu-open" type="button" aria-controls="primary-links" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span>{tr(lang,"Menú","Menu")}</button><div class="nav-links" id="primary-links">{navhtml}</div><button class="search-open" data-search-open><span class="search-icon" aria-hidden="true"></span>{tr(lang,"Buscar","Search")}</button></div></nav>
 <dialog id="search-dialog" class="search-dialog"><button class="close" type="button" aria-label="{tr(lang,"Cerrar","Close")}" data-close>×</button><h2>{tr(lang,"Busca en Caviar Series","Search Caviar Series")}</h2><form action="{lr(lang,fd,"news/")}" method="get"><input name="q" type="search" aria-label="{tr(lang,"Buscar noticias","Search stories")}" placeholder="{tr(lang,"Juego, plataforma, autor…","Game, platform, creator…")}"><button class="button">{tr(lang,"Buscar","Search")}</button></form></dialog>'''
 def footer(lang,fd):
-    return f'''<footer class="footer"><div class="wrap"><div class="footer-grid"><div>{brand(lang,fd)}<p>{tr(lang,"Un medio independiente para quienes siguen jugando, conservando y creando en el universo retro.","An independent magazine for everyone still playing, preserving and creating in the retro universe.")}</p></div><div class="minor"><strong>{tr(lang,"Explora","Explore")}</strong><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias y análisis","News & features")}</a><a href="{lr(lang,fd,"music/")}">{tr(lang,"Música IA","AI Music")}</a><a href="{lr(lang,fd,"community/")}">{tr(lang,"Comunidad","Community")}</a><a href="{lr(lang,fd,"about/")}">{tr(lang,"Política editorial y créditos","Editorial policy & credits")}</a><a href="{lr(lang,fd,"feed.xml")}">{tr(lang,"Canal RSS","RSS feed")}</a><a href="{lr(lang,fd,"cookies/")}">{tr(lang,"Política de cookies","Cookie policy")}</a><a href="{lr(lang,fd,"advertising/")}">{tr(lang,"Publicidad y transparencia","Advertising & transparency")}</a></div><div class="minor"><strong>{tr(lang,"Síguenos","Follow us")}</strong><div class="social-list"><a href="{ITCH}" rel="noopener noreferrer">Caviar Series · itch.io ↗</a><span>YouTube</span><span>TikTok</span><span>Instagram</span><span>Facebook</span><span>Discord</span><span>X</span></div><small>{tr(lang,"Canales sociales propios en preparación.","Official social channels are in preparation.")}</small></div></div><div class="copyright">© 2026 Caviar Series · {tr(lang,"Las marcas y juegos citados pertenecen a sus titulares. Ilustraciones de portada y música generadas con IA.","All referenced brands and games belong to their owners. Cover and music illustrations: AI-generated editorial photography.")}</div></div></footer>'''
+    return f'''<footer class="footer"><div class="wrap"><div class="footer-grid"><div>{brand(lang,fd)}<p>{tr(lang,"Un medio independiente para quienes siguen jugando, conservando y creando en el universo retro.","An independent magazine for everyone still playing, preserving and creating in the retro universe.")}</p></div><div class="minor"><strong>{tr(lang,"Explora","Explore")}</strong><a href="{lr(lang,fd,"news/")}">{tr(lang,"Noticias y análisis","News & features")}</a><a href="{lr(lang,fd,"music/")}">{tr(lang,"Música IA","AI Music")}</a><a href="{lr(lang,fd,"community/")}">{tr(lang,"Comunidad","Community")}</a><a href="{lr(lang,fd,"about/")}">{tr(lang,"Política editorial y créditos","Editorial policy & credits")}</a><a href="{lr(lang,fd,"feed.xml")}">{tr(lang,"Canal RSS","RSS feed")}</a><a href="{lr(lang,fd,"legal/")}">{tr(lang,"Aviso legal","Legal notice")}</a><a href="{lr(lang,fd,"privacy/")}">{tr(lang,"Política de privacidad","Privacy policy")}</a><a href="{lr(lang,fd,"cookies/")}">{tr(lang,"Política de cookies","Cookie policy")}</a><a href="{lr(lang,fd,"advertising/")}">{tr(lang,"Publicidad y transparencia","Advertising & transparency")}</a></div><div class="minor"><strong>{tr(lang,"Síguenos","Follow us")}</strong><div class="social-list"><a href="{ITCH}" rel="noopener noreferrer">Caviar Series · itch.io ↗</a><span>YouTube</span><span>TikTok</span><span>Instagram</span><span>Facebook</span><span>Discord</span><span>X</span></div><small>{tr(lang,"Canales sociales propios en preparación.","Official social channels are in preparation.")}</small></div></div><div class="copyright">© 2026 Caviar Series · {tr(lang,"Las marcas y juegos citados pertenecen a sus titulares. Ilustraciones de portada y música generadas con IA.","All referenced brands and games belong to their owners. Cover and music illustrations: AI-generated editorial photography.")}</div></div></footer>'''
 def schema_json(lang,r,title,desc,story=None,image=None):
     canonical=BASE+route(lang,r)
     org=BASE+'#organization'
@@ -249,25 +249,28 @@ def editorial_rail(lang,fd):
     return f'<aside class="editorial-rail" aria-label="{tr(lang,"Explorar la revista","Explore the magazine")}"><section class="rail-panel"><h2>{tr(lang,"Explora la escena","Explore the scene")}</h2><div class="rail-links">{topics}</div></section><section class="rail-panel rail-studio"><span class="rail-kicker">Slider &amp; Wolfman</span><h2>ZX Port Factory</h2><p>{tr(lang,"Nuestro estudio de conversiones y desarrollo retro.","Our retro development and porting studio.")}</p><a href="{lr(lang,fd,"studio/")}">{tr(lang,"Visitar el estudio","Visit the studio")} →</a></section><section class="rail-panel"><h2>{tr(lang,"La comunidad","The community")}</h2><div class="rail-links"><a href="{lr(lang,fd,"community/")}">{tr(lang,"Foro retro e IA","Retro & AI forum")} →</a><a href="{lr(lang,fd,"music/")}">{tr(lang,"Música IA","AI Music")} →</a><a href="{lr(lang,fd,"podcast/")}">Podcast →</a><a href="{lr(lang,fd,"tv/")}">Retro TV →</a><a href="{lr(lang,fd,"feed.xml")}">RSS →</a></div></section></aside>'
 def retelia_banner(lang, fd, placement):
     if placement == 'cover':
-        category, photo = 'componentes-de-ordenador', 'components'
-        title = tr(lang, 'Monta tu próximo equipo', 'Build your next PC')
-        action = tr(lang, 'Explorar componentes', 'Browse components')
+        category, artwork = 'componentes-de-ordenador', 'componentes-studio'
+        title = tr(lang, 'El próximo PC empieza aquí.', 'Your next PC starts here.')
+        action = tr(lang, 'Ver componentes', 'Browse components')
     else:
-        category, photo = 'perifericos/monitores', 'monitor'
-        title = tr(lang, 'Cada píxel cuenta', 'Every pixel counts')
+        category, artwork = 'perifericos/monitores', 'monitor-studio'
+        title = tr(lang, 'Cambia de perspectiva.', 'Change your perspective.')
         action = tr(lang, 'Ver monitores', 'Browse monitors')
     assets = 'assets/retelia/'
     label = tr(lang, 'Publicidad', 'Advertisement')
     return f'''<aside class="retelia-banner retelia-banner--{placement}" aria-label="{label} · Retelia">
       <a href="https://retelia.com/{category}" rel="sponsored noreferrer">
-        <span class="retelia-banner__brand">
-          <img src="{link(fd, assets+'logo.svg')}" width="28" height="28" alt="">
-          <span><small>{label}</small><strong>Retelia</strong></span>
-        </span>
-        <span class="retelia-banner__offer">
-          <strong>{title}</strong><span class="retelia-banner__cta">{action} <span aria-hidden="true">→</span></span>
-        </span>
-        <img class="retelia-banner__product" src="{link(fd, assets+photo+'.jpg')}" width="381" height="492" alt="">
+        <div class="retelia-banner__copy">
+          <div class="retelia-banner__brand">
+            <img src="{link(fd, assets+'logo.svg')}" width="27" height="27" alt="">
+            <strong>Retelia</strong><small>{label}</small>
+          </div>
+          <strong class="retelia-banner__headline">{title}</strong>
+          <span class="retelia-banner__cta">{action} <span aria-hidden="true">↗</span></span>
+        </div>
+        <div class="retelia-banner__art" aria-hidden="true">
+          <img src="{versioned_asset(fd,'retelia/'+artwork+'.webp')}" width="960" height="540" loading="lazy" decoding="async" alt="">
+        </div>
       </a>
     </aside>'''
 def cover(lang,fd,rows):
