@@ -4401,5 +4401,360 @@
         "To play it you only need an Atari 800XL, or any compatible XL/XE machine, and the cartridge image, which can be loaded in an emulator or on real hardware with a programmable cartridge. The download is hosted on the author's itch.io page, where the buyer decides the price."
       ]
     }
+  },
+  {
+    "slug": "muamba-msxdev26",
+    "date": "2026-12-23",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "MSX1",
+    "category": "homebrew",
+    "image": "muamba-msxdev26",
+    "source": "MSXdev · Ruta Games",
+    "url": "https://www.msxdev.org/2026/12/23/msxdev26-33-muamba/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "The File-Hunter · MSXdev (jugar en el navegador)",
+        "url": "https://www.file-hunter.com/MSXdev/?id=muamba"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "MUAMBA! lleva el contrabando fronterizo al MSX1 en MSXdev26",
+      "seo_title": "MUAMBA! para MSX1, entrada 33 de MSXdev26",
+      "summary": "Ruta Games presenta la entrada 33 del concurso MSXdev26: un juego de sigilo y comercio en la frontera entre Brasil y Paraguay que reparte una ROM de 256 KB y puede jugarse en el navegador.",
+      "highlights": [
+        "entrada número 33 de MSXdev26",
+        "ROM de 256 KB",
+        "reunir B$1.000.000"
+      ],
+      "subheadings": {
+        "2": "Sigilo y comercio en la frontera"
+      },
+      "body": [
+        "MUAMBA! es la entrada número 33 de MSXdev26, el concurso anual de juegos nuevos para MSX, y la firma el equipo Ruta Games. Se distribuye como ROM de 256 KB y está pensado para un MSX1 con 16 KB de memoria, la configuración más modesta de la máquina, lo que amplía el número de equipos en los que puede ejecutarse.",
+        "El planteamiento se aleja del arcade al uso: el jugador es un sacoleiro, un pequeño contrabandista que cruza el Puente de la Amistad entre Brasil y Paraguay para comprar géneros baratos —la muamba del título— y colarlos ante la patrulla fronteriza. El objetivo anunciado por el autor es reunir B$1.000.000 y retirarse; si se empieza el día sin dinero, la partida termina.",
+        "El género declarado mezcla sigilo y comercio, con la compraventa de mercancía como bucle principal y la vigilancia fronteriza como riesgo permanente. Es un registro poco habitual en el catálogo homebrew del MSX, mucho más poblado de matamarcianos y plataformas.",
+        "La ficha oficial incluye capturas y permite jugar en el navegador a través del portal The File-Hunter o desde la aplicación del concurso; no hemos hecho pruebas en hardware. Como en el resto de entradas de MSXdev, el jurado valora acabado y originalidad, y los donativos que recibe el certamen se destinan íntegramente a los desarrolladores."
+      ]
+    },
+    "en": {
+      "title": "MUAMBA! brings border smuggling to the MSX1 in MSXdev26",
+      "seo_title": "MUAMBA! for MSX1, entry 33 of MSXdev26",
+      "summary": "Ruta Games presents entry 33 of the MSXdev26 contest: a stealth and trading game set on the Brazil–Paraguay border, shipped as a 256 KB ROM and playable in the browser.",
+      "highlights": [
+        "entry number 33 of MSXdev26",
+        "ROM of 256 KB",
+        "raise B$1.000.000"
+      ],
+      "subheadings": {
+        "2": "Stealth and trade on the border"
+      },
+      "body": [
+        "MUAMBA! is entry number 33 of MSXdev26, the annual contest for new MSX games, and it is signed by the team Ruta Games. It ships as a ROM of 256 KB and targets an MSX1 with 16 KB of memory, the machine's most modest configuration, which widens the number of systems able to run it.",
+        "The premise steps away from the usual arcade format: the player is a sacoleiro, a small-time smuggler who crosses the Friendship Bridge between Brazil and Paraguay to buy cheap goods — the muamba of the title — and slip them past the border patrol. The author's stated goal is to raise B$1.000.000 and retire; start the day broke and the run is over.",
+        "The declared genre blends stealth and trading, with buying and selling goods as the main loop and border surveillance as a constant risk. That is an unusual register for the MSX homebrew catalogue, which is far more populated by shooters and platformers.",
+        "The official entry includes screenshots and can be played in the browser through The File-Hunter portal or from the contest's app; we have not tested it on hardware. As with the rest of the MSXdev entries, the jury weighs polish and originality, and donations to the contest go entirely to the developers."
+      ]
+    }
+  },
+  {
+    "slug": "warfog-amstrad-cpc",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "Amstrad CPC · ZX Spectrum",
+    "category": "homebrew",
+    "image": "warfog-amstrad-cpc",
+    "source": "Fitosoft · itch.io",
+    "url": "https://fitosoft.itch.io/warfog",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "AUA · Asociación de Usuarios de Amstrad",
+        "url": "https://auamstrad.es/videojuegos/warfog-estrategia-ejercitos-y-niebla/"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "WARFOG devuelve la estrategia por turnos con niebla de guerra al Amstrad CPC",
+      "seo_title": "WARFOG, estrategia por turnos para Amstrad CPC",
+      "summary": "Fitosoft publica en itch.io un juego de estrategia militar por turnos para CPC 464 y 6128, con once escenarios, cuarenta efectivos por bando y una versión también para ZX Spectrum.",
+      "highlights": [
+        "tablero táctico de 10×10 casillas",
+        "tres niveles de dificultad",
+        "versión para ZX Spectrum"
+      ],
+      "subheadings": {
+        "1": "Un tablero con niebla de guerra"
+      },
+      "body": [
+        "WARFOG es un juego de estrategia militar por turnos de Fitosoft para Amstrad CPC 464 y CPC 6128, distribuido en itch.io con un precio mínimo de 3 euros y textos en español e inglés. La niebla de guerra es la mecánica central: la posición del enemigo no se conoce de entrada y hay que explorar antes de comprometer las unidades.",
+        "Las partidas se juegan sobre un tablero táctico de 10×10 casillas y hay once escenarios. Algunos mapas incluyen lagos y volcanes que condicionan el movimiento, y los puentes y pasos estrechos pueden convertirse en trampas si se calculan mal las maniobras. Cada ejército reúne 40 efectivos con rangos militares, de mariscal a sargento, y en el combate directo el rango superior lleva ventaja sobre el inferior.",
+        "Además de la infantería hay exploradores capaces de recorrer grandes distancias en línea recta, zapadores especializados en desactivar bombas y un espía que, si ataca primero, puede acabar incluso con el mariscal rival. El despliegue puede hacerse a mano o dejar que el juego reparta las tropas, y el panel lateral muestra en todo momento los efectivos y las bajas de ambos bandos.",
+        "La inteligencia artificial del rival tiene tres niveles de dificultad y las reglas de desempate se pueden configurar. Los controles usan las teclas Q, A, O y P o los cursores, con espacio y enter para confirmar, y la tecla M silencia la música. Existe además una versión para ZX Spectrum, así que no es exclusivo del CPC; no hemos probado ninguna de las dos en hardware original."
+      ]
+    },
+    "en": {
+      "title": "WARFOG brings turn-based strategy with fog of war back to the Amstrad CPC",
+      "seo_title": "WARFOG, turn-based strategy for the Amstrad CPC",
+      "summary": "Fitosoft publishes a turn-based military strategy game for the CPC 464 and 6128 on itch.io, with eleven scenarios, forty troops per side and a ZX Spectrum release as well.",
+      "highlights": [
+        "tactical board of 10×10 squares",
+        "three difficulty levels",
+        "version for ZX Spectrum"
+      ],
+      "subheadings": {
+        "1": "A board with fog of war"
+      },
+      "body": [
+        "WARFOG is a turn-based military strategy game by Fitosoft for the Amstrad CPC 464 and CPC 6128, sold on itch.io with a minimum price of 3 euros and Spanish and English text. Fog of war is the core mechanic: enemy positions are unknown at the start and the board has to be explored before committing units.",
+        "Battles are fought on a tactical board of 10×10 squares and there are eleven scenarios. Some maps include lakes and volcanoes that restrict movement, and bridges and narrow passes can become traps if moves are miscalculated. Each army fields 40 troops with military ranks, from marshal down to sergeant, and in direct combat the higher rank holds the advantage over the lower one.",
+        "Alongside infantry there are scouts able to cover long distances in a straight line, sappers specialised in defusing bombs and a spy who, if he strikes first, can even take down the enemy marshal. Deployment can be done by hand or left to the game, and the side panel shows both sides' effective strength and casualties at all times.",
+        "The opponent's artificial intelligence offers three difficulty levels and tie-break rules can be configured. Controls use the Q, A, O and P keys or the cursor keys, with space and enter to confirm, and the M key mutes the music. A version for ZX Spectrum also exists, so the game is not exclusive to the CPC; we have not tested either release on original hardware."
+      ]
+    }
+  },
+  {
+    "slug": "cosmo-fighter-mega-drive",
+    "date": "2026-12-23",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "Sega Mega Drive / Genesis",
+    "category": "ports",
+    "image": "cosmo-fighter-mega-drive",
+    "source": "Retroplaying BCN",
+    "url": "https://www.retroplayingbcn.es/2026/12/segasonic-cosmo-fighter-mega-drive-port.html",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "GitHub · cosmo-fighter-megadrive",
+        "url": "https://github.com/Retroplayingbcn/cosmo-fighter-megadrive"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "SegaSonic Cosmo Fighter llega a Mega Drive como parche gratuito hecho con ayuda de IA",
+      "seo_title": "SegaSonic Cosmo Fighter para Mega Drive",
+      "summary": "El autor de Retroplaying BCN publica la versión 1.0.1 de un port no oficial del arcade de Sonic de 1993: el programa original corre tal cual sobre el 68000 de la consola con 106 parches.",
+      "highlights": [
+        "106 parches",
+        "canal digital de la Mega Drive",
+        "algo menos de tres minutos"
+      ],
+      "subheadings": {
+        "2": "El color, el problema real"
+      },
+      "body": [
+        "El autor de Retroplaying BCN ha publicado la versión 1.0.1 de un port no oficial de SegaSonic Cosmo Fighter para Mega Drive. El original es una atracción infantil que Sega AM1 lanzó en Japón en 1993 sobre placa System C-2, en la que Sonic sube a una nave y se abre paso a tiros hasta la fortaleza de Robotnik.",
+        "No se trata de un remake ni de un emulador metido en un cartucho. La placa System C-2 y la Mega Drive comparten procesador, un Motorola 68000, y una familia de chip gráfico, así que el programa original se ejecuta tal cual en la consola con 106 parches aplicados en los puntos donde busca piezas que la consola no tiene: enemigos, animaciones, música y recorrido son los del arcade.",
+        "El trabajo más delicado está en el color. La recreativa dispone de cuatro paletas de 16 colores para los fondos y otras tantas para los sprites, mientras que la Mega Drive tiene cuatro en total; el port decide qué colores van juntos en cada escena y cambia una paleta mientras se dibuja la pantalla cuando no caben, un caso que se aprecia en la estación donde saludan los siete amigos de Sonic. Las voces originales, que en el arcade reproduce un chip que la consola no lleva, suenan por el canal digital de la Mega Drive a costa de una de las seis voces FM.",
+        "El port se reparte como parche sobre el set sonicfgt de MAME y hay que aportar la propia ROM del arcade: el script en Python genera la imagen de cartucho de 2 MB y no incluye ningún dato del original. El autor lo ha probado en una Mega Drive real a 60 Hz y en emuladores, advierte de pérdida de fotogramas en las escenas más cargadas y no lo ha validado en consolas PAL.",
+        "El propio autor declara que el port está hecho con ayuda de inteligencia artificial: ha trabajado con Claude en el análisis de la ROM, el código y las pruebas en emulador, mientras que él fijó los objetivos, probó en la consola y decidió las correcciones. La partida dura algo menos de tres minutos y no hay vidas ni fin de juego: la nota final se mide en estrellas."
+      ]
+    },
+    "en": {
+      "title": "SegaSonic Cosmo Fighter reaches the Mega Drive as a free AI-assisted patch",
+      "seo_title": "SegaSonic Cosmo Fighter for the Mega Drive",
+      "summary": "The author behind Retroplaying BCN releases version 1.0.1 of an unofficial port of the 1993 Sonic arcade game: the original program runs as-is on the console's 68000 with 106 patches.",
+      "highlights": [
+        "106 patches",
+        "the Mega Drive's digital channel",
+        "just under three minutes"
+      ],
+      "subheadings": {
+        "2": "Colour, the real problem"
+      },
+      "body": [
+        "The author behind Retroplaying BCN has released version 1.0.1 of an unofficial port of SegaSonic Cosmo Fighter for the Mega Drive. The original is a children's arcade attraction that Sega AM1 launched in Japan in 1993 on System C-2 hardware, in which Sonic boards a ship and shoots his way to Robotnik's fortress.",
+        "This is neither a remake nor an emulator inside a cartridge. The System C-2 board and the Mega Drive share a processor, the Motorola 68000, and a graphics chip family, so the original program runs as-is on the console with 106 patches applied where it looks for parts the console lacks: enemies, animations, music and level layout are the arcade ones.",
+        "Colour was the delicate part. The arcade has four 16-colour palettes for backgrounds and as many for sprites, while the Mega Drive has four in total; the port decides which colours belong together in each scene and swaps a palette mid-frame when they do not fit, something visible in the station where Sonic's seven friends greet the player. The original voices, produced in the arcade by a chip the console does not carry, play through the Mega Drive's digital channel at the cost of one of the six FM voices.",
+        "The port is distributed as a patch over MAME's sonicfgt set and users must supply their own arcade ROM: the Python script builds the 2 MB cartridge image and ships no original data. The author tested it on a real 60 Hz Mega Drive and in emulators, warns about dropped frames in the busiest scenes and has not validated PAL consoles.",
+        "The author states plainly that the port was made with the help of artificial intelligence: he worked with Claude on ROM analysis, code and emulator testing, while he set the goals, tested on hardware and decided the fixes. A run lasts just under three minutes and there are no lives or game over: the score is measured in stars."
+      ]
+    }
+  },
+  {
+    "slug": "pixel-memoire-museo-consolas",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "Consolas · Web",
+    "category": "culture",
+    "image": "pixel-memoire-museo-consolas",
+    "source": "Pixel Mémoire · SerialZ",
+    "url": "https://pixel-memoire.serialz.be/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "MO5 Magazine",
+        "url": "https://mag.mo5.com/292595/pixel-memoire-un-musee-des-consoles-en-ligne/"
+      }
+    ],
+    "topics": [
+      "preservation",
+      "culture"
+    ],
+    "es": {
+      "title": "Pixel Mémoire, un museo online con 1.280 consolas y casi 200 modelos en 3D",
+      "seo_title": "Pixel Mémoire, museo online de consolas",
+      "summary": "El belga SerialZ publica un museo interactivo de consolas en francés e inglés: más de 1.280 máquinas catalogadas, cerca de 200 reconstruidas en 3D y 330 fichas completas.",
+      "highlights": [
+        "recreadas en Blender",
+        "sin publicidad",
+        "no permite jugar"
+      ],
+      "subheadings": {
+        "1": "Un millar largo de máquinas"
+      },
+      "body": [
+        "Pixel Mémoire es un museo de consolas en línea creado por el belga SerialZ con la ayuda de la comunidad. El catálogo supera las 1.280 máquinas, de las cuales unas 330 cuentan con una ficha editorial completa, y cerca de doscientas pueden girarse y observarse desde cualquier ángulo en un visor 3D porque han sido recreadas en Blender.",
+        "La colección se recorre en orden cronológico o filtrando por criterios, y la web se publica en francés e inglés sin publicidad. La página de créditos enumera las fuentes de todos los visuales, un detalle poco frecuente en proyectos de este tipo y que permite comprobar de dónde sale cada imagen.",
+        "El proyecto se limita por ahora a consolas —no hay microordenadores— y no permite jugar: el autor no incluye emulación. Es un museo pensado para mirar, documentar y poner en contexto el hardware, no para sustituir a la máquina original. Quien quiera ayudar puede apoyar el desarrollo desde la propia web.",
+        "La iniciativa llega en un momento de atención renovada al coleccionismo y a la documentación del hardware, con proyectos independientes que reconstruyen catálogos fuera de las instituciones. El museo físico del equipo de MO5, que anuncia su reapertura, es otro ejemplo de ese interés."
+      ]
+    },
+    "en": {
+      "title": "Pixel Mémoire, an online museum with 1,280 consoles and nearly 200 3D models",
+      "seo_title": "Pixel Mémoire, an online console museum",
+      "summary": "Belgian developer SerialZ launches an interactive console museum in French and English: more than 1,280 machines catalogued, nearly 200 rebuilt in 3D and 330 complete entries.",
+      "highlights": [
+        "rebuilt in Blender",
+        "with no advertising",
+        "it does not allow play"
+      ],
+      "subheadings": {
+        "1": "Over a thousand machines"
+      },
+      "body": [
+        "Pixel Mémoire is an online console museum created by Belgian developer SerialZ with community help. Its catalogue exceeds 1,280 machines, around 330 of them with a complete editorial entry, and close to two hundred can be rotated and inspected from any angle in a 3D viewer because they were rebuilt in Blender.",
+        "The collection can be browsed chronologically or filtered by criteria, and the site is published in French and English with no advertising. A credits page lists the sources of every visual, an uncommon detail in projects of this kind and one that lets readers check where each image comes from.",
+        "For now the project covers consoles only — no microcomputers — and it does not allow play: the author includes no emulation. It is a museum meant for looking, documenting and putting hardware in context rather than replacing the original machine. Those who want to help can support development from the site itself.",
+        "The initiative arrives amid renewed attention to collecting and to hardware documentation, with independent projects rebuilding catalogues outside institutional collections. MO5's physical video game museum, which has announced its reopening, is another example of that interest."
+      ]
+    }
+  },
+  {
+    "slug": "wizardry-vi-bane-cosmic-forge-rerelease",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "Windows · Steam",
+    "category": "preservation",
+    "image": "wizardry-vi-bane-cosmic-forge-rerelease",
+    "source": "Drecom · Steam",
+    "url": "https://store.steampowered.com/app/5112010/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/wizardry-vi-bane-of-the-cosmic-forge-rerelease-carries-a-knapsack-of-useful-features"
+      }
+    ],
+    "topics": [
+      "preservation"
+    ],
+    "es": {
+      "title": "Wizardry VI: Bane of the Cosmic Forge vuelve con modos para novatos y veteranos",
+      "seo_title": "Wizardry VI: Bane of the Cosmic Forge, nueva edición",
+      "summary": "Drecom detalla la reedición de la versión de consola de 1995 dentro de su línea Wizardry Selection: dos modos de juego, guardado rápido y velocidad de hasta cuatro veces, aún sin fecha.",
+      "highlights": [
+        "portada tal cual",
+        "hasta cuatro veces",
+        "chino simplificado y tradicional"
+      ],
+      "subheadings": {
+        "1": "Dos modos: novato y veterano"
+      },
+      "body": [
+        "Drecom ha detallado la nueva edición de Wizardry VI: Bane of the Cosmic Forge dentro de su línea Wizardry Selection, dedicada a reeditar los títulos clásicos con ajustes para equipos actuales. La versión que se publicará es la de consola de 1995, la de Super Famicom, portada tal cual, y todavía no tiene fecha: la ficha de Steam la marca como próximamente.",
+        "La propuesta añade dos modos de juego. «First Adventure» muestra el mapa y el manual en los márgenes laterales y aplica una versión ajustada del combate, con factores como la probabilidad de acierto más explícitos y favorables; «Seasoned Adventurer» esconde esas ayudas y mantiene el equilibrio original de 1995 para quien quiera la misma dureza de entonces.",
+        "Entre las comodidades figuran diez ranuras de guardado rápido, una función de velocidad de hasta cuatro veces, tres modos de ampliación de texto, reasignación de teclas, soporte de mando, la posibilidad de descartar llaves y objetos de evento y la entrada de nombres por teclado o tabla de caracteres. Las opciones se reparten en cuatro pestañas: juego, pantalla, entrada y sonido.",
+        "El juego mantiene la fórmula de mazmorra en primera persona por pasos y el combate por turnos, con un grupo de seis personajes, retratos dibujados por el jugador y un sistema de habilidades y hechizos. Los idiomas de interfaz y subtítulos anunciados son inglés, japonés y chino simplificado y tradicional; los requisitos mínimos apuntan a Windows 11, un Intel Core i5 y 4 GB de memoria.",
+        "Drecom declara en Steam que algunas imágenes de cápsula de la tienda, la principal y la vertical, usan texturas de fondo generadas con inteligencia artificial a partir del diseño de la caja original. La compañía avisa de que las capturas y especificaciones siguen en desarrollo y pueden cambiar antes del lanzamiento. No hemos podido probar el juego: la ficha sigue como lista de deseos, sin fecha de salida."
+      ]
+    },
+    "en": {
+      "title": "Wizardry VI: Bane of the Cosmic Forge returns with modes for newcomers and veterans",
+      "seo_title": "Wizardry VI: Bane of the Cosmic Forge, new edition",
+      "summary": "Drecom details its rerelease of the 1995 console version within the Wizardry Selection line: two play modes, quick saves and up to four times the speed, still without a date.",
+      "highlights": [
+        "ported as-is",
+        "up to four times",
+        "Simplified and Traditional Chinese"
+      ],
+      "subheadings": {
+        "1": "Two modes: newcomer and veteran"
+      },
+      "body": [
+        "Drecom has detailed the new edition of Wizardry VI: Bane of the Cosmic Forge within its Wizardry Selection line, dedicated to reissuing classic titles with adjustments for current systems. The version being released is the 1995 console release, the Super Famicom one, ported as-is, and it has no date yet: the Steam page lists it as coming soon.",
+        "The package adds two play modes. “First Adventure” shows the map and manual in the side margins and applies an adjusted version of combat, with factors such as hit rate made more explicit and favourable; “Seasoned Adventurer” hides those aids and keeps the original 1995 balance for players who want the same difficulty as back then.",
+        "Convenience features include ten quick save slots, a speed-up function of up to four times, three text enlargement modes, key remapping, gamepad support, the ability to discard keys and event items and name entry by keyboard or character table. Options are split across four tabs: game, display, input and sound.",
+        "The game keeps the step-by-step first-person dungeon formula and turn-based combat, with a party of six characters, portraits drawn by the player and a system of skills and spells. Announced interface and subtitle languages are English, Japanese and Simplified and Traditional Chinese; minimum requirements point to Windows 11, an Intel Core i5 and 4 GB of memory.",
+        "Drecom discloses on Steam that some store capsule images, the main and vertical ones, use AI-generated background textures created from the original box design. The company notes that screenshots and specifications are still in development and may change before launch. We have not been able to test the game: the page remains a wishlist listing with no release date."
+      ]
+    }
+  },
+  {
+    "slug": "miner-gommy-zx-spectrum",
+    "date": "2026-12-23",
+    "published_at": "2026-12-26T08:54:48+01:00",
+    "platform": "ZX Spectrum 48K/128K",
+    "category": "homebrew",
+    "image": "miner-gommy-zx-spectrum",
+    "source": "Retroworks",
+    "url": "https://retroworks.es/php/new_game.php?id=22",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "RetroManiac",
+        "url": "https://www.retromaniacmagazine.com/2026/12/retroworks-publica-miner-gommy-para-zx.html"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Miner Gommy cierra la trilogía de Gominolo en ZX Spectrum con descarga gratuita",
+      "seo_title": "Miner Gommy para ZX Spectrum 48K y 128K",
+      "summary": "Retroworks publica la tercera entrega de Gominolo para Spectrum de 48K y 128K, gratis en TAP y DSK, con scroll vertical automático, jefes cada tres niveles y un frontal que se queda sin pilas.",
+      "highlights": [
+        "TAP y DSK",
+        "RetroworksPlay!",
+        "cada 2000 puntos"
+      ],
+      "subheadings": {
+        "3": "La linterna que se apaga"
+      },
+      "body": [
+        "Retroworks ha publicado Miner Gommy para ZX Spectrum de 48K y 128K, la tercera entrega de la trilogía protagonizada por Gominolo después de Gommy: Defensor Medieval y Dungeons of Gomilandia. El juego se descarga gratis en formato TAP y DSK desde la página oficial del estudio, puede jugarse en el navegador con RetroworksPlay! y llega con extras: póster y carátulas de casete en español e inglés.",
+        "La historia retoma el relato tras la fuga de las mazmorras: Gominolo se lanza por el abismo de la primera estancia en busca de ayuda entre los proveedores de zumos Macedonia. En el desarrollo firman Francisco Javier Velasco (Pagantipaco) en idea, programación, diseño de niveles y arte; Rafa Pardo (Spirax) en el ensamblador y el scroll; Francisco Javier Peña (utopian) en la rutina de teclado y joystick, y Javier Tejedor (Metalbrain) en la compresión de datos.",
+        "En lo jugable, el camino se recorre automáticamente de arriba abajo y la misión es no dejarse arrollar por la pantalla ni pasarse por abajo; cada tres niveles hay un combate contra un jefe y, al superarlo, el juego guarda un punto de control. Gominolo empieza con tres vidas de cinco corazones cada una, que se recuperan con los corazones repartidos por las fases.",
+        "El detalle que define las partidas es el frontal de minero: la luz se gasta con el tiempo y pasa de iluminar toda el área a rojo, azul y oscuridad. Los puntos llegan por monedas y por caer encima de enemigos, jefes e interruptores; cada 2000 puntos se gana una vida y, al morir, se pueden canjear 3000 puntos por una oportunidad más. El juego se presentó en Retro Parla."
+      ]
+    },
+    "en": {
+      "title": "Miner Gommy closes the Gominolo trilogy on the ZX Spectrum with a free download",
+      "seo_title": "Miner Gommy for ZX Spectrum 48K and 128K",
+      "summary": "Retroworks releases the third Gominolo game for 48K and 128K Spectrums, free in TAP and DSK, with automatic vertical scrolling, bosses every three levels and a headlamp that runs out of power.",
+      "highlights": [
+        "TAP and DSK",
+        "RetroworksPlay!",
+        "every 2000 points"
+      ],
+      "subheadings": {
+        "3": "The headlamp that goes dark"
+      },
+      "body": [
+        "Retroworks has released Miner Gommy for the 48K and 128K ZX Spectrum, the third entry in the trilogy starring Gominolo after Gommy: Defensor Medieval and Dungeons of Gomilandia. The game is a free download in TAP and DSK format from the studio's official page, can be played in the browser through RetroworksPlay! and ships with extras: a poster and cassette inlays in Spanish and English.",
+        "The story picks up after the escape from the dungeons: Gominolo dives into the abyss of the first chamber looking for help from the Macedonia juice suppliers. The development team is credited as Francisco Javier Velasco (Pagantipaco) on the idea, programming, level design and art; Rafa Pardo (Spirax) on assembly and scrolling; Francisco Javier Peña (utopian) on the keyboard and joystick routine, and Javier Tejedor (Metalbrain) on data compression.",
+        "In play terms, the path scrolls downwards automatically and the task is to avoid being crushed by the screen or falling off the bottom; every three levels there is a boss fight and clearing it saves a checkpoint. Gominolo starts with three lives of five hearts each, replenished by hearts scattered through the stages.",
+        "The detail that defines a run is the miner's headlamp: light drains over time, moving from full illumination to red, blue and darkness. Points come from coins and from landing on enemies, bosses and switches; every 2000 points earns an extra life and, on death, 3000 points can be traded for another chance. The game was shown at Retro Parla."
+      ]
+    }
   }
 ]
