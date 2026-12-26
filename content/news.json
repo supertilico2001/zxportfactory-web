@@ -5080,5 +5080,373 @@
         "Releases are published in the author's official repository, ilehtoranta, which ships each build with its changelog and warns that CopperPlay is an experimental feature: without the matching OpenAI key the emulator works exactly as before and the autopilot simply stays out of the game."
       ]
     }
+  },
+  {
+    "slug": "lynx060-amiga",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "Commodore Amiga (68060 · AmigaOS 3.1 o superior)",
+    "category": "emulation",
+    "image": "lynx060-amiga",
+    "source": "Estrayk · Aminet",
+    "url": "https://aminet.net/package/misc/emu/Lynx060",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Amigatronics",
+        "url": "https://amigatronics.com/2026/12/26/lynx060-atari-lynx-emulator-amiga/"
+      }
+    ],
+    "topics": [
+      "emulation",
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Lynx060 1.1: la Atari Lynx corre en un Amiga con 68060",
+      "seo_title": "Lynx060 1.1, emulador de Atari Lynx para Amiga 68060",
+      "summary": "Estrayk publica Lynx060 1.1, un emulador de Atari Lynx escrito desde cero en ensamblador para Amiga con 68060, gratuito y con salida RTG, AGA o en ventana del Workbench.",
+      "highlights": [
+        "un emulador de Atari Lynx escrito desde cero para Amiga con 68060",
+        "de 1x a 8x",
+        "no se emula el cable ComLynx"
+      ],
+      "subheadings": {
+        "2": "Pantalla, mando y sonido"
+      },
+      "body": [
+        "Estrayk ha publicado Lynx060 1.1, un emulador de Atari Lynx escrito desde cero para Amiga con 68060. Es freeware, funciona desde AmigaOS 3.1 y llega pocas semanas después de ST060, su emulador de Atari ST para la misma máquina.",
+        "El núcleo del 65C02, el motor de sprites, los cálculos matemáticos, las colisiones y la conversión de pantalla están escritos en ensamblador del 68060. No necesita MMU ni FPU, lo hace todo a través del sistema operativo y mantiene los juegos a la velocidad de la Lynx real por rápido que sea el Amiga.",
+        "A pantalla completa usa RTG (P96) o AGA, en PAL o NTSC; en modo automático elige RTG si encuentra un modo de P96 adecuado y recurre a AGA si no. También se puede jugar en una ventana del Workbench, de 1x a 8x, y en los juegos verticales como Klax, Gauntlet o NFL Football gira la pantalla y también las direcciones del joystick.",
+        "Al abrirlo aparece un lanzador con la lista de juegos .lnx y .lyx del cajón elegido, subcajones incluidos, y muestra capturas si están guardadas en la carpeta Screenshots. Se juega con teclado, joystick o mando de CD32 en el puerto 2: con Esc se vuelve a la lista, con F5 se reinicia la consola y con F9 se quita el límite de velocidad. Con Paula cada uno de los cuatro canales de la Lynx tiene su propia voz y con AHI se añade el estéreo de la Lynx II, la opción recomendada para Klax, Robotron 2084, Dirty Larry o Battle Wheels.",
+        "La versión 1.1 es más rápida que la 1.0 y añade las demos y programas para Lynx GameDrive, que vienen en dos archivos (.lnx más .dat) y deben quedar juntos en el mismo cajón; están probadas Planet Techno, Unlit, Unknown Worlds y Unbound, todas de New Generation. Ni la ROM de arranque de la Lynx (512 bytes, lynxboot.img) ni los juegos están incluidos, no se emula el cable ComLynx y Klax, el título más exigente, puede perder algo de sonido en RTG a pantalla completa y en ventanas grandes. Las pruebas del autor se hicieron en un Amiga 1200 con Mediator 1200TX, Trinity 1260 y una ATI Radeon 9250."
+      ]
+    },
+    "en": {
+      "title": "Lynx060 1.1 brings the Atari Lynx to an Amiga with a 68060",
+      "seo_title": "Lynx060 1.1, an Atari Lynx emulator for the Amiga 68060",
+      "summary": "Estrayk releases Lynx060 1.1, an Atari Lynx emulator written from scratch in assembly for 68060 Amigas, free and with RTG, AGA or Workbench window output.",
+      "highlights": [
+        "an Atari Lynx emulator written from scratch for the Amiga 68060",
+        "from 1x to 8x",
+        "the ComLynx link cable is not emulated"
+      ],
+      "subheadings": {
+        "2": "Display, controls and sound"
+      },
+      "body": [
+        "Estrayk has released Lynx060 1.1, an Atari Lynx emulator written from scratch for the Amiga 68060. It is freeware, runs from AmigaOS 3.1 onwards and arrives a few weeks after ST060, his Atari ST emulator for the same machine.",
+        "The 65C02 core, the sprite engine, the maths, the collisions and the screen conversion are all written in 68060 assembly. It needs no MMU or FPU, does everything through the operating system and keeps games at real Lynx speed no matter how fast the Amiga is.",
+        "Full screen uses RTG (P96) or AGA, in PAL or NTSC; in automatic mode it picks RTG when a suitable P96 mode is available and falls back to AGA otherwise. It can also run in a Workbench window, from 1x to 8x, and vertical games such as Klax, Gauntlet or NFL Football get both the screen and the joystick directions rotated.",
+        "Opening it brings up a launcher listing the .lnx and .lyx games in the chosen drawer, sub-drawers included, and it shows screenshots kept in the Screenshots folder. You can use keyboard, joystick or a CD32 pad in port 2: Esc returns to the list, F5 resets the console and F9 removes the speed limit. Paula gives each of the Lynx's four channels its own voice, while AHI adds the Lynx II stereo as placed by each game, the recommended option for Klax, Robotron 2084, Dirty Larry or Battle Wheels.",
+        "Version 1.1 is faster than 1.0 and adds the demos and programs for the Lynx GameDrive, which come as two files (.lnx plus .dat) that must sit together in the same drawer; Planet Techno, Unlit, Unknown Worlds and Unbound by New Generation have been tested. Neither the Lynx boot ROM (512 bytes, lynxboot.img) nor any game is included, the ComLynx link cable is not emulated and Klax, the most demanding title, may lose some sound in full-screen RTG and in large windows. The author's testing was done on an Amiga 1200 with a Mediator 1200TX, a Trinity 1260 and an ATI Radeon 9250."
+      ]
+    }
+  },
+  {
+    "slug": "emu68-powerpc-pistorm",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "Commodore Amiga · PiStorm32-lite (Raspberry Pi 5 / CM5)",
+    "category": "emulation",
+    "image": "emu68-powerpc-pistorm",
+    "source": "Michal Schulz · Emu68",
+    "url": "https://github.com/michalsc/Emu68",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Amigatronics",
+        "url": "https://amigatronics.com/2026/12/26/emu68-powerpc-first-test/"
+      },
+      {
+        "name": "Claude Schwarz · PiStorm32-lite v0.2.7-beta",
+        "url": "https://github.com/captain-amygdala/Pistorm32lite-bcm2712-betatest/releases/tag/v0.2.7-beta"
+      }
+    ],
+    "topics": [
+      "emulation",
+      "development"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Emu68 ejecuta ya programas PowerPC en la PiStorm",
+      "seo_title": "Emu68 ejecuta PowerPC en la PiStorm",
+      "summary": "Michal Schulz publica la primera prueba oficial de Emu68 ejecutando programas PowerPC sin tarjeta PowerPC, y una beta experimental permite probarlo en la PiStorm32-lite con Raspberry Pi 5 o CM5.",
+      "highlights": [
+        "la primera prueba oficial de Emu68 ejecutando programas PowerPC",
+        "un núcleo de la Raspberry Pi distinto al del 68k",
+        "quitando la almohadilla de la línea dtoverlay=emu68,ppc_enable"
+      ],
+      "subheadings": {
+        "2": "Qué se ve en la prueba"
+      },
+      "body": [
+        "Michal Schulz ha publicado la primera prueba oficial de Emu68 ejecutando programas PowerPC en una PiStorm. La pieza que faltaba cuando anunció el proyecto, la powerpc.library, ya funciona.",
+        "En el vídeo, un Amiga con PiStorm arranca con el nuevo logotipo «68 + PPC» y carga el Workbench 3.2.2. Desde ahí, Schulz abre showtasks, que muestra las tareas que está atendiendo el PowerPC, y después un fractal de Mandelbrot que se va ampliando en pantalla.",
+        "La powerpc.library es la que permite a los programas de WarpOS hablar con el procesador PowerPC. La de Emu68 se basa casi por completo en la que Dennis van der Boon escribió para las Sonnet y otras tarjetas PowerPC PCI, y el PowerPC emulado trabaja en un núcleo de la Raspberry Pi distinto al del 68k, así que los dos funcionan a la vez.",
+        "Probarlo todavía exige una beta experimental para la PiStorm32-lite con Raspberry Pi 5 o CM5: la v0.2.7-beta, publicada el 25 de diciembre por Claude Schwarz, el creador de la PiStorm. Corrige los cuelgues que daba el PowerPC al reiniciar el Amiga con la beta anterior, de ese mismo día, e incorpora una Emu68 1.1 en desarrollo con el nuevo JIT encadenado para PowerPC, que según las notas de la publicación supera los 2.500 DMIPS de Dhrystone 2.1 en una CM5 a 2,4 GHz, alrededor de un 10% más. El PowerPC viene desactivado: se activa quitando la almohadilla de la línea dtoverlay=emu68,ppc_enable en el config.txt. Incluye DhryPPC, que compara la velocidad del 68k y la del PowerPC, y su autor pide hacer copia de seguridad de las particiones antes de instalarla.",
+        "Para las demás PiStorm toca esperar: la última versión oficial de Schulz, la 1.1 beta 1 de septiembre, es anterior a este avance. Hasta ahora, ejecutar código PowerPC sin una tarjeta PowerPC física era una vía explorada por firmwares derivados; esta es la primera prueba oficial dentro del propio Emu68."
+      ]
+    },
+    "en": {
+      "title": "Emu68 now runs PowerPC programs on the PiStorm",
+      "seo_title": "Emu68 runs PowerPC code on the PiStorm",
+      "summary": "Michal Schulz publishes the first official test of Emu68 running PowerPC programs without a PowerPC card, and an experimental beta lets owners try it on the PiStorm32-lite with a Raspberry Pi 5 or CM5.",
+      "highlights": [
+        "the first official test of Emu68 running PowerPC programs",
+        "a different Raspberry Pi core than the 68k",
+        "removing the hash from the dtoverlay=emu68,ppc_enable line"
+      ],
+      "subheadings": {
+        "2": "What the test shows"
+      },
+      "body": [
+        "Michal Schulz has published the first official test of Emu68 running PowerPC programs on a PiStorm. The missing piece when he announced the project, the powerpc.library, now works.",
+        "In the video an Amiga with a PiStorm boots with the new “68 + PPC” logo and loads Workbench 3.2.2. From there Schulz opens showtasks, which shows the tasks being handled by the PowerPC, and then a Mandelbrot fractal that zooms in on screen.",
+        "The powerpc.library is what lets WarpOS programs talk to the PowerPC processor. Emu68's version is based almost entirely on the one Dennis van der Boon wrote for Sonnet and other PCI PowerPC cards, and the emulated PowerPC runs on a different Raspberry Pi core than the 68k, so both work at the same time.",
+        "Trying it still requires an experimental beta for the PiStorm32-lite with a Raspberry Pi 5 or CM5: v0.2.7-beta, published on 25 December by Claude Schwarz, the creator of the PiStorm. It fixes the hangs the PowerPC produced when rebooting the Amiga with the previous beta from the same day and ships a work-in-progress Emu68 1.1 with the new chained PowerPC JIT, which the release notes put above 2,500 Dhrystone 2.1 DMIPS on a CM5 at 2.4 GHz, roughly 10% faster than before. PowerPC is disabled by default: it is enabled by removing the hash from the dtoverlay=emu68,ppc_enable line in config.txt. DhryPPC, a program comparing 68k and PowerPC speed, is included, and the author asks for a partition backup before installing.",
+        "Other PiStorm models will have to wait: Schulz's last official release, 1.1 beta 1 from September, predates this step. Until now, running PowerPC code without a physical PowerPC card was a path explored by derived firmware; this is the first official test inside Emu68 itself."
+      ]
+    }
+  },
+  {
+    "slug": "volta-gorge-sms",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "Sega Master System (cartucho de 4 MB)",
+    "category": "homebrew",
+    "image": "volta-gorge-sms",
+    "source": "haroldo-ok · GitHub",
+    "url": "https://github.com/haroldo-ok/volta-gorge-sms",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Notas del lanzamiento v0.1.0",
+        "url": "https://github.com/haroldo-ok/volta-gorge-sms/releases/tag/v0.1.0"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Volta Gorge: carreras aéreas en 3D prerrenderizado para Master System, generado con Claude",
+      "seo_title": "Volta Gorge, carreras aéreas para Master System",
+      "summary": "haroldo-ok publica Volta Gorge, un juego original de carreras aéreas para Sega Master System que ocupa un cartucho de 4 MB y cuyo prototipo se generó con Claude.",
+      "highlights": [
+        "ocupa un cartucho de 4 MB con mapper de Sega",
+        "Cinder Trench, Tidal Works y Storm Spire",
+        "un tema de cinco minutos y 22 segundos"
+      ],
+      "subheadings": {
+        "2": "Cómo se conduce"
+      },
+      "body": [
+        "haroldo-ok ha publicado Volta Gorge, un juego original de carreras aéreas para Sega Master System que ocupa un cartucho de 4 MB con mapper de Sega. El repositorio del proyecto lo declara abiertamente: la propia descripción del código dice «Generated using Claude».",
+        "La propuesta es 3D prerrenderizado: las vueltas completas de cada circuito se filman fuera de la consola a partir de geometría de polígonos y luego se emiten desde el cartucho, y los datos de colisión de muros, pilares, vigas y rotores se calculan a partir de esos mismos modelos. Hay tres circuitos —Cinder Trench, Tidal Works y Storm Spire— de tres vueltas cada uno, con modos de copa de tres carreras, carrera suelta y contrarreloj, más un piloto automático de demostración en la pantalla de título.",
+        "El control es sencillo: la cruceta dirige con acelerador automático, el botón 1 lanza un proyectil para frenar a los rivales y el botón 2 mantiene el impulso, que según las notas del lanzamiento acelera alrededor de un 40% a lo largo de una vuelta completa (310 vistas frente a 222 en 20 segundos) a costa de gastar carga; los anillos reponen esa carga.",
+        "Las notas explican también las limitaciones: el escenario se actualiza entre 11 y 15 veces por segundo mientras la física de las naves corre a 30 Hz, y al perfilado le quedaba solo un 10% de margen en el flujo de datos, así que el autor bajó la velocidad de crucero y recortó la carga de teselas por vista. El audio usa un motor PSG nuevo con siete piezas y un tema de cinco minutos y 22 segundos que sube un 12% el tempo en la última vuelta.",
+        "El juego no está probado en hardware real, ni en consolas PAL de 50 Hz ni en otros emuladores, y las mejores vueltas no se conservan al apagar la consola. Se compila con SDCC y devkitSMS, se publica como ROM en la página de lanzamientos de GitHub y la página de itch.io enlazada en el anuncio no estaba disponible al escribir estas líneas."
+      ]
+    },
+    "en": {
+      "title": "Volta Gorge: prerendered-3D air racing on the Master System, generated with Claude",
+      "seo_title": "Volta Gorge, air racing for the Master System",
+      "summary": "haroldo-ok releases Volta Gorge, an original air racing game for the Sega Master System that fits in a 4 MB cartridge and whose prototype was generated with Claude.",
+      "highlights": [
+        "fits in a 4 MB cartridge with the Sega mapper",
+        "Cinder Trench, Tidal Works and Storm Spire",
+        "a five-minute 22-second track"
+      ],
+      "subheadings": {
+        "2": "How it drives"
+      },
+      "body": [
+        "haroldo-ok has released Volta Gorge, an original air racing game for the Sega Master System that fits in a 4 MB cartridge with the Sega mapper. The project repository says so openly: the repository description itself reads “Generated using Claude”.",
+        "The approach is prerendered 3D: complete laps of each course are filmed outside the console from polygon geometry and then streamed from the cartridge, and the collision data for walls, pillars, beams and rotors is baked from those same models. There are three courses — Cinder Trench, Tidal Works and Storm Spire — with three laps each, plus a three-race Cup, a Single Race, a Time Trial and an autopilot attract demo on the title screen.",
+        "Controls are simple: the D-pad steers with automatic throttle, Button 1 fires a bolt to slow rivals and Button 2 holds the Surge, which the release notes say is around 40% faster over a full lap (310 views against 222 in 20 seconds) at the cost of charge; rings replenish that charge.",
+        "The notes also spell out the limits: scenery streams at 11 to 15 updates per second while craft physics run at 30 Hz, and profiling showed only about 10% spare streamer time at cruise, so the author lowered cruise speed and trimmed per-view tile uploads. Audio uses a new PSG engine with seven pieces and a five-minute 22-second track whose tempo rises 12% on the final lap.",
+        "The game has not been tested on real hardware, on 50 Hz PAL consoles or on other emulators, and best laps are not kept after power-off. It is built with SDCC and devkitSMS, published as a ROM on the GitHub releases page, and the itch.io page linked in the announcement was not reachable at the time of writing."
+      ]
+    }
+  },
+  {
+    "slug": "hundred-depths-nds",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "Nintendo DS",
+    "category": "homebrew",
+    "image": "hundred-depths-nds",
+    "source": "Kithylin Perth · itch.io",
+    "url": "https://kithylinperth.itch.io/hundred-depths",
+    "status": "published",
+    "related_sources": [],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Hundred Depths: un dungeon crawler homebrew para Nintendo DS con mazmorras por semilla",
+      "seo_title": "Hundred Depths, dungeon crawler para Nintendo DS",
+      "summary": "Kithylin Perth publica Hundred Depths, un juego homebrew gratuito para Nintendo DS con 100 niveles generados a partir de una palabra semilla, ciudad propia que crece y música original.",
+      "highlights": [
+        "la pelea ocurre en la pantalla superior",
+        "58 objetos legendarios que hacen cada uno algo especial",
+        "el set de teselas DawnLike de 16x16 de DragonDePlatino"
+      ],
+      "subheadings": {
+        "2": "Qué hay abajo"
+      },
+      "body": [
+        "Hundred Depths es un juego homebrew gratuito para Nintendo DS que se distribuye en itch.io. Su autor, Kithylin Perth, lo ofrece con precio a voluntad y declara en la ficha que se ha usado asistencia de IA en el código, los gráficos, el sonido y el texto.",
+        "El planteamiento es un dungeon crawler visto desde arriba en el que la pelea ocurre en la pantalla superior mientras el mapa, la mochila, las habilidades y los menús viven en la táctil. Al empezar se escribe una palabra semilla y el juego genera una mazmorra propia: 100 niveles, un tema nuevo cada diez, un jefe custodiando cada escalera y algo esperando en el fondo; a partir de ahí la mazmorra simplemente sigue creciendo.",
+        "La estructura incluye cinco clases y tres árboles de habilidad, equipo en cinco rarezas, 58 objetos legendarios que hacen cada uno algo especial, una espada familiar que crece del nivel 1 al 100, palabras rúnicas, planos y refundición, además de manadas que se descontrolan cuando cae su líder, lanzadores de pernos, tótems de guerra, barra de furia y golpes de gracia. Los jefes triplican el tamaño del personaje y la dificultad se puede cambiar en cualquier momento desde la ciudad.",
+        "Sobre la mazmorra hay una ciudad que crece con la partida —posada, mercado, herrería, museo y casa propia—, con granja, rancho, lago para pescar, bosque y una cueva minera, además de cocina, calendario con estaciones y festividades, aldeanos con los que trabar amistad, logros, títulos, capas, máscaras y alas, todo con música original.",
+        "Se juega con un solo archivo .nds: en consola real se copia a la tarjeta SD de un flashcart y se arranca desde el menú, y en el ordenador o el móvil se abre con un emulador como melonDS activando el DLDI para conservar las partidas. El apartado gráfico se apoya en el set de teselas DawnLike de 16x16 de DragonDePlatino con la paleta de DawnBringer (CC-BY 4.0), está construido con BlocksDS y no está hecho, licenciado ni respaldado por Nintendo."
+      ]
+    },
+    "en": {
+      "title": "Hundred Depths: a homebrew dungeon crawler for the Nintendo DS with seeded dungeons",
+      "seo_title": "Hundred Depths, dungeon crawler for the DS",
+      "summary": "Kithylin Perth releases Hundred Depths, a free homebrew game for the Nintendo DS with 100 levels generated from a seed word, a growing town and original music.",
+      "highlights": [
+        "the fight happens on the top screen",
+        "58 legendary items that each do something special",
+        "the DawnLike 16x16 tileset by DragonDePlatino"
+      ],
+      "subheadings": {
+        "2": "What lies below"
+      },
+      "body": [
+        "Hundred Depths is a free homebrew game for the Nintendo DS distributed on itch.io. Its author, Kithylin Perth, offers it on a name-your-price basis and declares on the page that AI assistance was used for code, graphics, sound and text.",
+        "It is a top-down dungeon crawler where the fight happens on the top screen while the map, bag, skills and menus live on the touch screen below. You type a seed word and get a dungeon of your own: 100 levels, a new theme every ten, a boss guarding every staircase and something waiting at the very bottom; after that the dungeon simply keeps going.",
+        "The structure includes five classes and three skill trees, gear in five rarities, 58 legendary items that each do something special, a family sword that grows from level 1 to 100, rune words, blueprints and reforging, plus packs that run when their leader falls, bolt throwers, war totems, a fury bar and finishing blows. Bosses are three times your size and difficulty can be changed at any time in town.",
+        "Above the dungeon sits a town that grows as you play — inn, market, smith, museum and your own house — with a farm, a ranch, a lake to fish in, a forest and a mine cave, plus cooking, a calendar with seasons and festivals, villagers to befriend, achievements, titles, capes, masks and wings, all with original music.",
+        "One .nds file is enough: on real hardware you copy it to the SD card of a flashcart and launch it from the card menu, and on a computer or phone you open it in an emulator such as melonDS with DLDI switched on to keep your saves. The art uses the DawnLike 16x16 tileset by DragonDePlatino with DawnBringer's palette (CC-BY 4.0), the game is built with BlocksDS and it is not made, licensed or endorsed by Nintendo."
+      ]
+    }
+  },
+  {
+    "slug": "qbavision-2-0",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "Commodore Amiga (AmigaOS 1.3 · MC68000) · Windows",
+    "category": "development",
+    "image": "qbavision-2-0",
+    "source": "RetroNick2020 · itch.io",
+    "url": "https://retronick2020.itch.io/qbavision/devlog/1902598/qbavision-20-game-on",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "amiga-news.de",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00170-EN.html"
+      }
+    ],
+    "topics": [
+      "development",
+      "ai-lab"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "QBAVision 2.0 convierte un Amiga 500 de serie en una plataforma de juegos BASIC",
+      "seo_title": "QBAVision 2.0 para desarrollar juegos en Amiga",
+      "summary": "QBAVision 2.0, el entorno BASIC con compilador cruzado de 68000 para Windows, reescribe su motor de objetos y blitter, añade JIT x86 a su emulador y suma efectos de OCS sin gasto de CPU.",
+      "highlights": [
+        "hasta 35 y 62 veces más rápido en un A500 de serie",
+        "OBJECT.FLIP espeja sprites en tiempo de ejecución",
+        "una guía de desarrollo de juegos probada en un A500 de serie"
+      ],
+      "subheadings": {
+        "2": "Órdenes nuevas para la escena Amiga"
+      },
+      "body": [
+        "QBAVision es un entorno de desarrollo BASIC con compilador cruzado de Motorola 68000 para Windows con el que se crean programas para Amiga. Su versión 2.0, titulada «Game On!», está centrada en el desarrollo de juegos y mantiene el objetivo de generar código nativo para MC68000 y AmigaOS 1.3 que funcione en un Amiga 500 de 7 MHz.",
+        "El autor, RetroNick2020, asegura que el motor de objetos y blitter se ha reescrito y es hasta 35 y 62 veces más rápido en un A500 de serie, porque las órdenes BLIT y BLIT OBJECT se saltan la sobrecarga de ClipBlit y BltMaskBitMapRastPort de Kickstart 1.3 —unas 40 líneas de raster por llamada en un 68000 a 7 MHz—. El modo de juego de BOB, opcional, combina el doble búfer de WINDOW BUFFER PAGE con OBJECT.BACKDROP, OBJECT.SYNC y OBJECT.RATE para mover hasta 24 BOBs animados de 16 colores a 25 fotogramas por segundo, u ocho a 50 FPS sincronizados con el PAL, sin romper la compatibilidad con los programas de búfer único.",
+        "El lenguaje gana órdenes propias de la escena Amiga: OBJECT.FLIP espeja sprites en tiempo de ejecución —y reduce a la mitad el uso de Chip RAM—, OBJECT.ANIM gestiona animaciones automáticas, OBJECT.PLANES intercambia paletas, y OBJECT.OVERLAY, OBJECT.SAVEBACK y OBJECT.COLORS completan el control de los sprites. Añade soporte de VSPRITE por hardware en pantallas de 1 a 5 planos de 320x200 —antes limitado a tres—, colisiones por blitter con descarte rápido por caja envolvente y efectos de OCS sin gasto de CPU: SCREEN RAINBOW con degradados de cobre, SCREEN OFFSET con desplazamiento por ScrollVPort a 50 FPS, PALETTE CYCLE y PALETTE FADE, y zonas clicables con ZONE.",
+        "El emulador integrado, AmigaWinWrap, incorpora un compilador JIT nativo x86 para el 68000 activado por defecto y emula mejor el OCS: blitter en modo descendente, recortes de mapas de bits entrelazados, BPL1MOD y BPLCON1 del cobre, pantallas desplazables de hasta 1024x1024, composición de varias pantallas apiladas y Execute() de dos.library. También llegan cinco controles nuevos para las interfaces —panel, barra de desplazamiento, campo numérico, barra de estado y barra de herramientas— y una guía de desarrollo de juegos probada en un A500 de serie.",
+        "El paquete se distribuye desde itch.io con precio a voluntad, con QBAVision Plus en rebaja, y el desarrollador ha marcado el código y la documentación como asistidos por IA, según recoge amiga-news.de. Los ejecutables compilados pueden copiarse directamente a un Amiga real o a WinUAE."
+      ]
+    },
+    "en": {
+      "title": "QBAVision 2.0 turns a stock Amiga 500 into a BASIC game platform",
+      "seo_title": "QBAVision 2.0 for Amiga game development",
+      "summary": "QBAVision 2.0, the BASIC environment with a 68000 cross-compiler for Windows, rebuilds its object and blitter engine, adds an x86 JIT to its emulator and brings zero-CPU OCS effects.",
+      "highlights": [
+        "up to 35 to 62 times faster on a stock A500",
+        "OBJECT.FLIP mirrors sprites at runtime",
+        "a game development guide tested on a stock A500"
+      ],
+      "subheadings": {
+        "2": "New commands for the Amiga scene"
+      },
+      "body": [
+        "QBAVision is a BASIC development environment with a Motorola 68000 cross-compiler for Windows that builds programs for the Amiga. Version 2.0, titled “Game On!”, focuses on game development and keeps its goal of producing native MC68000 and AmigaOS 1.3 code that runs on a stock 7 MHz Amiga 500.",
+        "Its author, RetroNick2020, says the object and blitter engine has been rebuilt and is up to 35 to 62 times faster on a stock A500, because the BLIT and BLIT OBJECT commands bypass the ClipBlit and BltMaskBitMapRastPort overhead of Kickstart 1.3 — around 40 raster lines saved per call on a 7 MHz 68000. The opt-in BOB game mode pairs WINDOW BUFFER PAGE double buffering with OBJECT.BACKDROP, OBJECT.SYNC and OBJECT.RATE to move up to 24 animated 16-colour BOBs at 25 frames per second, or eight at a full 50 FPS PAL VSYNC, while staying backward compatible with single-buffered programs.",
+        "The language gains Amiga-flavoured commands: OBJECT.FLIP mirrors sprites at runtime and halves Chip RAM use, OBJECT.ANIM handles automatic animation, OBJECT.PLANES swaps palettes, and OBJECT.OVERLAY, OBJECT.SAVEBACK and OBJECT.COLORS round out sprite control. There is true hardware VSPRITE support on 1 to 5 plane 320x200 screens — previously limited to three planes — blitter pixel-perfect collisions with fast bounding-box rejection and zero-CPU OCS effects such as SCREEN RAINBOW copper gradients, SCREEN OFFSET hardware scrolling at 50 FPS, PALETTE CYCLE and PALETTE FADE and ZONE clickable regions.",
+        "The bundled AmigaWinWrap emulator adds a native x86 68000 JIT enabled by default and emulates more OCS behaviour: descending-mode blitter, interleaved bitmap clipping, copper BPL1MOD and BPLCON1, oversized scrollable screens up to 1024x1024, stacked multi-screen compositing and dos.library Execute(). Five new interface controls arrive as well — panel, scrollbar, spinner, status bar and toolbar — along with a game development guide tested on a stock A500.",
+        "The package is distributed from itch.io on a name-your-price basis, with QBAVision Plus on sale, and the developer has marked the code and documentation as AI-assisted, as reported by amiga-news.de. Compiled binaries can be copied straight onto a real Amiga or into WinUAE."
+      ]
+    }
+  },
+  {
+    "slug": "retrovisor-1-0",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T13:26:01+01:00",
+    "platform": "macOS",
+    "category": "emulation",
+    "image": "retrovisor-1-0",
+    "source": "Dirk W. Hoffmann · RetroVisor",
+    "url": "https://dirkwhoffmann.github.io/RetroVisor/index.html",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "amiga-news.de",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00171-EN.html"
+      }
+    ],
+    "topics": [
+      "emulation"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "RetroVisor 1.0 pone filtros de CRT a cualquier ventana del Mac",
+      "seo_title": "RetroVisor 1.0, shaders de CRT para macOS",
+      "summary": "El autor de vAmiga publica RetroVisor 1.0, una aplicación para macOS que aplica efectos de shader en tiempo real a la ventana de otros programas y graba el resultado.",
+      "highlights": [
+        "sin modificar la aplicación original",
+        "un shader de VHS",
+        "permiso de grabación de pantalla"
+      ],
+      "subheadings": {
+        "2": "Qué añade la versión 1.0"
+      },
+      "body": [
+        "Dirk Hoffmann, responsable del emulador de Amiga vAmiga, ha publicado la versión 1.0 de RetroVisor, una aplicación para macOS que aplica efectos de shader en tiempo real a la ventana de cualquier otro programa. El resultado es que un emulador o un reproductor de vídeo se ven como un monitor CRT sin modificar la aplicación original; la idea sigue a ShaderGlass en Windows.",
+        "Por dentro usa ScreenCaptureKit de Apple para capturar el contenido de la pantalla en tiempo real: la imagen pasa por una cadena de proceso en la GPU y se vuelve a dibujar alineada con la ventana original, como una superposición transparente. La aplicación abre una ventana de efecto que se coloca sobre el programa en cuestión y se congela con doble clic; ignora la entrada del usuario y se puede ampliar con gestos del trackpad o desde el menú.",
+        "Respecto a la última beta, la 1.0 añade modo de pantalla completa, funciones para alinear y mover la ventana de efecto al unísono, un shader de VHS, el guardado de ajustes y una grabación más robusta. El grabador captura en tiempo real el área que cubre la ventana de efecto, con varios formatos de vídeo y opciones de audio en los ajustes.",
+        "El programa es de código abierto bajo licencia GNU GPL 3.0 y su código está en GitHub. Para funcionar necesita el permiso de grabación de pantalla de macOS: sin él, el sistema bloquea la aplicación."
+      ]
+    },
+    "en": {
+      "title": "RetroVisor 1.0 applies CRT shaders to any window on a Mac",
+      "seo_title": "RetroVisor 1.0, CRT shaders for macOS",
+      "summary": "The author of vAmiga releases RetroVisor 1.0, a macOS application that applies real-time shader effects to other programs' windows and records the result.",
+      "highlights": [
+        "without modifying the source application",
+        "a VHS shader",
+        "macOS screen recording permission"
+      ],
+      "subheadings": {
+        "2": "What version 1.0 adds"
+      },
+      "body": [
+        "Dirk Hoffmann, the developer of the Amiga emulator vAmiga, has released version 1.0 of RetroVisor, a macOS application that applies real-time shader effects to the window of any other program. The result is that an emulator or a media player looks like a CRT monitor without modifying the source application; the idea follows ShaderGlass on Windows.",
+        "Under the hood it uses Apple's ScreenCaptureKit to record screen content in real time: the captured image goes through a GPU pipeline and is drawn back aligned with the original window, acting as a transparent overlay. The app opens a movable effect window that you place over the running program and freeze with a double click; it ignores user input and can be zoomed with trackpad gestures or from the menu.",
+        "Compared with the last beta, version 1.0 adds a full-screen mode, functions to align and move the effect window in unison, a VHS shader, saved settings and more robust recording. The recorder captures in real time the area under the effect window, with several video formats and audio options in the settings panel.",
+        "The program is open source under the GNU GPL 3.0 licence and its code is on GitHub. It needs macOS screen recording permission to work: without it the system blocks the application."
+      ]
+    }
   }
 ]
