@@ -6074,5 +6074,219 @@
         "Before installing it, it is worth knowing what it asks for: AmigaOS 3.0 or later, a 68020 or better, Workbench on a 15-bit or better graphics card, an internet connection and AmiSSL 6.1 or later. A PiStorm is not required but is strongly recommended, because the emulation needs a very fast processor and will be far too slow on a classic accelerator; without one you can still search, download and watch demos natively. No Kickstart is included: for Amiga 500 demos you have to copy your own 1.3 into the ROMs drawer, and without it they are emulated on a slower A1200. The emulated processor is a 68020 without an FPU and only the first disk of each demo is used. It ships with six looks - the normal one, Amber, Copper, Ice, Purple and Workbench - which are text files holding the colours, and with nine languages, including Spanish, Catalan, Basque and Galician."
       ]
     }
+  },
+  {
+    "slug": "leisure-suit-larry-c64",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T20:19:00+01:00",
+    "platform": "Commodore 64",
+    "category": "ports",
+    "image": "leisure-suit-larry-c64",
+    "source": "RetroBytes.online · itch.io",
+    "url": "https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Forum64 · anuncio del lanzamiento",
+        "url": "https://www.forum64.de/index.php?thread/168805-leisure-suit-larry-in-the-land-of-the-lounge-lizards/"
+      },
+      {
+        "name": "RetroBytes.online · web del equipo y descargas",
+        "url": "https://retrobytes.online/"
+      },
+      {
+        "name": "Indie Retro News · cobertura del lanzamiento",
+        "url": "https://www.indieretronews.com/2026/12/leisure-suit-larry-in-land-of-lounge.html"
+      }
+    ],
+    "topics": [
+      "downloads",
+      "development"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Leisure Suit Larry llega al Commodore 64 casi 40 años después",
+      "seo_title": "Leisure Suit Larry para Commodore 64",
+      "summary": "El equipo alemán RetroBytes publica gratis su conversión de Leisure Suit Larry in the Land of the Lounge Lizards para Commodore 64, con gráficos rehechos, música en el SID y algunos puzles retocados.",
+      "highlights": [
+        "tras 31 meses de trabajo",
+        "cinco ranuras de guardado",
+        "no se ha usado IA generativa"
+      ],
+      "subheadings": {
+        "1": "Cuatro alemanes y un SID",
+        "2": "Cómo cabe Larry en 64 KB",
+        "4": "Descargas, requisitos y premios"
+      },
+      "body": [
+        "El equipo alemán RetroBytes ha publicado Leisure Suit Larry in the Land of the Lounge Lizards para Commodore 64, una conversión completa de la aventura que Al Lowe firmó para Sierra en 1987. El lanzamiento se anunció el 25 de diciembre de 2026 en el foro Forum64 y la descarga es gratuita, en imágenes CRT, D64 y D81 y también en una versión para el portal WiC64 que permite jugarla en línea. El proyecto arrancó en 2024 y el equipo anunció a principios de diciembre que el juego había pasado a oro tras 31 meses de trabajo.",
+        "Detrás están cuatro desarrolladores alemanes. Dirk «TheRealWanderer» Becker y Markus «Courage» Spiering se han ocupado de la programación y de los gráficos, Ole «SkulleateR» Krüger de la localización alemana y Benjamin «Nordischsound» Dibbert de la música y los efectos de sonido, que suenan en el SID del Commodore.",
+        "El gran problema era la memoria. Los 64 KB del C64 no dan para todo el juego a la vez, así que cada escena —la barra de Lefty, la calle, la discoteca o la suite nupcial— se carga por separado, y un motor de bytecode propio interpreta los guiones del original en una forma mucho más compacta. Los diálogos aparecen en el borde superior de la pantalla, porque el formato gráfico elegido se lleva mal con el texto, y a diferencia de la versión EGA de PC las animaciones siguen corriendo mientras se lee. Para que los personajes pudieran caminar por delante y por detrás de los objetos hicieron falta capas y trucos de dibujo.",
+        "Los gráficos se han rehecho para el C64 y el equipo ha retocado algunos puzles: avisan de que quien conserve su guion mecanografiado de 1987 debería haberlo escrito a lápiz. El juego se maneja con las teclas de cursor o con un joystick en el puerto 2 y las órdenes se escriben en inglés, como en el original, con cinco ranuras de guardado: F7 y después F3 para guardar, y F1 para cargar.",
+        "Hace falta un Commodore 64, un C128 en modo C64, un C64 Ultimate o el emulador VICE con emulación real de unidad, y una cuenta del portal WiC64 para guardar o cargar partidas desde el navegador. En la ficha de itch.io hay tres paquetes: solo el juego (3,3 MB), el material imprimible para montar la caja y los discos (71 MB) o ambos (74 MB); en la web del equipo están también las imágenes de disco sueltas. La ficha declara que no se ha usado IA generativa, y en diciembre la revista ZZAP!64 le dio un 90 % y su premio Sizzler.",
+        "RetroBytes es un equipo de aficionados sin relación con Sierra ni con los actuales titulares de la licencia, y esta es una conversión no oficial. Caviar Series no ha probado el juego: las instrucciones y los requisitos están en la página del proyecto."
+      ]
+    },
+    "en": {
+      "title": "Leisure Suit Larry reaches the Commodore 64 nearly 40 years later",
+      "seo_title": "Leisure Suit Larry for the Commodore 64",
+      "summary": "The German team RetroBytes releases its free conversion of Leisure Suit Larry in the Land of the Lounge Lizards for the Commodore 64, with redrawn graphics, SID music and a few reworked puzzles.",
+      "highlights": [
+        "after 31 months of work",
+        "five save slots",
+        "no generative AI was used"
+      ],
+      "subheadings": {
+        "1": "Four Germans and a SID chip",
+        "2": "How Larry fits into 64 KB",
+        "4": "Downloads, requirements and awards"
+      },
+      "body": [
+        "The German team RetroBytes has released Leisure Suit Larry in the Land of the Lounge Lizards for the Commodore 64, a complete conversion of the adventure Al Lowe wrote for Sierra in 1987. The release was announced on 25 December 2026 on the Forum64 board and the download is free, as CRT, D64 and D81 disk images and also as a WiC64 version that can be played online. The project started in 2024 and the team announced in early December that the game had gone gold after 31 months of work.",
+        "Four German developers are behind it. Dirk «TheRealWanderer» Becker and Markus «Courage» Spiering handled programming and graphics, Ole «SkulleateR» Krüger the German localisation and Benjamin «Nordischsound» Dibbert the music and sound effects, which play on the Commodore's SID chip.",
+        "Memory was the hard part. The C64's 64 KB cannot hold the whole game at once, so each scene —Lefty's bar, the street, the disco or the honeymoon suite— is loaded separately, and a bytecode engine of their own interprets the original's scripts in a much more compact form. Dialogue appears along the top edge of the screen, because the chosen graphics format does not get on well with text, and unlike the PC's EGA version the animations keep running while it is on screen. Letting characters walk in front of and behind objects took layers and drawing tricks.",
+        "The graphics have been redrawn for the C64 and the team has reworked some puzzles: they warn that anyone keeping their typed-up 1987 walkthrough should have written it in pencil. The game is played with the cursor keys or a joystick in port 2 and commands are typed in English, as in the original, with five save slots: F7 and then F3 to save, F1 to load.",
+        "You need a Commodore 64, a C128 in C64 mode, a C64 Ultimate or the VICE emulator with true drive emulation, plus a WiC64 portal account to save or load games from the browser. The itch.io page offers three packages: the game alone (3.3 MB), the print files to build the box and disks (71 MB) or both (74 MB); the team's own site also has the standalone disk images. The page states that no generative AI was used, and in December ZZAP!64 magazine gave it 90% and its Sizzler award.",
+        "RetroBytes is a fan team unaffiliated with Sierra or with the current licence holders, and this is an unofficial conversion. Caviar Series has not tested the game: instructions and requirements are on the project page."
+      ]
+    }
+  },
+  {
+    "slug": "banshee-aga-50fps-patch",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T20:19:00+01:00",
+    "platform": "Commodore Amiga 1200 · A4000 (AGA)",
+    "category": "games",
+    "image": "banshee-aga-50fps-patch",
+    "source": "Sviru · itch.io",
+    "url": "https://sviru.itch.io/banshee-50fps",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "English Amiga Board · hilo técnico del parche",
+        "url": "https://eab.abime.net/showthread.php?t=125089"
+      },
+      {
+        "name": "Sviru · página técnica de la serie Amiga 50 fps",
+        "url": "https://sviru007.github.io/amiga-50fps/banshee.html"
+      },
+      {
+        "name": "Indie Retro News · cobertura del parche",
+        "url": "https://www.indieretronews.com/2026/12/banshee-incredible-shoot-em-up-gets.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "development"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Banshee duplica su velocidad: un parche lleva el clásico de Amiga AGA a 50 fps",
+      "seo_title": "Banshee para Amiga AGA a 50 fps",
+      "summary": "Sviru publica un parche de WHDLoad que lleva Banshee, el matamarcianos de Core Design para Amiga AGA, de 25 a 50 fotogramas por segundo con un motor de dibujo nuevo y asistencia de IA declarada.",
+      "highlights": [
+        "unas 1.200 líneas de ensamblador 68020",
+        "un 45 % menos de trabajo por imagen",
+        "los jefes de final de fase, el modo de dos jugadores y el final"
+      ],
+      "subheadings": {
+        "1": "Un motor de dibujo nuevo",
+        "4": "Requisitos y estado de las pruebas"
+      },
+      "body": [
+        "El desarrollador Sviru ha publicado un parche que lleva Banshee, el matamarcianos que Core Design firmó en 1994 para Amiga AGA, de 25 a 50 fotogramas por segundo. Se distribuye en su ficha de itch.io y se apoya en una instalación de WHDLoad que aporta el usuario: los archivos del juego original no se incluyen en ningún momento y todo el proceso —elegir la copia propia, aplicar el parche y descargar la carpeta terminada— ocurre en el navegador, sin enviar nada a ningún servidor.",
+        "Lo que cambia es la forma de dibujar. El autor ha sustituido el camino de renderizado por unas 1.200 líneas de ensamblador 68020 a las que ahora informan las once rutinas de dibujo del original, y ha dejado intacta la lógica del juego: misma velocidad, mismas reglas y mismos gráficos. El original copiaba la pantalla completa de seis bitplanes por cada imagen, algo que se llevaba cerca del 60 % del tiempo de trabajo; ahora solo se añade una línea nueva a medida que avanza el escenario y se limpian las zonas que dejan libres los objetos en movimiento, con la CPU encargándose del fondo desde una copia en fast RAM y los bombarderos grandes resolviéndose en un solo blit junto a su fondo.",
+        "A eso se suman el triple búfer, el aprovechamiento de los tiempos muertos del original —que dedicaba cerca de la mitad de cada fotograma a esperar el siguiente— y la activación de las cachés de la CPU, que en esta instalación estaban apagadas. La medición del autor en un A1200 emulado habla de un 45 % menos de trabajo por imagen. Como el chipset AGA permite desplazamientos laterales de cuarto de píxel, el fondo ahora se desliza 1,5 píxeles por fotograma en lugar de saltar 3 píxeles cada dos.",
+        "El trabajo de ingeniería inversa también fue considerable: desensamblado del bucle principal, del dibujo, del desplazamiento y de los cambios de nivel, 21 puntos del código original redirigidos al motor nuevo y más de 70 scripts de prueba, medición y compilación escritos solo para este juego. El autor grabó partidas reales y las reprodujo fotograma a fotograma, y las comprobaciones de hardware de WHDLoad —Snoop y las esperas del blitter— pasan limpias en un 68060 emulado.",
+        "Para usarlo hace falta un Amiga AGA con 68020 o superior, 2 MB de chip RAM y fast RAM —el autor trabajó con 4 MB—, una instalación de WHDLoad 4.0 de Banshee y la versión en disquete, no la de CD32. La tecla F9 alterna entre 50 y 25 fotogramas por segundo. La instalación de WHDLoad es obra de JOTD y el entrenador es de Arise, de Decay; el parche es un proyecto independiente de Sviru, sin relación con Core Design, y está hecho con asistencia de IA (Claude).",
+        "El autor lo ha probado en un A1200 real y, en emulador, la primera fase completa y partes de la segunda a la cuarta, además de los cambios de nivel y el reinicio tras perder una partida. Quedan sin verificar los jefes de final de fase, el modo de dos jugadores y el final, y pide a quien lo pruebe que le cuente su procesador, su memoria y lo que ha visto."
+      ]
+    },
+    "en": {
+      "title": "Banshee doubles its speed: a patch takes the Amiga AGA classic to 50 fps",
+      "seo_title": "Banshee for the Amiga AGA at 50 fps",
+      "summary": "Sviru releases a WHDLoad patch that takes Banshee, Core Design's Amiga AGA shoot 'em up, from 25 to 50 frames per second with a new drawing engine and declared AI assistance.",
+      "highlights": [
+        "about 1,200 lines of 68020 assembler",
+        "45% less work per picture",
+        "the end-of-level bosses, the two-player mode and the ending"
+      ],
+      "subheadings": {
+        "1": "A new drawing engine",
+        "4": "Requirements and test status"
+      },
+      "body": [
+        "Developer Sviru has released a patch that takes Banshee, the shoot 'em up Core Design signed in 1994 for the Amiga AGA, from 25 to 50 frames per second. It is distributed on his itch.io page and relies on a WHDLoad install supplied by the user: the original game's files are never included, and the whole process —picking your own copy, applying the patch and downloading the finished folder— happens in the browser, with nothing uploaded to any server.",
+        "What changes is the way the game draws. The author replaced the rendering path with about 1,200 lines of 68020 assembler that all eleven of the original's drawing routines now report to, leaving the game logic untouched: same speed, same rules, same graphics. The original copied the whole six-bitplane screen for every picture, which ate around 60% of its working time; now only one new line is added as the level scrolls and the areas left free by moving objects are cleaned, with the CPU handling the background from a fast RAM copy and the big bombers done in a single blit together with their background.",
+        "On top of that come triple buffering, putting the original's idle waiting time to work —it spent about half of every frame waiting for the next one— and switching the CPU caches on, which were off in this install. The author's measurement on an emulated A1200 comes to 45% less work per picture. Because the AGA chipset allows quarter-pixel sideways scrolling, the background now glides 1.5 pixels per frame instead of jumping 3 pixels every other frame.",
+        "The reverse-engineering work was considerable too: disassembling the main loop, the drawing, the scrolling and the level changes, redirecting 21 places in the original code into the new engine and writing more than 70 test, measurement and build scripts for this game alone. The author recorded real play and replayed it frame by frame, and WHDLoad's hardware checks —Snoop and blitter waits— run clean on an emulated 68060.",
+        "Using it needs an AGA Amiga with a 68020 or better, 2 MB of chip RAM and fast RAM —the author worked with 4 MB—, a WHDLoad 4.0 install of Banshee and the floppy version, not the CD32 one. The F9 key toggles between 50 and 25 frames per second. The WHDLoad install is JOTD's work and the trainer comes from Arise of Decay; the patch is an independent Sviru project, unaffiliated with Core Design, and was made with AI assistance (Claude).",
+        "The author has tested it on a real A1200 and, in emulation, the whole first level plus parts of levels two to four, along with level changes and restarting after losing. Still unverified are the end-of-level bosses, the two-player mode and the ending, and he asks anyone who tries it to report their processor, memory and what they saw."
+      ]
+    }
+  },
+  {
+    "slug": "sucker-kid-soccer-kid-remake",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T20:19:00+01:00",
+    "platform": "Windows · Linux",
+    "category": "homebrew",
+    "image": "sucker-kid-soccer-kid-remake",
+    "source": "Almost There Games · itch.io",
+    "url": "https://almost-there-games.itch.io/sucker-kid",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Indie Retro News · cobertura del lanzamiento",
+        "url": "https://www.indieretronews.com/2026/12/sucker-kid-90s-soccer-kid-modernized.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Sucker Kid rehace Soccer Kid para PC con pantalla ancha y los discos originales",
+      "seo_title": "Sucker Kid, el remake de Soccer Kid",
+      "summary": "Almost There Games publica Sucker Kid, una reimplementación en pantalla ancha del Soccer Kid que Krisalis lanzó en 1993 para Amiga, con las quince fases originales, dificultad clásica y filtro CRT opcional.",
+      "highlights": [
+        "el pirata alienígena Scab roba el trofeo",
+        "quince fases repartidas en cinco países",
+        "Disk1.adf a Disk5.adf"
+      ],
+      "subheadings": {
+        "1": "Pantalla ancha sin perder el original",
+        "3": "Necesita los discos de Amiga AGA"
+      },
+      "body": [
+        "Almost There Games ha publicado Sucker Kid, una reimplementación para Windows y Linux del Soccer Kid que Krisalis Software lanzó en 1993 para Amiga. La historia arranca en la final del Mundial de 1994: el pirata alienígena Scab roba el trofeo, choca contra un asteroide y reparte los restos entre Inglaterra, Italia, Rusia, Japón y Estados Unidos, así que un chaval con un balón y mucha confianza en sí mismo sale a recomponerlo. La noticia la recogió Indie Retro News el 26 de diciembre de 2026.",
+        "El remake conserva la campaña completa —quince fases repartidas en cinco países— y el material gráfico del original: los gráficos de dibujos animados, las animaciones, la música, los efectos y las secuencias animadas siguen ahí, ahora con resoluciones y velocidades de fotograma modernas, juego a pantalla completa o en ventana y un filtro CRT opcional. Se puede elegir entre dificultad fácil y clásica, esta última sin puntos de control, y jugar con teclado o con mando.",
+        "Las habilidades del original están todas: regates, entradas deslizantes, toques, globos, cabezazos en plancha, chilenas y el truco de equilibrarse sobre el balón para alcanzar repisas más altas. Cada fase esconde once cromos de fútbol que dan acceso al juego de bonus y a una oportunidad de recuperar un trozo del trofeo, además de cofres, pasajes secretos y potenciadores, con colores del uniforme personalizables, ranuras de guardado, récords y logros.",
+        "El detalle que más llama la atención es la dependencia del original: el ejecutable pide los discos de la versión de Amiga AGA —Disk1.adf a Disk5.adf— colocados junto a él antes del primer arranque. La ficha del proyecto declara asistencia de IA en el código y está construida sobre SDL. Almost There Games trabaja además en un remake en 3D de DreamWeb.",
+        "Sucker Kid se distribuye en itch.io para Windows y Linux. Caviar Series no lo ha probado: los requisitos y las instrucciones están en la página del proyecto."
+      ]
+    },
+    "en": {
+      "title": "Sucker Kid rebuilds Soccer Kid for PC with widescreen and the original disks",
+      "seo_title": "Sucker Kid, the Soccer Kid remake",
+      "summary": "Almost There Games releases Sucker Kid, a widescreen reimplementation of the Soccer Kid Krisalis published for the Amiga in 1993, with all fifteen original stages, classic difficulty and an optional CRT filter.",
+      "highlights": [
+        "the alien pirate Scab steals the trophy",
+        "fifteen stages across five countries",
+        "Disk1.adf to Disk5.adf"
+      ],
+      "subheadings": {
+        "1": "Widescreen without losing the original",
+        "3": "It needs the Amiga AGA disks"
+      },
+      "body": [
+        "Almost There Games has released Sucker Kid, a reimplementation for Windows and Linux of the Soccer Kid that Krisalis Software published for the Amiga in 1993. The story starts at the 1994 World Cup final: the alien pirate Scab steals the trophy, crashes into an asteroid and scatters the remains across England, Italy, Russia, Japan and the United States, so a kid with a football and plenty of self-confidence sets out to put it back together. Indie Retro News covered the release on 26 December 2026.",
+        "The remake keeps the complete campaign —fifteen stages across five countries— and the original's artwork: the cartoon graphics, animations, music, sound effects and animated sequences are all still there, now at modern resolutions and frame rates, with fullscreen or windowed play and an optional CRT filter. You can pick Easy or Classic difficulty, the latter without checkpoints, and play with a keyboard or a controller.",
+        "Every move from the original is included: dribbling, sliding tackles, keepie-uppies, chips, flying headers, overhead kicks and balancing on the ball to reach higher ledges. Each stage hides eleven football cards that unlock the bonus game and a chance to recover a piece of the trophy, along with treasure chests, secret passages and power-ups, plus customisable kit colours, save slots, high scores and achievements.",
+        "The most striking detail is how much it depends on the original: the executable asks for the Amiga AGA game disks —Disk1.adf to Disk5.adf— placed beside it before the first launch. The project page declares AI assistance in the code and the game is built on SDL. Almost There Games is also working on a 3D remake of DreamWeb.",
+        "Sucker Kid is distributed on itch.io for Windows and Linux. Caviar Series has not tested it: requirements and instructions are on the project page."
+      ]
+    }
   }
 ]
