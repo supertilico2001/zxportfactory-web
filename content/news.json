@@ -5817,5 +5817,262 @@
         "The 1994 Donkey Kong was not a conversion of the 1981 arcade game: Pax Softnica and Nintendo EAD built a 100-level puzzle platformer with rules of its own, and for years it has been ranked among the best titles on the handheld. A colour remaster like this one, in the spirit of what Link's Awakening DX did in its day, is preservation with added value: it keeps the original intact and gives it a visual layer the 1989 machine could not offer."
       ]
     }
+  },
+  {
+    "slug": "alien-3-cd32-edition",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T18:04:57+01:00",
+    "platform": "Commodore Amiga CD32 (AGA)",
+    "category": "ports",
+    "image": "alien-3-cd32-edition",
+    "source": "Mister_Grave · itch.io",
+    "url": "https://mister-grave.itch.io/alien-3-cd32-edition",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Ficha del autor en itch.io",
+        "url": "https://mister-grave.itch.io/"
+      }
+    ],
+    "topics": [
+      "ai-lab"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Alien 3 vuelve al CD32 con los fondos de Mega Drive y dos bandas sonoras",
+      "seo_title": "Alien 3 CD32 Edition: remaster AGA",
+      "summary": "Mister_Grave publica una edición de Alien 3 para CD32 que toma los fondos AGA de la versión de Mega Drive en 64 colores, suma una segunda banda sonora remezclada y detecta sola las aceleradoras 68030.",
+      "highlights": [
+        "los fondos de Mega Drive en 64 colores, con su parallax y sus teselas animadas",
+        "la música en CD sonando a la vez que los efectos",
+        "con lo que se mantienen 25 fotogramas por segundo estables y parallax incluido"
+      ],
+      "subheadings": {
+        "2": "CD32 de serie y aceleradora",
+        "4": "Qué cambia respecto al original"
+      },
+      "body": [
+        "Mister_Grave ha publicado Alien 3 CD32 Edition, una revisión del Alien 3 de Probe Software y Virgin de 1992 para la consola de Commodore, distribuida en itch.io a precio libre y firmada el día de Navidad. La idea es llevar al CD32 el aspecto de la versión de Mega Drive: los fondos de Mega Drive en 64 colores, con su parallax y sus teselas animadas, la secuencia de presentación de la consola de Sega jugada en tiempo real, sus efectos de sonido y su detector de movimiento, y la música en CD sonando a la vez que los efectos. La ficha declara asistencia de IA en código, gráficos y sonido.",
+        "Al encender se reproduce un vídeo de introducción —el botón rojo lo salta— y después un menú deja elegir la banda sonora: con el botón rojo suena la música original del Amiga en CD, más los temas de Mega Drive en los tramos en los que la versión de Amiga estaba muda; con el azul, una banda sonora remezclada por el propio autor. En las opciones se ajustan los intentos (de 1 a 9), la dificultad, el cronómetro y el nivel por el que empieza una partida nueva, del 1-1 al 5-3 y los jefes del 1 al 5. En el mando, el botón rojo dispara, el azul salta, el verde cambia de arma y el de play pausa; el avance de la cruceta enciende y apaga el parallax del fondo.",
+        "En un CD32 de serie pueden notarse ralentizaciones a partir del cuarto nivel, y sobre todo en la zona 5, la colmena: ahí la cruceta quita el parallax del fondo para que el juego siga fluido, mientras que en la zona 1, donde no hace falta, no hace nada. Si hay un TF330 con 68030 y fast RAM, el juego lo detecta solo y usa un motor más rápido: los fondos los dibuja el 68030 desde la fast RAM y el código más cargado se ejecuta también desde ahí, con lo que se mantienen 25 fotogramas por segundo estables y parallax incluido.",
+        "Respecto al original cambian también los controles y la mezcla: la música y los efectos suenan juntos, y al pasar el salto al botón azul las opciones de sonido y control dejan su sitio al cronómetro y al selector de nivel. El cambio de arma se hace con el botón verde —antes era la barra espaciadora— y la pausa con el de play, que antes era la tecla P. Ripley y los alienígenas pasan por detrás de las tuberías y los muros en primer plano, como en la consola de Sega.",
+        "En los créditos figuran el juego original de Probe Software publicado por Virgin, la música original del Amiga de Matt Furniss, la versión de Mega Drive de Probe y Arena con música de Jeroen Tel, el esclavo de WHDLoad de Abaddon, JOTD y Galahad, el cd32load original de JOTD y Psygore, la rama 2.0 a 2.24 de Rochabian y Mister_Grave y el decodificador ADPCM de Kalms; la conversión al CD32, el remaster AGA, la banda sonora en CDDA y el esclavo son de Mister_Grave. La descarga ocupa 431 MB y se puede pagar lo que se quiera, incluido nada."
+      ]
+    },
+    "en": {
+      "title": "Alien 3 returns to the CD32 with Mega Drive backdrops and two soundtracks",
+      "seo_title": "Alien 3 CD32 Edition: an AGA remaster",
+      "summary": "Mister_Grave releases an Alien 3 edition for the CD32 that takes the Mega Drive backdrops into AGA at 64 colours, adds a second remixed soundtrack and detects 68030 accelerators on its own.",
+      "highlights": [
+        "the Mega Drive backdrops at 64 colours, with parallax and animated tiles",
+        "the CD music playing together with the effects",
+        "keeping a steady 25 frames per second with parallax included"
+      ],
+      "subheadings": {
+        "2": "Stock CD32 and accelerators",
+        "4": "What changes from the original"
+      },
+      "body": [
+        "Mister_Grave has released Alien 3 CD32 Edition, a revision of Probe Software and Virgin's 1992 Alien 3 for Commodore's console, distributed on itch.io at a pay-what-you-want price and dated Christmas Day. The aim is to bring the Mega Drive version's look to the CD32: the Mega Drive backdrops at 64 colours, with parallax and animated tiles, the Sega console's title sequence played back in real time, its sound effects and motion tracker, and the CD music playing together with the effects. The page declares AI assistance for code, graphics and sound.",
+        "On power-up an intro video plays - the red button skips it - and then a menu lets you pick the soundtrack: the red button plays the original Amiga music on CD plus the Mega Drive tunes in the stretches where the Amiga version was silent, while the blue button plays a soundtrack remixed by the author himself. The options cover tries (1 to 9), difficulty, the timer and the level a new game starts from, 1-1 to 5-3 plus bosses 1 to 5. On the pad the red button fires, blue jumps, green changes weapon and play pauses; pressing forward on the D-pad turns the background parallax on and off.",
+        "On a stock CD32 slowdowns may be felt from the fourth level on, and above all in zone 5, the hive: there the D-pad removes the background parallax so the game stays smooth, while in zone 1, where it is not needed, it does nothing. With a TF330 carrying a 68030 and fast RAM the game detects it by itself and uses a faster engine: the 68030 draws the backdrops from fast RAM and the busiest code also runs from there, keeping a steady 25 frames per second with parallax included.",
+        "Against the original, the controls and the mix change too: music and effects play together, and because jumping moved to the blue button the sound and control options give way to the timer and the level selector. Weapons change on the green button - they used to be on the space bar - and pause is on play, which used to be the P key. Ripley and the aliens pass behind the foreground pipes and walls, as on the Sega console.",
+        "The credits list the original game by Probe Software published by Virgin, the original Amiga music by Matt Furniss, the Mega Drive version by Probe and Arena with music by Jeroen Tel, the WHDLoad slave by Abaddon, JOTD and Galahad, the original cd32load by JOTD and Psygore, the 2.0 to 2.24 branch by Rochabian and Mister_Grave and the ADPCM decoder by Kalms; the CD32 conversion, the AGA remaster, the CDDA soundtrack and the slave are Mister_Grave's. The download is 431 MB and you may pay whatever you like, including nothing."
+      ]
+    }
+  },
+  {
+    "slug": "nibbler-c64-arcade-conversion",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T18:04:57+01:00",
+    "platform": "Commodore 64",
+    "category": "homebrew",
+    "image": "nibbler-c64-arcade-conversion",
+    "source": "AD RETROVIEW · itch.io",
+    "url": "https://ad-retroview.itch.io/nibbler-commodore-64-arcade-conversion",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Demo jugable en el navegador",
+        "url": "https://ad-retroview.itch.io/nibbler-arcade-c64-demo"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "Nibbler, la serpiente de recreativa de 1982, ya tiene versión para Commodore 64",
+      "seo_title": "Nibbler para Commodore 64",
+      "summary": "AD RETROVIEW publica una conversión de Nibbler para Commodore 64 con los 32 laberintos de la recreativa, modo demostración, tabla de récords con iniciales y efectos de sonido del SID.",
+      "highlights": [
+        "los 32 laberintos originales de la recreativa",
+        "En la tabla entran los diez mejores récords de la máquina.",
+        "el programa en PRG, la imagen de disco en D64 y la cinta en TAP"
+      ],
+      "subheadings": {
+        "2": "Qué trae la conversión",
+        "3": "Controles y compatibilidad"
+      },
+      "body": [
+        "AD RETROVIEW ha publicado Nibbler - Arcade Commodore 64, una conversión del desafío de recreativa de 1982 para el ordenador de Commodore. La serpiente crece con cada bocado y cada giro se vuelve más peligroso: hay que recorrer el laberinto, comerse toda la fruta y no chocar con el propio cuerpo antes de que se acabe el tiempo. El juego se vende en itch.io por un dólar o más y llega acompañado de una demo gratuita que se puede jugar en el navegador.",
+        "La conversión incluye los 32 laberintos originales de la recreativa, con los gráficos y las paletas recreados, movimiento suave de la serpiente y patrones animados en el cuerpo, dificultad y velocidad progresivas, fruta animada y efectos visuales de recreativa, un modo de atracción completo y los bonus de tiempo del original. El sonido corre a cargo del SID, con efectos inspirados en la máquina de 1982, y el juego se carga de una sola vez, sin esperas entre niveles.",
+        "El control es de recreativa: se juega con el joystick en el puerto 2, el botón de disparo arranca una partida nueva y, al introducir las iniciales en la tabla de récords, arriba y abajo eligen la letra, los lados se mueven entre posiciones y el disparo confirma. En la tabla entran los diez mejores récords de la máquina. Funciona en un Commodore 64 PAL con los 64 KB de serie y en el emulador VICE, sin hardware adicional.",
+        "El paquete trae el programa en PRG, la imagen de disco en D64 y la cinta en TAP, además de la portada digital y las instrucciones en inglés. El autor ya había firmado antes otras conversiones de recreativa para el mismo equipo, como la de BurgerTime, y en los comentarios de la ficha los jugadores ya le están pidiendo Guzzler y Xevious, dos clásicos que nunca llegaron al Commodore 64 en condiciones.",
+        "La escena del Commodore 64 mantiene un goteo constante de conversiones de recreativa y de recopilaciones, y este tipo de trabajos son la vía habitual para que un arcade de 1982 siga jugándose en el hardware original, con la velocidad y los tiempos del original en lugar de una adaptación libre. La demo en el navegador permite probar el movimiento de la serpiente antes de comprar el paquete completo."
+      ]
+    },
+    "en": {
+      "title": "Nibbler, the 1982 arcade snake, now has a Commodore 64 version",
+      "seo_title": "Nibbler for the Commodore 64",
+      "summary": "AD RETROVIEW releases a Nibbler conversion for the Commodore 64 with all 32 arcade maze layouts, an attract mode, an initials high-score table and SID sound effects.",
+      "highlights": [
+        "all 32 original arcade maze layouts",
+        "The table takes the machine's ten best scores.",
+        "the program as a PRG, the disk image as a D64 and the tape as a TAP"
+      ],
+      "subheadings": {
+        "2": "What the conversion brings",
+        "3": "Controls and compatibility"
+      },
+      "body": [
+        "AD RETROVIEW has released Nibbler - Arcade Commodore 64, a conversion of the 1982 arcade challenge for Commodore's home computer. The snake grows with every bite and every turn becomes more dangerous: you have to work through the maze, eat all the fruit and avoid crashing into your own body before time runs out. The game sells on itch.io for one dollar or more and comes with a free demo that can be played in the browser.",
+        "The conversion includes all 32 original arcade maze layouts, with the graphics and palettes recreated, smooth snake movement and animated body patterns, progressive difficulty and speed, animated fruit and arcade-style visual effects, a complete attract mode and the original time bonuses. Sound is handled by the SID, with effects inspired by the 1982 machine, and the game loads in a single pass, with no waiting between levels.",
+        "The controls are arcade controls: you play with the joystick in port 2, the fire button starts a new game and, when entering initials in the high-score table, up and down pick the letter, left and right move between positions and fire confirms. The table takes the machine's ten best scores. It runs on a PAL Commodore 64 with the standard 64 KB and on the VICE emulator, with no extra hardware.",
+        "The package contains the program as a PRG, the disk image as a D64 and the tape as a TAP, plus the digital cover artwork and English instructions. The author had already signed other arcade conversions for the same machine, such as BurgerTime, and in the comments on the page players are already asking him for Guzzler and Xevious, two classics that never had a proper Commodore 64 version.",
+        "The Commodore 64 scene keeps up a steady trickle of arcade conversions and compilations, and this kind of work is the usual route for a 1982 arcade game to stay playable on the original hardware, with the original's speed and timings rather than a loose adaptation. The demo in the browser lets you try the snake's movement before buying the full package."
+      ]
+    }
+  },
+  {
+    "slug": "kings-valley-snes-edition",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T18:04:57+01:00",
+    "platform": "Super Nintendo (SNES)",
+    "category": "ports",
+    "image": "kings-valley-snes-edition",
+    "source": "M.M. · itch.io",
+    "url": "https://mmretro.itch.io/msx2snes-kings-valley",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Desensamblado comentado del original, por antxiko",
+        "url": "https://github.com/antxiko/KingsValley-disassembly"
+      }
+    ],
+    "topics": [
+      "ai-lab"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "King's Valley, el puzle de Konami de 1985, corre en Super Nintendo tras recompilar su código Z80",
+      "seo_title": "King's Valley para Super Nintendo",
+      "summary": "El autor que firma como M.M. publica un parche que recompila instrucción a instrucción el King's Valley de MSX para que funcione en Super Nintendo, con el vídeo y el sonido del MSX recreados en la consola.",
+      "highlights": [
+        "se ha recompilado instrucción a instrucción al 65816",
+        "el vídeo del MSX (el chip TMS9918)",
+        "un parche que convierte el cartucho original en un juego para la consola de Nintendo"
+      ],
+      "subheadings": {
+        "2": "Qué necesita el jugador",
+        "3": "Quién ha hecho qué"
+      },
+      "body": [
+        "La aventura de pirámides que Konami publicó en MSX en 1985 vuelve a funcionar, esta vez en una Super Nintendo. El autor que firma como M.M. —MM RETRO— ha publicado Kings Valley SNES v1.2, un parche que convierte el cartucho original en un juego para la consola de Nintendo y que se descarga a precio libre desde itch.io.",
+        "El método no es una reescritura ni un emulador: el código Z80 original se ha recompilado instrucción a instrucción al 65816 de la Super Nintendo, y el vídeo del MSX (el chip TMS9918), el sonido del AY-3-8910 y los controles se han recreado sobre el hardware de la consola. El autor dice haberlo probado tanto en emuladores como en una máquina real. La ficha declara asistencia de IA: el recompilador y la capa de hardware se desarrollaron con ayuda de Claude, de Anthropic.",
+        "Para jugar hace falta el cartucho original de MSX King's Valley (Konami, referencia RC-727), de 16 KB, con el hash SHA-256 a8f807a0be90db6a01c43a948215a8761d1d7b92358279d6f2ce2dcfefab5d73. El parche se aplica con Floating IPS o con un parcheador BPS en línea: se elige el archivo .bps, después la ROM original y se guarda el resultado como .sfc. El parche comprueba el archivo y rechaza cualquier otro, y la ROM resultante ocupa 256 KB, con el hash SHA-256 bd07d51e58ec9b3d6447728657dfcecc00423269453251da8ae1913761e42826. No se distribuye ninguna ROM.",
+        "Los controles son los del original adaptados al mando: la cruceta camina, arriba y abajo suben escaleras, el botón B salta y usa el objeto que se lleva en la mano —lanza el cuchillo o cava con el pico— y arranca la partida desde la pantalla de título, y Start pausa, que en el MSX era la tecla F1. El juego es un puzle de plataformas en el que hay que recoger las gemas de cada fase y encontrar la salida esquivando a las momias.",
+        "En los créditos, el juego original es de Konami (1985), el desensamblado comentado es de antxiko y el port, las pruebas y la dirección son de MM RETRO. La ficha avisa de que es un proyecto de aficionados, no comercial y sin relación con Konami. Es el mismo autor que está llevando otros títulos de MSX a la Super Nintendo con el mismo método de recompilación."
+      ]
+    },
+    "en": {
+      "title": "King's Valley, Konami's 1985 puzzler, runs on the Super Nintendo after its Z80 code is recompiled",
+      "seo_title": "King's Valley for the Super Nintendo",
+      "summary": "The author working as M.M. releases a patch that recompiles the MSX King's Valley instruction by instruction so it runs on the Super Nintendo, with the MSX video and sound recreated on the console.",
+      "highlights": [
+        "recompiled instruction by instruction to the Super Nintendo's 65816",
+        "the MSX video (the TMS9918 chip), the AY-3-8910 sound",
+        "a patch that turns the original cartridge into a game for Nintendo's console"
+      ],
+      "subheadings": {
+        "2": "What the player needs",
+        "3": "Who did what"
+      },
+      "body": [
+        "The pyramid adventure Konami published on the MSX in 1985 works again, this time on a Super Nintendo. The author working as M.M. - MM RETRO - has released Kings Valley SNES v1.2, a patch that turns the original cartridge into a game for Nintendo's console and can be downloaded from itch.io at a pay-what-you-want price.",
+        "The method is neither a rewrite nor an emulator: the original Z80 code has been recompiled instruction by instruction to the Super Nintendo's 65816, and the MSX video (the TMS9918 chip), the AY-3-8910 sound and the controls have been recreated on the console's hardware. The author says it has been tested both on emulators and on real hardware. The page declares AI assistance: the recompiler and the hardware layer were developed with help from Claude, from Anthropic.",
+        "Playing it requires the original MSX cartridge King's Valley (Konami, reference RC-727), 16 KB, with the SHA-256 hash a8f807a0be90db6a01c43a948215a8761d1d7b92358279d6f2ce2dcfefab5d73. The patch is applied with Floating IPS or an online BPS patcher: you pick the .bps file, then the original ROM, and save the result as .sfc. The patch checks the file and refuses any other one, and the resulting ROM is 256 KB, with the SHA-256 hash bd07d51e58ec9b3d6447728657dfcecc00423269453251da8ae1913761e42826. No ROM is distributed.",
+        "The controls are the original ones adapted to the pad: the D-pad walks, up and down climb stairs, the B button jumps and uses the item in hand - it throws the knife or digs with the pickaxe - and starts the game from the title screen, and Start pauses, which used to be the F1 key on the MSX. The game is a puzzle platformer in which you have to collect the gems in each stage and find the way out while dodging the mummies.",
+        "In the credits, the original game belongs to Konami (1985), the commented disassembly is antxiko's and the port, testing and direction are MM RETRO's. The page notes that this is a fan project, non-commercial and unaffiliated with Konami. It is the same author who is taking other MSX titles to the Super Nintendo with the same recompilation method."
+      ]
+    }
+  },
+  {
+    "slug": "demoscout-1-0",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T18:04:57+01:00",
+    "platform": "Commodore Amiga (AmigaOS 3.x)",
+    "category": "development",
+    "image": "demoscout-1-0",
+    "source": "Isra Ortuño (Gogeta) · Amigatronics",
+    "url": "https://github.com/Amigatronics/DemoScout/releases/tag/v1.0",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Anuncio en Amigatronics",
+        "url": "https://amigatronics.com/2026/12/26/demoscout-1-0/"
+      },
+      {
+        "name": "Descarga en Hangar",
+        "url": "https://hangar.freemem.space/p/2997446"
+      }
+    ],
+    "topics": [
+      "downloads",
+      "preservation"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "DemoScout 1.0 busca, descarga y reproduce demos de Amiga sin salir del Workbench",
+      "seo_title": "DemoScout 1.0 para AmigaOS 3.x",
+      "summary": "Isra Ortuño publica DemoScout 1.0, un programa libre para AmigaOS 3.x que busca demos en pouet.net, las descarga y las reproduce en nativo o en una ventana con el emulador DemoUAE que va incluido.",
+      "highlights": [
+        "se elige una demo, se pulsa Play y se ve, sin descomprimir archivos ni configurar nada",
+        "un emulador basado en E-UAE que va incluido",
+        "nueve idiomas, entre ellos el español, el catalán, el euskera y el gallego"
+      ],
+      "subheadings": {
+        "2": "De pouet.net al disco duro",
+        "3": "Nativo, disquete y lista de reproducción"
+      },
+      "body": [
+        "DemoScout 1.0 ya está disponible para AmigaOS 3.x: se elige una demo, se pulsa Play y se ve, sin descomprimir archivos ni configurar nada. El programa lo firma Isra Ortuño (Gogeta), de Amigatronics, es gratuito y de código abierto con licencia GPL 2, y se publica en GitHub junto con el paquete DemoScout_1.0.lha, de 862 KB. Funciona de dos maneras: en nativo, con todo el Amiga para la demo, o emulada en una ventana mientras el Workbench sigue funcionando.",
+        "Al abrirlo aparecen las últimas producciones para Amiga que recoge pouet.net. Se puede buscar por título, grupo o party y acotar por años: al escribir «Revision 2019» sale lo que se presentó allí. Los filtros separan AGA, OCS/ECS y PPC, y las demos de las intros. Cada producción tiene su ficha con captura, fecha, votos y créditos, y lo que se descarga se ordena solo en cajones por grupo y por demo. Abre ZIP, LHA y DMS, y también lee discos ADF.",
+        "En el modo emulado, DemoUAE —un emulador basado en E-UAE que va incluido— elige un Amiga 500 o un Amiga 1200 según la demo. La tecla F pasa a pantalla completa y hay scanlines para quien eche de menos el tubo. Un medidor muestra la velocidad en todo momento: en un A1200 con PiStorm y una Raspberry Pi 3A+, la demo ARTE, de Sanity, va de media al 97 %, Fullmoon al 96 % e Ilyad al 98 %. Para no perder el ritmo se saltan imágenes cuando hace falta y las escenas más pesadas aún se ralentizan; con una Pi 4 o una CM4 hay más margen.",
+        "En nativo la demo se queda con toda la máquina, como la pensaron sus autores, y es la manera de ver las que piden un 68040 o un 68060. Muchos clásicos son discos que arrancan solos: DemoScout los graba en un disquete de verdad, reinicia el Amiga y la demo empieza desde DF0:. Siempre pregunta antes, porque se borra lo que haya en el disquete, y con una Gotek se puede guardar el ADF. También se pueden añadir demos a una lista y dejarlas puestas en orden o al azar, con un límite de tiempo, y al minimizar la ventana se convierte en un mini reproductor con la demo en marcha debajo.",
+        "Antes de instalarlo conviene saber qué pide: AmigaOS 3.0 o superior, un 68020 o mejor, el Workbench sobre una tarjeta gráfica de 15 bits o más, conexión a internet y AmiSSL 6.1 o superior. La PiStorm no es obligatoria, pero sí muy recomendable, porque la emulación pide un procesador muy rápido y en una aceleradora clásica irá demasiado lenta; sin ella se puede buscar, descargar y ver demos en nativo. No se incluye ningún Kickstart: para las demos de Amiga 500 hay que copiar el propio 1.3 en el cajón ROMs, y sin él se emulan en un A1200, más lento. El procesador emulado es un 68020 sin FPU y solo se usa el primer disco de cada demo. Viene con seis aspectos —el normal, Amber, Copper, Ice, Purple y Workbench— que son archivos de texto con los colores, y con nueve idiomas, entre ellos el español, el catalán, el euskera y el gallego."
+      ]
+    },
+    "en": {
+      "title": "DemoScout 1.0 finds, downloads and plays Amiga demos without leaving the Workbench",
+      "seo_title": "DemoScout 1.0 for AmigaOS 3.x",
+      "summary": "Isra Ortuño releases DemoScout 1.0, a free program for AmigaOS 3.x that searches pouet.net for demos, downloads them and plays them natively or in a window through the bundled DemoUAE emulator.",
+      "highlights": [
+        "you pick a demo, press Play and watch it, with no files to unpack and nothing to configure",
+        "an emulator based on E-UAE that comes bundled",
+        "nine languages, including Spanish, Catalan, Basque and Galician"
+      ],
+      "subheadings": {
+        "2": "From pouet.net to the hard disk",
+        "3": "Native mode, floppies and playlists"
+      },
+      "body": [
+        "DemoScout 1.0 is now available for AmigaOS 3.x: you pick a demo, press Play and watch it, with no files to unpack and nothing to configure. The program is signed by Isra Ortuño (Gogeta), of Amigatronics, it is free and open source under the GPL 2 licence, and it is published on GitHub together with the DemoScout_1.0.lha package, 862 KB. It works in two ways: natively, with the whole Amiga given over to the demo, or emulated in a window while the Workbench keeps running.",
+        "Opening it shows the latest Amiga productions listed on pouet.net. You can search by title, group or party and narrow things down by year: typing \"Revision 2019\" brings up what was shown there. The filters separate AGA, OCS/ECS and PPC, and demos from intros. Each production has its own sheet with a screenshot, date, votes and credits, and whatever you download is sorted by itself into drawers by group and by demo. It opens ZIP, LHA and DMS, and also reads ADF disks.",
+        "In emulated mode, DemoUAE - an emulator based on E-UAE that comes bundled - picks an Amiga 500 or an Amiga 1200 depending on the demo. The F key switches to full screen and there are scanlines for anyone who misses the tube. A meter shows the speed at all times: on an A1200 with a PiStorm and a Raspberry Pi 3A+, the demo ARTE, by Sanity, averages 97 %, Fullmoon 96 % and Ilyad 98 %. To keep the rhythm frames are skipped when needed and the heaviest scenes still slow down; with a Pi 4 or a CM4 there is more headroom.",
+        "In native mode the demo takes over the whole machine, as its authors intended, and it is the way to watch the ones that need a 68040 or a 68060. Many classics are self-booting disks: DemoScout writes them to a real floppy, reboots the Amiga and starts the demo from DF0:. It always asks first, because whatever is on the disk is erased, and with a Gotek you can save the ADF instead. Demos can also be added to a list and left running in order or at random, with a time limit, and when minimised the window becomes a mini player with the demo still running underneath.",
+        "Before installing it, it is worth knowing what it asks for: AmigaOS 3.0 or later, a 68020 or better, Workbench on a 15-bit or better graphics card, an internet connection and AmiSSL 6.1 or later. A PiStorm is not required but is strongly recommended, because the emulation needs a very fast processor and will be far too slow on a classic accelerator; without one you can still search, download and watch demos natively. No Kickstart is included: for Amiga 500 demos you have to copy your own 1.3 into the ROMs drawer, and without it they are emulated on a slower A1200. The emulated processor is a 68020 without an FPU and only the first disk of each demo is used. It ships with six looks - the normal one, Amber, Copper, Ice, Purple and Workbench - which are text files holding the colours, and with nine languages, including Spanish, Catalan, Basque and Galician."
+      ]
+    }
   }
 ]
