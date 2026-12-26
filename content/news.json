@@ -4756,5 +4756,329 @@
         "The detail that defines a run is the miner's headlamp: light drains over time, moving from full illumination to red, blue and darkness. Points come from coins and from landing on enemies, bosses and switches; every 2000 points earns an extra life and, on death, 3000 points can be traded for another chance. The game was shown at Retro Parla."
       ]
     }
+  },
+  {
+    "slug": "final-fight-md-amiga-demo",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Commodore Amiga 1200 (AGA)",
+    "category": "ports",
+    "image": "final-fight-md-amiga-demo",
+    "source": "Bionic Byte (itch.io)",
+    "url": "https://foxp4v.itch.io/final-fight-md-amiga",
+    "status": "published",
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Final Fight MD+ llega al Amiga 1200 con una demo nativa de dos rondas",
+      "seo_title": "Final Fight MD+ Amiga: demo para A1200 AGA",
+      "summary": "Bionic Byte publica gratis en itch.io una demo para Amiga 1200 AGA de Final Fight MD+, el fan game de Mega Drive de CFX Mauro Xavier: dos rondas completas, tres personajes y un motor AGA con blitter y copper.",
+      "highlights": [
+        "8 MB de Fast RAM",
+        "8 bitplanes",
+        "Guy, Cody y Haggar"
+      ],
+      "subheadings": {
+        "2": "Requisitos y controles"
+      },
+      "body": [
+        "Bionic Byte ha publicado en itch.io una demo nativa para Amiga 1200 con chipset AGA del fan game Final Fight MD+ que CFX Mauro Xavier firmó para Mega Drive. La descarga es gratuita y cubre las dos primeras rondas al completo: la intro, la estación de metro, el tren, el túnel, el ring con Sodom y el bonus del coche, con la música y los efectos de sonido de la versión de Mega Drive.",
+        "El motor gráfico está escrito específicamente para el chipset AGA, con 8 bitplanes, blitter y copper, e incluye intro nativa, pantalla de título, menús y selección de personaje con Guy, Cody y Haggar. La versión distribuida es la 3.1, llega en un ZIP con un archivo LhA y no necesita ninguna ROM ni imagen de disco: todo se instala en el disco duro del Amiga.",
+        "Los requisitos mínimos son un Amiga 1200 con AGA y 8 MB de Fast RAM, de los que unos 6 MB deben quedar libres, además de disco duro y WHDLoad; el autor recomienda un 68030 a 40 MHz. El control es con joystick de dos botones en el puerto 2 o con mando CD32, y las instrucciones vienen en README.txt en inglés y LEGGIMI_S37.txt en italiano.",
+        "El port sigue en desarrollo: se ha probado en MiSTer FPGA y en emulación, pero todavía no en hardware real. El autor señala como puntos flojos la llegada del tren a la estación, el momento más lento de la demo, y que en la ronda 2 no se dibuja la parte del personaje que queda detrás de las barras de energía. El proyecto es un fan game gratuito y no comercial, declara asistencia de IA en el código y no está afiliado ni licenciado por Capcom."
+      ]
+    },
+    "en": {
+      "title": "Final Fight MD+ reaches the Amiga 1200 with a native two-round demo",
+      "seo_title": "Final Fight MD+ Amiga: A1200 AGA demo",
+      "summary": "Bionic Byte releases a free Amiga 1200 AGA demo of Final Fight MD+, CFX Mauro Xavier's Mega Drive fan game: two complete rounds, three characters and an AGA engine using the blitter and the copper.",
+      "highlights": [
+        "8 MB of Fast RAM",
+        "8 bitplanes",
+        "Guy, Cody and Haggar"
+      ],
+      "subheadings": {
+        "2": "Requirements and controls"
+      },
+      "body": [
+        "Bionic Byte has released on itch.io a native Amiga 1200 demo with the AGA chipset of Final Fight MD+, the Mega Drive fan game by CFX Mauro Xavier. The download is free and covers the first two rounds in full: the intro, the subway station, the train, the tunnel, the ring against Sodom and the car bonus stage, with the music and sound effects of the Mega Drive version.",
+        "The graphics engine is written specifically for the AGA chipset, with 8 bitplanes, the blitter and the copper, and includes a native intro, title screen, menus and character select with Guy, Cody and Haggar. The build released is version 3.1, it arrives as a ZIP holding one LhA archive and needs no ROM or disk image: everything installs on the Amiga's hard drive.",
+        "The minimum requirements are an Amiga 1200 with AGA and 8 MB of Fast RAM, of which about 6 MB must be free, plus a hard disk and WHDLoad; the author recommends a 68030 at 40 MHz. Controls are a two-button joystick in port 2 or a CD32 pad, and the instructions ship as README.txt in English and LEGGIMI_S37.txt in Italian.",
+        "The port is still in development: it has been tested on MiSTer FPGA and in emulation, but not yet on real hardware. The author lists the train arriving at the station as the slowest moment of the demo, and notes that in round 2 the part of a character that goes behind the energy bars is not drawn. The project is a free, non-commercial fan game, declares AI assistance on the code and is neither affiliated with nor licensed by Capcom."
+      ]
+    }
+  },
+  {
+    "slug": "seven-pieces-of-the-moon-c64",
+    "date": "2026-12-21",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Commodore 64",
+    "category": "homebrew",
+    "image": "seven-pieces-of-the-moon-c64",
+    "source": "Vesa Heikkinen (itch.io)",
+    "url": "https://vesa-hei.itch.io/seven-pieces-of-the-moon",
+    "status": "published",
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Seven Pieces of the Moon: una aventura isométrica de 100 salas para Commodore 64",
+      "seo_title": "Seven Pieces of the Moon, aventura isométrica para C64",
+      "summary": "Vesa Heikkinen publica gratis Seven Pieces of the Moon, una aventura isométrica para C64 con más de 100 salas repartidas en siete mundos, siete jefes, música SID original y dos dificultades, firmada con asistencia de Claude.",
+      "highlights": [
+        "más de 100 salas",
+        "siete jefes",
+        "música SID original"
+      ],
+      "subheadings": {
+        "3": "Joystick y modo difícil"
+      },
+      "body": [
+        "Vesa Heikkinen ha publicado Seven Pieces of the Moon, una aventura isométrica para Commodore 64 que se descarga gratis en itch.io como imagen de cartucho Magic Desk de 497 kB. El juego bebe de la escuela de Last Ninja: más de 100 salas dibujadas a mano repartidas en siete mundos, desde la costa brumosa y las montañas nevadas hasta los jardines del palacio, las ruinas encantadas, un volcán, la ciudad de Edo de noche y los templos en las nubes.",
+        "La historia arranca cuando el Pergamino de la Luna se rompe en siete trozos: el jugador encarna a Kage y debe recuperarlos para recomponerlo. Hay salas secretas, combates de espada contra ninjas, samuráis y monjes, siete jefes —uno por cada fragmento del pergamino— y puzles con guardianes que exigen el objeto adecuado: calmar al tigre, alimentar al dragón del cielo o abrir el paso.",
+        "El inventario se completa con shurikens, bolas de arroz para recuperar energía, vidas extra y la espada lunar, y el pergamino hace de mapa con las salas ya visitadas. Las salas están animadas —nieve, pétalos, luciérnagas, pájaros y estrellas—, hay música SID original a tres voces para cada mundo con melodía de título y de jefe, pantalla de introducción a toda pantalla, pantalla de historia y modos normal y difícil.",
+        "Se juega con joystick en el puerto 2, el espacio abre el mapa y el botón de fuego sirve para atacar, coger objetos cercanos o lanzar un shuriken a un enemigo lejano. El autor firma el juego con asistencia de IA de Claude en código, gráficos, sonido y texto, no lo pone a la venta —las donaciones son opcionales— y lo ha probado en un C64 real con Kung Fu Flash 2; en el emulador VICE basta con adjuntar la imagen CRT."
+      ]
+    },
+    "en": {
+      "title": "Seven Pieces of the Moon: a 100-room isometric adventure for the Commodore 64",
+      "seo_title": "Seven Pieces of the Moon, isometric C64 adventure",
+      "summary": "Vesa Heikkinen releases Seven Pieces of the Moon for free: an isometric C64 adventure with more than 100 rooms across seven worlds, seven bosses, original SID music and two difficulty modes, made with Claude's help.",
+      "highlights": [
+        "more than 100 hand-built rooms",
+        "seven bosses",
+        "original SID music"
+      ],
+      "subheadings": {
+        "3": "Joystick and hard mode"
+      },
+      "body": [
+        "Vesa Heikkinen has released Seven Pieces of the Moon, an isometric adventure for the Commodore 64 that is a free download on itch.io as a 497 kB Magic Desk cartridge image. The game follows the school of Last Ninja: more than 100 hand-built rooms spread across seven worlds, from misty shores and snowy mountains to palace gardens, haunted ruins, a volcano, the city of Edo by night and the cloud temples in the sky.",
+        "The story starts when the Moon Scroll is torn into seven pieces: the player becomes Kage and must recover them and make the scroll whole again. There are secret rooms, sword fights against ninjas, samurai and monks, seven bosses —one guarding each piece of the scroll— and puzzles with guardians that demand the right item: calming the tiger, feeding the sky dragon or opening the way.",
+        "The inventory is rounded out with throwing stars, rice balls to restore energy, extra lives and the moon blade, while the parchment doubles as a map of the rooms already visited. Rooms are animated —falling snow, drifting petals, fireflies, birds and twinkling stars—, and there is original SID music for every world with a title tune and boss music, a full-screen intro picture, a story screen and normal and hard modes.",
+        "You play with a joystick in port 2, the space bar opens the map and the fire button attacks, picks up nearby items or throws a shuriken at a distant foe. The author signs the game with AI assistance from Claude on code, graphics, sound and text, does not sell it —donations are optional— and has tested it on a real C64 with a Kung Fu Flash 2; in the VICE emulator you only need to attach the CRT image."
+      ]
+    }
+  },
+  {
+    "slug": "warlock-firetop-mountain-amiga",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Commodore Amiga (OCS · ECS · AGA)",
+    "category": "homebrew",
+    "image": "warlock-firetop-mountain-amiga",
+    "source": "thall72 (itch.io)",
+    "url": "https://thall72.itch.io/the-warlock-of-firetop-mountain-amiga-edition",
+    "status": "published",
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "El Warlock of Firetop Mountain llega al Amiga con las 400 secciones del librojuego",
+      "seo_title": "The Warlock of Firetop Mountain, edición Amiga",
+      "summary": "La adaptación fan del clásico de Fighting Fantasy ya se descarga gratis para cualquier Amiga con 1 MB: el libro completo, más de 200 ilustraciones, dados que ruedan de verdad, mapa que se dibuja solo y cinco partidas guardadas.",
+      "highlights": [
+        "las 400 secciones",
+        "más de 200 ilustraciones",
+        "cinco partidas guardadas"
+      ],
+      "subheadings": {
+        "2": "Dados, mapa y hoja de aventura"
+      },
+      "body": [
+        "The Warlock of Firetop Mountain – Amiga Edition ya está disponible como descarga gratuita para cualquier Amiga con 1 MB de memoria: desde un A500 ampliado hasta un A1200, con gráficos OCS, ECS y AGA, Kickstart 1.3 o superior y sin necesidad de aceleradora ni Fast RAM. Es una adaptación fan, no oficial y no comercial, del librojuego que Steve Jackson e Ian Livingstone publicaron en 1982 y con el que arrancó la saga Fighting Fantasy.",
+        "La conversión incluye el libro entero, las 400 secciones con todas sus decisiones y todas sus formas de morir, y más de 200 ilustraciones a pluma: las originales de Russ Nicholson junto a otras nuevas en el mismo estilo, de modo que cada lugar, criatura y sorpresa desagradable tiene su propia imagen. Se conservan íntegras las reglas de Habilidad, Resistencia y Suerte, las rondas de ataque, la suerte en combate, las huidas y su precio, las espadas encantadas y las criaturas que no mueren cuando deberían.",
+        "Las tiradas se hacen con dos dados de marfil que ruedan sobre una mesa iluminada por un candil, y el mapa se dibuja solo conforme se explora: al morir y volver a empezar siguen ahí las pisadas en tinta desvaída y la calavera del lugar donde se cayó. Hay Hoja de Aventura con puntuaciones, oro, equipo y pociones, cinco partidas guardadas —cada una con su propio mapa—, música de título, sonido grabado y una tipografía dibujada para el juego.",
+        "Se distribuye en dos ediciones, una para disco duro de unos 8 MB que no necesita WHDLoad y otra de siete disquetes ADF, acompañadas de un manual de 36 páginas en color y de dos plantillas para imprimir. El código 68000 está escrito a mano por thall72 con asistencia de Claude, y el paquete no incluye ninguna ROM de Kickstart."
+      ]
+    },
+    "en": {
+      "title": "The Warlock of Firetop Mountain reaches the Amiga with all 400 sections of the gamebook",
+      "seo_title": "The Warlock of Firetop Mountain, Amiga Edition",
+      "summary": "The fan adaptation of the Fighting Fantasy classic is now a free download for any Amiga with 1 MB: the whole book, more than 200 illustrations, real tumbling dice, a map that draws itself and five save slots.",
+      "highlights": [
+        "all 400 sections",
+        "more than 200 pen-and-ink pictures",
+        "five save slots"
+      ],
+      "subheadings": {
+        "2": "Dice, map and Adventure Sheet"
+      },
+      "body": [
+        "The Warlock of Firetop Mountain – Amiga Edition is now available as a free download for any Amiga with 1 MB of memory: from an expanded A500 up to an A1200, with OCS, ECS and AGA graphics, Kickstart 1.3 or higher and no need for an accelerator or Fast RAM. It is an unofficial, non-commercial fan adaptation of the gamebook Steve Jackson and Ian Livingstone published in 1982, the book that started the Fighting Fantasy series.",
+        "The conversion includes the whole book, all 400 sections with every choice and every way to die, and more than 200 pen-and-ink pictures: Russ Nicholson's originals joined by new ones in the same style, so that every place, creature and nasty surprise has a picture of its own. The rules are kept in full: SKILL, STAMINA and LUCK, attack rounds, luck in battle, escapes and their price, enchanted blades and creatures that do not die when they ought to.",
+        "Dice are thrown as two ivory dice clattering across a lantern-lit table, and the map draws itself as you explore: die and start again, and your old footsteps are still there in faded ink, along with the skull where you fell. There is an Adventure Sheet with scores, gold, gear and potions, five save slots —each with its own map—, title music, recorded sound and a font drawn just for the game.",
+        "It ships in two editions, a hard-drive one of about 8 MB needing no WHDLoad and a seven-disk ADF one, together with a 36-page colour handbook and two sheets to print. The 68000 code is hand-written by thall72 with Claude's assistance, and the package includes no Kickstart ROM."
+      ]
+    }
+  },
+  {
+    "slug": "full-void-amiga-1200-demo",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Commodore Amiga 1200 · Amiga 4000 (AGA)",
+    "category": "ports",
+    "image": "full-void-amiga-1200-demo",
+    "source": "OutOfTheBit (itch.io)",
+    "url": "https://outofthebit.itch.io/full-void-amiga",
+    "status": "published",
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Full Void regresa a casa: demo nativa y gratis para el Amiga 1200",
+      "seo_title": "Full Void para Amiga 1200: demo gratis",
+      "summary": "OutOfTheBit publica como regalo de Navidad una demo de Full Void para Amiga 1200 y 4000: la cinemática de apertura y el primer nivel completo sobre un motor propio para AGA que usa el Copper, el Blitter y Paula.",
+      "highlights": [
+        "la cinemática de apertura y el primer nivel completo",
+        "sin Fast RAM",
+        "asistida por IA"
+      ],
+      "subheadings": {
+        "3": "Probada todavía sin hardware real"
+      },
+      "body": [
+        "OutOfTheBit ha publicado como regalo de Navidad una demo jugable y gratuita de Full Void para Amiga 1200 y 4000. El juego original, un plataformas cinemático ambientado en un futuro distópico dominado por una IA rebelde, se inspiró en los plataformas cinematográficos de la propia Amiga, y ahora el estudio devuelve el favor con un motor escrito para el chipset AGA que echa mano del Copper, del Blitter y de Paula para llevar a la máquina el arte de píxeles y la banda sonora originales.",
+        "La demo incluye la cinemática de apertura y el primer nivel completo y sale en dos ediciones: una de disquetes con tres discos de juego, un disco de guardado en blanco y un instalador de Workbench, y otra para disco duro en forma de drawer de Workbench con audio de más calidad y una sintonía de título más larga. Solo pide un Amiga 1200 con AGA y 2 MB de Chip RAM, sin Fast RAM, y teclado o joystick en el puerto 2.",
+        "El autor cuenta que el Full Void original se programó al cien por cien a mano en C y que, al abordar el port en solitario, se apoyó en Codex para terminar esta demo, que la ficha de itch.io marca como asistida por IA en el apartado de código. De momento solo la ha probado en FS-UAE con configuraciones PAL y NTSC de A1200, de modo que pide a quien la ejecute en una máquina real que cuente su modelo, su CPU, su memoria y si carga desde disquete o desde disco duro.",
+        "La demo está en desarrollo y se puede descargar gratis, mientras el juego completo sigue a la venta en Steam. El proyecto es el mismo título que OutOfTheBit publicó en PC y consolas, traído de vuelta a la familia Amiga con la intención de que los dueños de un A1200 o un A4000 puedan jugarlo en su propio equipo."
+      ]
+    },
+    "en": {
+      "title": "Full Void comes home: a free native demo for the Amiga 1200",
+      "seo_title": "Full Void on the Amiga 1200: free demo",
+      "summary": "OutOfTheBit releases a Christmas demo of Full Void for the Amiga 1200 and 4000: the opening cinematic and the whole first level on a custom AGA engine that uses the Copper, the Blitter and Paula.",
+      "highlights": [
+        "the opening cinematic and the whole first level",
+        "no Fast RAM required",
+        "AI Assisted"
+      ],
+      "subheadings": {
+        "3": "Not yet tested on real hardware"
+      },
+      "body": [
+        "OutOfTheBit has released a free, playable Christmas demo of Full Void for the Amiga 1200 and 4000. The original game, a cinematic platformer set in a dystopian future held in the grip of a rogue AI, took its inspiration from the Amiga's own cinematic platformers, and the studio now returns the favour with an engine written for the AGA chipset that leans on the Copper, the Blitter and Paula to bring the pixel art and the original soundtrack to the machine.",
+        "The demo includes the opening cinematic and the whole first level and comes in two editions: a floppy one with three game disks, a blank save disk and a Workbench installer, and a hard-drive one as a Workbench drawer with higher-quality audio and a longer title track. It asks only for an Amiga 1200 with AGA and 2 MB of Chip RAM, with no Fast RAM required, plus a keyboard or a joystick in port 2.",
+        "The author explains that the original Full Void was coded 100% by hand in C and that, tackling the port on his own, he used Codex to finish this demo, which the itch.io listing marks as AI Assisted on code. So far he has only tried it in FS-UAE with PAL and NTSC A1200 configurations, so he asks anyone running it on real hardware to report their model, CPU, memory and whether they loaded from floppy or hard drive.",
+        "The demo is in development and free to download, while the full game remains on sale on Steam. This is the same title OutOfTheBit released on PC and consoles, brought back to the Amiga family so that owners of an A1200 or an A4000 can play it on their own machine."
+      ]
+    }
+  },
+  {
+    "slug": "mintvid-1-6-1",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Commodore Amiga (AmigaOS 3, 68k)",
+    "category": "development",
+    "image": "mintvid-1-6-1",
+    "source": "Darren Banfi / Boingball (itch.io)",
+    "url": "https://boingball.itch.io/mintvid",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "amiga-news.de",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00173-EN.html"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "MintVID 1.6.1 amplía el vídeo en streaming del Amiga con IPTV y descargas reanudables",
+      "seo_title": "MintVID 1.6.1: vídeo y streaming en el Amiga",
+      "summary": "El reproductor de vídeo MintVID sube a la versión 1.6.1 para el AmigaOS clásico de 68k: listas M3U propias con 35 países, descargas que siguen tras perder la conexión y AmiSSL 5.1 como único requisito de cifrado.",
+      "highlights": [
+        "35 países",
+        "AmiSSL 5.1",
+        "un A1200 con 68060 a 50 MHz"
+      ],
+      "subheadings": {
+        "2": "IPTV y descargas que no se cortan"
+      },
+      "body": [
+        "MintVID, el reproductor de vídeo para el AmigaOS clásico de 68k firmado por Darren Banfi, ha estrenado la versión 1.6.1. La aplicación reproduce archivos locales en MP4, MKV y AVI con códecs como H.264, MPEG-1/2, MPEG-4 Parte 2, WMV, Cinepak y MJPEG, en modos nativos AGA/HAM y RTG, con sonido estéreo sincronizado a través de Paula o de una tarjeta AHI.",
+        "La novedad principal de esta entrega es el capítulo IPTV: se pueden abrir listas M3U propias y elegir entre canales de 35 países, y las descargas continúan aunque se pierda la conexión. Además, ahora basta con tener AmiSSL 5.1 o posterior, cuando antes la aplicación rechazaba cualquier versión que no fuera la última publicada.",
+        "La versión 1.6.0, aparecida unos días antes, ya había devuelto la reproducción completa de los vídeos musicales de YouTube sin necesidad de cuenta, y había estrenado la decodificación H.264 por hardware en PiStorm, capaz de reproducir esos mismos vídeos hasta 720p. También desapareció el problema de las emisiones a 720p que se congelaban y luego corrían para recuperar el tiempo perdido.",
+        "El programa mantiene la búsqueda de YouTube, los canales de Twitch con chat experimental, la calidad adaptativa que baja cuando la CPU no llega y vuelve a subir cuando se recupera, y compilaciones específicas para 68020, 68030, 68040 y 68060. Necesita AmigaOS 3.0 o superior y un 68020 como mínimo, aunque se recomienda un 68030 o más: el autor ha probado en real un vídeo musical completo en un A1200 con 68060 a 50 MHz, y también un A600 con PiStorm reproduciendo esos vídeos a 720p por WiFi."
+      ]
+    },
+    "en": {
+      "title": "MintVID 1.6.1 widens Amiga streaming with IPTV and resumable downloads",
+      "seo_title": "MintVID 1.6.1: video and streaming on the Amiga",
+      "summary": "The MintVID video player moves up to version 1.6.1 for classic 68k AmigaOS: your own M3U lists with 35 countries, downloads that carry on after a lost connection and AmiSSL 5.1 as the only crypto requirement.",
+      "highlights": [
+        "35 countries",
+        "AmiSSL 5.1",
+        "an A1200 with a 68060 at 50 MHz"
+      ],
+      "subheadings": {
+        "2": "IPTV and downloads that survive"
+      },
+      "body": [
+        "MintVID, the video player for classic 68k AmigaOS by Darren Banfi, has reached version 1.6.1. The application plays local files in MP4, MKV and AVI with codecs such as H.264, MPEG-1/2, MPEG-4 Part 2, WMV, Cinepak and MJPEG, in native AGA/HAM and RTG display modes, with synchronised stereo sound through Paula or an AHI sound card.",
+        "The headline feature of this release is IPTV: you can open your own M3U channel lists and pick from channels in 35 countries, and downloads carry on after a lost connection. On top of that, AmiSSL 5.1 or newer is now enough, where earlier versions refused anything but the latest release.",
+        "Version 1.6.0, published a few days earlier, had already restored full playback of YouTube music videos with no account needed, and had introduced H.264 decoding in hardware on PiStorm, able to play those same videos at up to 720p. It also fixed 720p streams that used to freeze and then race to catch up.",
+        "The program keeps its YouTube search, Twitch live channels with experimental chat, adaptive quality that steps down when the CPU falls behind and back up when it recovers, and CPU-specific 68020, 68030, 68040 and 68060 builds. It needs AmigaOS 3.0 or later and a 68020 at minimum, though a 68030 or faster is recommended: the author has tested a full music video on real hardware in an A1200 with a 68060 at 50 MHz, and an A600 with a PiStorm playing those videos at 720p over WiFi."
+      ]
+    }
+  },
+  {
+    "slug": "copperscreen-1-4-0",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T11:10:33+01:00",
+    "platform": "Windows · macOS · Linux",
+    "category": "emulation",
+    "image": "copperscreen-1-4-0",
+    "source": "ilehtoranta / CopperScreen (GitHub)",
+    "url": "https://github.com/ilehtoranta/CopperScreen",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "amiga-news.de",
+        "url": "https://www.amiga-news.de/en/news/AN-2026-12-00172-EN.html"
+      }
+    ],
+    "topics": [
+      "emulation"
+    ],
+    "es": {
+      "title": "CopperScreen 1.4.0 añade grabaciones reanudables y un piloto automático con IA",
+      "seo_title": "CopperScreen 1.4.0, emulador de Amiga en .NET",
+      "summary": "El emulador de Amiga escrito en C# y .NET 10 estrena la versión 1.4.0: grabaciones largas que se pueden pausar y retomar, y CopperPlay, un experimento de IA que intenta jugar solo si se le da una clave de OpenAI.",
+      "highlights": [
+        "C# y .NET 10",
+        "grabaciones de larga duración",
+        "clave de la API de OpenAI"
+      ],
+      "subheadings": {
+        "2": "CopperPlay, la IA que juega sola"
+      },
+      "body": [
+        "CopperScreen, el emulador de Amiga para Windows, macOS y Linux escrito en C# y .NET 10, ha publicado la versión 1.4.0. Desde el primer informe sobre el proyecto se han corregido varios problemas técnicos y ha engordado la parte pensada para jugar: la versión 1.3.0 ya traía biblioteca de juegos con importación de configuraciones de UAE, estados guardados, controles personalizables, capturas y grabación de vídeo, además de perfiles de Amiga 600 y A600HD con soporte IDE.",
+        "La entrega actual añade grabaciones de larga duración que se pueden pausar en cualquier momento y retomar más tarde, y estrena CopperPlay, una función experimental y opcional de IA que, entre otras cosas, intenta jugar sola a los juegos. Para usarla hace falta una clave de la API de OpenAI aparte.",
+        "El proyecto se presenta como un emulador de escritorio nativo apoyado en el motor ligero CopperMod y mantiene su enfoque poco habitual: en lugar de reescribir la máquina en C o en ensamblador, levanta el sistema sobre el entorno de .NET, lo que le permite reaprovechar bibliotecas modernas de interfaz, vídeo y audio para construir su interfaz y sus funciones de captura.",
+        "Las versiones se publican en el repositorio oficial del autor, ilehtoranta, que acompaña cada entrega con sus notas de cambios y avisa de que CopperPlay es una función en pruebas: sin la clave de OpenAI correspondiente, el emulador funciona igual que antes y el piloto automático simplemente queda fuera de juego."
+      ]
+    },
+    "en": {
+      "title": "CopperScreen 1.4.0 adds resumable recordings and an AI autopilot",
+      "seo_title": "CopperScreen 1.4.0, a .NET Amiga emulator",
+      "summary": "The Amiga emulator written in C# and .NET 10 reaches version 1.4.0: long-play recordings that can be paused and resumed, and CopperPlay, an AI experiment that tries to play on its own if you supply an OpenAI key.",
+      "highlights": [
+        "C# and .NET 10",
+        "long-play recordings",
+        "a separate OpenAI API key"
+      ],
+      "subheadings": {
+        "2": "CopperPlay, the AI that plays on its own"
+      },
+      "body": [
+        "CopperScreen, the Amiga emulator for Windows, macOS and Linux written in C# and .NET 10, has published version 1.4.0. Since the first report on the project, several technical issues have been fixed and the gaming side has grown fatter: version 1.3.0 already brought a game library with the ability to import UAE configurations, save states, customisable controls, screenshots and video recording, plus Amiga 600 and A600HD profiles with IDE support.",
+        "The current release adds long-play recordings that can be paused at any point and resumed later, and introduces CopperPlay, an optional, experimental AI feature that, among other things, tries out games on its own. Using it requires a separate OpenAI API key.",
+        "The project presents itself as a native desktop emulator powered by the lightweight CopperMod engine and keeps its unusual approach: rather than rewriting the machine in C or assembly, it stands the system on the .NET environment, which lets it reuse modern interface, video and audio libraries to build its front end and its capture features.",
+        "Releases are published in the author's official repository, ilehtoranta, which ships each build with its changelog and warns that CopperPlay is an experimental feature: without the matching OpenAI key the emulator works exactly as before and the autopilot simply stays out of the game."
+      ]
+    }
   }
 ]
