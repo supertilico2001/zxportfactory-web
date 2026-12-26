@@ -5448,5 +5448,374 @@
         "The program is open source under the GNU GPL 3.0 licence and its code is on GitHub. It needs macOS screen recording permission to work: without it the system blocks the application."
       ]
     }
+  },
+  {
+    "slug": "truxton-aga-50fps",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Commodore Amiga (AGA)",
+    "category": "ports",
+    "image": "truxton-aga-50fps",
+    "source": "Sviru · itch.io",
+    "url": "https://sviru.itch.io/truxton-50fps",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Anuncio en English Amiga Board",
+        "url": "https://eab.abime.net/showthread.php?t=125081"
+      },
+      {
+        "name": "Página del autor",
+        "url": "https://sviru007.github.io/amiga-50fps/truxton.html"
+      }
+    ],
+    "topics": [
+      "ai-lab"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Truxton llega al Amiga AGA con un motor propio a 50 fps",
+      "seo_title": "Truxton para Amiga AGA a 50 fps",
+      "summary": "Sviru publica una conversión del Truxton de Mega Drive para Amiga AGA, con motor nuevo en ensamblador 68020, 50 fps en un A1200 básico y asistencia de IA declarada.",
+      "highlights": [
+        "50 fps casi todo el tiempo en un A1200 con 68EC020 y 4 MB de fast RAM",
+        "unas 4.700 líneas de ensamblador 68020",
+        "524.288 bytes, CRC32 5BD0882D"
+      ],
+      "subheadings": {
+        "2": "Blitter, copper y CPU a la vez",
+        "3": "Requisitos, ROM y estado"
+      },
+      "body": [
+        "Sviru (sviru007) ha publicado Truxton 50FPS AGA, una conversión del Truxton de Mega Drive —Tatsujin en Japón— para Amiga con chipset AGA, distribuida en itch.io y anunciada hoy mismo en el English Amiga Board. La presentación promete 50 fps casi todo el tiempo en un A1200 con 68EC020 y 4 MB de fast RAM, con las tres armas y todos sus niveles de potencia, la bomba de calavera y los jefes. El autor aclara que es un proyecto independiente, sin relación con Toaplan ni Sega, y que se ha hecho con asistencia de IA (Claude).",
+        "El trabajo se reparte en dos mitades. Por un lado hay un motor nuevo escrito desde cero para AGA: unas 4.700 líneas de ensamblador 68020 que se ocupan de gráficos, sonido, entrada y carga. Por otro, la lógica del juego original sigue ejecutándose en el 68020: el autor desmontó el código de Mega Drive, mapeó una a una alrededor de 6.000 instrucciones de 68000 y recondujo los 132 puntos donde el juego hablaba con el hardware de la consola hacia el motor nuevo.",
+        "Los gráficos llegan prácticamente completos: misma resolución, mismos fotogramas de animación y cada color del campo con su propio pen repartido en seis bitplanes; solo el panel lateral queda simplificado, resuelto con sprites de hardware y menos colores. Blitter, copper y CPU trabajan a la vez con triple búfer, lecturas de 32 bits y listas de blitter alimentadas por interrupciones mientras el procesador prepara el fotograma siguiente en fast RAM. El motor lleva además un mapa de lo que ya está cubierto en pantalla para no limpiar dos veces el fondo, y convierte las teselas de la consola en bitplanes al vuelo, conservando las imágenes ya terminadas para la próxima vez.",
+        "El autor dice haber comparado pixel a pixel 596 fotogramas de cuatro escenas cargadas, con más de 20 compilaciones internas y más de 120 scripts de prueba y medición. Se necesita un Amiga AGA con 68020 o superior, 2 MB de chip, 4 MB de fast RAM, WHDLoad y unos 3 MB de disco. El ROM de Mega Drive lo aporta el usuario —524.288 bytes, CRC32 5BD0882D— y todo el proceso ocurre en el navegador: el archivo no se sube a ningún servidor y la música se graba del propio ROM en la página.",
+        "El estado es de lanzamiento con avisos. Está probado en un A1200 real con 68060 y en un A1200 emulado, con los cinco jefes y las dos primeras fases a fondo, pero nadie ha llegado todavía al final. Con el arma azul a plena potencia los haces se alternan y parpadean algo más que en la consola."
+      ]
+    },
+    "en": {
+      "title": "Truxton arrives on the Amiga AGA with a new engine at 50 fps",
+      "seo_title": "Truxton for the Amiga AGA at 50 fps",
+      "summary": "Sviru releases a conversion of Mega Drive's Truxton for the Amiga AGA, with a new 68020 assembly engine, 50 fps on a stock A1200 and declared AI assistance.",
+      "highlights": [
+        "50 fps almost all the time on an A1200 with its standard 68EC020 and 4 MB of fast RAM",
+        "about 4,700 lines of 68020 assembler",
+        "524,288 bytes, CRC32 5BD0882D"
+      ],
+      "subheadings": {
+        "2": "Blitter, copper and CPU at once",
+        "3": "Requirements, ROM and status"
+      },
+      "body": [
+        "Sviru (sviru007) has released Truxton 50FPS AGA, a conversion of Mega Drive's Truxton —Tatsujin in Japan— for AGA Amigas, distributed on itch.io and announced today on the English Amiga Board. The pitch promises 50 fps almost all the time on an A1200 with its standard 68EC020 and 4 MB of fast RAM, with all three weapons at every power level, the skull bomb and the bosses. The author states that it is an independent project, unaffiliated with Toaplan or Sega, and that it was made with AI assistance (Claude).",
+        "The work splits in two. On one side there is a new engine written from scratch for AGA: about 4,700 lines of 68020 assembler handling graphics, sound, input and loading. On the other, the original game logic still runs on the Amiga's own 68020: the author took the Mega Drive code apart, mapped around 6,000 68000 instructions one by one and redirected all 132 places where the game talked to the console hardware into the new engine.",
+        "The graphics came across almost entirely: same resolution, same animation frames and every playfield colour on its own pen across six bitplanes; only the side panel is simplified, built from hardware sprites with fewer colours. Blitter, copper and CPU work at the same time with triple buffering, 32-bit fetches and blitter lists fed by interrupts while the processor gets the next frame ready in fast RAM. The engine also keeps a map of what is already covered on screen so no background is cleaned twice, and converts console tiles into bitplanes on the fly, keeping finished pictures for the next time.",
+        "The author says 596 frames from four heavy scenes were checked pixel by pixel, across more than 20 internal builds and more than 120 test and measurement scripts. It needs an AGA Amiga with a 68020 or better, 2 MB of chip RAM, 4 MB of fast RAM, WHDLoad and about 3 MB of disk space. The player supplies their own Mega Drive ROM —524,288 bytes, CRC32 5BD0882D— and everything happens in the browser: the file is not uploaded anywhere and the music is recorded from that ROM on the page itself.",
+        "The status is a release with caveats. It has been tested on a real A1200 with a 68060 and on an emulated A1200, with all five bosses and the first two stages played at length, but nobody has reached the ending yet. With the blue weapon at full power the beams take turns, so they flicker a little more than on the console."
+      ]
+    }
+  },
+  {
+    "slug": "demons-of-asteborg-dx-gba",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Nintendo Game Boy Advance",
+    "category": "homebrew",
+    "image": "demons-of-asteborg-dx-gba",
+    "source": "Neofid Studios",
+    "url": "https://neofid-studios.com/en-us/products/pre-order-demons-of-asteborg-dx-new-boxed-cartridge-with-printed-manual-for-game-boy-advance",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/random-game-saturday-demons-of-asteborg-dx-game-boy-advance"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "es": {
+      "title": "Demons of Asteborg DX se edita en cartucho físico para Game Boy Advance",
+      "seo_title": "Demons of Asteborg DX para Game Boy Advance",
+      "summary": "Neofid Studios abre la preventa de Demons of Asteborg DX en cartucho para Game Boy Advance, con manual impreso, pegatinas y ediciones europea y japonesa a 59 euros.",
+      "highlights": [
+        "cuesta 59 euros y se ofrece en edición EU/NA y JP",
+        "más potencia, más colores, más contenido y bonus nuevos",
+        "cartucho transparente y un manual a color"
+      ],
+      "subheadings": {
+        "1": "Qué añade la versión DX",
+        "3": "Formato físico y preventa"
+      },
+      "body": [
+        "Neofid Studios ha abierto la preventa de Demons of Asteborg DX en cartucho para Game Boy Advance. El producto incluye caja con carátula a color, manual impreso y pegatinas, cuesta 59 euros y se ofrece en edición EU/NA y JP. La ficha indica que funciona en la Game Boy Advance original y también en Analogue Pocket, y la propia tienda advierte de que se trata de una producción homebrew independiente, sin licencia, respaldo ni vínculo con Nintendo.",
+        "DX es el remake de Demons of Asteborg, el primer juego del estudio. La descripción promete más potencia, más colores, más contenido y bonus nuevos, además de un reequilibrio de la dificultad, aprovechando lo que puede dar la portátil de 32 bits de Nintendo. La preventa aplica una política de cancelación con un 10% de gastos de gestión, pensada para cubrir costes de producción no recuperables de tiradas pequeñas.",
+        "El juego original ya ha pasado por Mega Drive, Switch y Evercade, y Time Extension lo ha señalado como uno de los títulos que mejor funcionan en la portátil. Su cobertura subraya que la edición de Game Boy Advance conserva todo el contenido, con cartucho transparente y un manual a color como reclamo para quien sigue comprando formato físico. El artículo menciona de pasada ediciones para SNES y Neo Geo sin detallar su estado, así que no hay confirmación de fechas ni disponibilidad en esa pieza.",
+        "La preventa se gestiona desde la tienda de Neofid Studios y el envío se produce con la fabricación del lote. Para quien siga el catálogo del estudio, la versión de Game Boy Advance se suma a una lista de plataformas poco habitual para un juego hecho fuera de la industria, con soporte declarado para hardware original y no solo para emuladores."
+      ]
+    },
+    "en": {
+      "title": "Demons of Asteborg DX gets a physical Game Boy Advance cartridge",
+      "seo_title": "Demons of Asteborg DX for Game Boy Advance",
+      "summary": "Neofid Studios opens pre-orders for Demons of Asteborg DX on a Game Boy Advance cartridge, with a printed manual, stickers and European and Japanese editions at €59.",
+      "highlights": [
+        "costs €59 and is offered in EU/NA and JP editions",
+        "more power, more colours, more content and new bonuses",
+        "a transparent cartridge and a colour manual"
+      ],
+      "subheadings": {
+        "1": "What the DX version adds",
+        "3": "Physical release and pre-orders"
+      },
+      "body": [
+        "Neofid Studios has opened pre-orders for Demons of Asteborg DX on a Game Boy Advance cartridge. The boxed set includes a colour-printed cover, a printed manual and stickers, costs €59 and is offered in EU/NA and JP editions. The listing says it works on original Game Boy Advance hardware and on Analogue Pocket, and the studio states plainly that this is an independent homebrew production, unlicensed and unaffiliated with Nintendo.",
+        "DX is a remake of Demons of Asteborg, the studio's first game. The product page promises more power, more colours, more content and new bonuses, plus rebalanced difficulty, using what the 32-bit handheld can offer. Pre-order cancellations carry a 10% processing fee, which the studio says covers administrative and non-recoverable production costs on small runs.",
+        "The original game has already appeared on Mega Drive, Switch and Evercade, and Time Extension picked the Game Boy Advance edition as one of the releases that suits the handheld best. Its coverage notes that the edition keeps all the content, with a transparent cartridge and a colour manual as the hook for people who still buy physical media. The piece mentions SNES and Neo Geo editions in passing without detailing their status, so no dates or availability are confirmed there.",
+        "Pre-orders are handled through the Neofid Studios shop, with shipping tied to the production run. For anyone following the studio, the Game Boy Advance release adds another platform to an unusually long list for a game made outside the industry, with support stated for original hardware and not only for emulators."
+      ]
+    }
+  },
+  {
+    "slug": "dragon-ball-advanced-adventure-32x",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Sega 32X",
+    "category": "ports",
+    "image": "dragon-ball-advanced-adventure-32x",
+    "source": "old_pirate · itch.io",
+    "url": "https://old-pirate.itch.io/dragon-ball-advanced-adventure-32x",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Ficha en PDRoms",
+        "url": "https://pdroms.de/sega-32x/dragon-ball-advanced-adventure-sega-32x-game"
+      }
+    ],
+    "topics": [
+      "development"
+    ],
+    "es": {
+      "title": "Dragon Ball: Advanced Adventure salta de Game Boy Advance al Sega 32X",
+      "seo_title": "Dragon Ball: Advanced Adventure para Sega 32X",
+      "summary": "Un aficionado que firma como old_pirate publica un port no oficial de Dragon Ball: Advanced Adventure al Sega 32X, con mapper SSF, pantalla ampliada y funcionamiento en consola real.",
+      "highlights": [
+        "un mapper SSF",
+        "resolver un fallo que impedía arrancar en consola real",
+        "no está autorizado"
+      ],
+      "subheadings": {
+        "1": "Correcciones en dos días",
+        "3": "Un accesorio con poco catálogo"
+      },
+      "body": [
+        "El autor que firma como old_pirate ha publicado en itch.io un port de Dragon Ball: Advanced Adventure para Sega 32X. Se trata de la conversión del plataformas que Bandai llevó a Game Boy Advance, reconstruido para el accesorio de Mega Drive con un mapper SSF, y su rasgo más visible es el área de pantalla ampliada respecto al original portátil. La descarga ocupa 8 MB y el proyecto se distribuye gratis desde la ficha del autor, que también mantiene versiones para Neo Geo y Mega Drive.",
+        "El desarrollo ha sido rápido y con correcciones. La versión 1.0.1 llegó para resolver un fallo que impedía arrancar en consola real, y la 1.0.3, publicada hoy, arregla una sección imposible de superar. En los comentarios de la ficha, un usuario avisaba de una pantalla roja al iniciar y el autor respondía con la revisión corregida en pocas horas.",
+        "El port es trabajo de aficionados y no está autorizado: Dragon Ball: Advanced Adventure es un juego cuyos derechos pertenecen a sus titulares originales, y esta conversión se ofrece sin licencia de ninguna clase. Quien la pruebe en hardware real debería tenerlo presente: es un ejercicio técnico sobre una plataforma olvidada, no una reedición oficial.",
+        "El 32X fue el accesorio de Sega que añadía dos procesadores SH-2 a la Mega Drive y que apenas tuvo catálogo propio. Que un aficionado saque partido del mapper SSF para llevar un juego de Game Boy Advance a esa máquina, con más superficie de pantalla y funcionamiento en consola real, entra en la misma corriente de ports recientes que están devolviendo actividad a plataformas de los noventa con poca vida comercial."
+      ]
+    },
+    "en": {
+      "title": "Dragon Ball: Advanced Adventure jumps from Game Boy Advance to the Sega 32X",
+      "seo_title": "Dragon Ball: Advanced Adventure for the Sega 32X",
+      "summary": "A hobbyist known as old_pirate releases an unofficial port of Dragon Ball: Advanced Adventure to the Sega 32X, with an SSF mapper, a wider screen and support for real hardware.",
+      "highlights": [
+        "an SSF mapper",
+        "Version 1.0.1 arrived to fix a bug that stopped the game booting on real hardware",
+        "is not authorised"
+      ],
+      "subheadings": {
+        "1": "Two days of fixes",
+        "3": "An add-on with a thin library"
+      },
+      "body": [
+        "A hobbyist going by old_pirate has published a port of Dragon Ball: Advanced Adventure for the Sega 32X on itch.io. It is a conversion of the platformer Bandai brought to the Game Boy Advance, rebuilt for the Mega Drive add-on using an SSF mapper, and its most visible feature is a wider screen area than the handheld original. The download is 8 MB and the project is distributed for free from the author's page, which also hosts versions for Neo Geo and Mega Drive.",
+        "Development has been fast and fix-heavy. Version 1.0.1 arrived to fix a bug that stopped the game booting on real hardware, and 1.0.3, published today, clears a section that could not be passed. In the comments on the page a user reported a red screen at start-up and the author replied with a corrected revision within hours.",
+        "The port is hobbyist work and is not authorised: Dragon Ball: Advanced Adventure is a game whose rights belong to its original holders, and this conversion ships with no licence of any kind. Anyone testing it on real hardware should keep that in mind: it is a technical exercise on a forgotten platform, not an official reissue.",
+        "The 32X was Sega's add-on that put two SH-2 processors into the Mega Drive and ended up with a tiny library of its own. A hobbyist rebuilding a Game Boy Advance game for that machine, with a larger screen and support for real consoles, belongs to the same wave of recent ports that is putting commercial activity back into 1990s platforms that barely had any."
+      ]
+    }
+  },
+  {
+    "slug": "uraomote-mega-drive",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Sega Mega Drive / Genesis",
+    "category": "homebrew",
+    "image": "uraomote-mega-drive",
+    "source": "z50feitas · itch.io",
+    "url": "https://z50feitas.itch.io/uraomote",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Ficha en PDRoms",
+        "url": "https://pdroms.de/sega-genesis-megadrive/uraomote-sega-genesis-game"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Uraomote: un puzle de planchas de dos caras para Mega Drive, hecho con ayuda de Claude",
+      "seo_title": "Uraomote, puzle homebrew para Mega Drive",
+      "summary": "z50feitas publica Uraomote, un puzle homebrew para Mega Drive y Genesis inspirado en el KuruPara! de WonderSwan, con 512 kB de ROM, precio libre y asistencia de IA declarada.",
+      "highlights": [
+        "una ROM de 512 kB que se descarga desde itch.io con precio libre",
+        "alinear tres iguales en vertical, horizontal o diagonal",
+        "se ha desarrollado con ayuda de Claude"
+      ],
+      "subheadings": {
+        "1": "Planchas con dos caras",
+        "2": "Controles y modos"
+      },
+      "body": [
+        "z50feitas ha publicado Uraomote, un puzle homebrew para Sega Mega Drive y Genesis inspirado en KuruPara!, de Tom Create para WonderSwan, y en UraNoura, aparecido en DSiWare. Es una ROM de 512 kB que se descarga desde itch.io con precio libre —se puede pagar lo que se quiera, incluido cero— y la ficha lo marca todavía como prototipo.",
+        "La mecánica se apoya en planchas con dos dibujos distintos, uno delante y otro detrás. El jugador las mueve y las voltea para alinear tres iguales en vertical, horizontal o diagonal; al desaparecer, queda a la vista la cara posterior, lo que dispara reacciones en cadena. Anticipar lo que esconden las planchas es la parte que el autor considera divertida.",
+        "Los controles son mínimos: se mantiene A con la cruceta para mover y C para voltear. Los modos incluyen un maratón de 200 planchas, partidas contra la CPU, un modo de puzle, un tutorial y opciones. El único sistema en el que se ha probado es el emulador Genesis Plus GX, así que el comportamiento en consola real no está verificado.",
+        "El juego declara asistencia de IA: la ficha indica que se ha desarrollado con ayuda de Claude y que esa ayuda alcanza código, gráficos, sonidos y textos. Es el mismo patrón de transparencia que siguen otros proyectos homebrew recientes para máquinas de 8 y 16 bits, donde la IA se usa como herramienta de producción y se declara en la ficha en lugar de ocultarse."
+      ]
+    },
+    "en": {
+      "title": "Uraomote: a two-sided tile puzzler for the Mega Drive, built with help from Claude",
+      "seo_title": "Uraomote, a homebrew Mega Drive puzzler",
+      "summary": "z50feitas releases Uraomote, a homebrew puzzle game for the Mega Drive and Genesis inspired by WonderSwan's KuruPara!, with a 512 kB ROM, pay-what-you-want pricing and declared AI assistance.",
+      "highlights": [
+        "a 512 kB ROM available from itch.io on a pay-what-you-want basis",
+        "to line up three identical pictures vertically, horizontally or diagonally",
+        "was developed with assistance from Claude"
+      ],
+      "subheadings": {
+        "1": "Panels with two sides",
+        "2": "Controls and modes"
+      },
+      "body": [
+        "z50feitas has released Uraomote, a homebrew puzzle game for the Sega Mega Drive and Genesis inspired by Tom Create's KuruPara! on the WonderSwan and by UraNoura on DSiWare. It is a 512 kB ROM available from itch.io on a pay-what-you-want basis —you can pay anything, including nothing— and the page still lists it as a prototype.",
+        "The design rests on panels that carry two different pictures, one on the front and one on the back. The player moves and flips them to line up three identical pictures vertically, horizontally or diagonally; when panels disappear they reveal the hidden side, which triggers chain reactions. Planning ahead for what sits behind each panel is the part the author calls the fun of it.",
+        "Controls are minimal: hold A with the D-pad to move and press C to flip. Modes include a 200-panel marathon, matches against the CPU, a puzzle mode, a tutorial and options. The only system it has been tested on is the Genesis Plus GX emulator, so behaviour on real hardware is unverified.",
+        "The game declares AI assistance: the page says it was developed with assistance from Claude, covering code, graphics, sounds and text. It is the same transparent pattern other recent homebrew projects for 8-bit and 16-bit machines follow, where AI is used as a production tool and disclosed on the page rather than hidden."
+      ]
+    }
+  },
+  {
+    "slug": "cattenaccio-multiplataforma",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Amiga, Commodore 64, Amstrad CPC, MSX, ZX Spectrum, Spectrum Next y Mega Drive",
+    "category": "homebrew",
+    "image": "cattenaccio-multiplataforma",
+    "source": "purrmafrost · itch.io",
+    "url": "https://purrmafrost.itch.io/cattenaccio",
+    "status": "published",
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Cattenaccio: un mánager de fútbol con gatos para siete máquinas antiguas y el navegador",
+      "seo_title": "Cattenaccio, mánager de fútbol con gatos",
+      "summary": "purrmafrost publica Cattenaccio, un juego de gestión futbolística con gatos para Amiga, C64, Spectrum 128, Spectrum Next, CPC, MSX, Mega Drive y navegador, escrito con Claude según su declaración de IA.",
+      "highlights": [
+        "rebajado a 4,96 hasta el 11 de enero de 2027",
+        "un código de 30 letras y cifras",
+        "Ninguna máquina real ha ejecutado el juego todavía"
+      ],
+      "subheadings": {
+        "2": "Ligas, gatos y gritos",
+        "3": "Quién lo ha hecho"
+      },
+      "body": [
+        "El autor que firma como purrmafrost ha publicado Cattenaccio, un juego de gestión futbolística con gatos para siete máquinas antiguas y para el navegador. La temporada completa se puede jugar gratis en la propia página, y el juego completo cuesta 6,99 dólares, rebajado a 4,96 hasta el 11 de enero de 2027. La compra incluye versiones para Amiga, Commodore 64, ZX Spectrum 128, ZX Spectrum Next, Amstrad CPC, MSX y Mega Drive o Genesis, más un archivo único que funciona en el navegador sin conexión.",
+        "Cada formato llega en su envase habitual: disquete autoejecutable y versión para disco duro en Amiga, cartucho EasyFlash en Commodore 64, cinta de once minutos en Spectrum, archivo .nex para el Next, .dsk en CPC, cartucho ASCII8 de 256 kB en MSX y .bin de 512 kB en Mega Drive. En las máquinas de cinta y disquete no hay guardado: al empezar cada temporada el juego muestra un código de 30 letras y cifras que el jugador debe apuntar, y ese código vale en cualquier otra versión.",
+        "El diseño es de mánager puro con una vuelta de tuerca. Hay cuatro ligas de ocho clubes, 14 jornadas, copa, ascensos y descensos, y 32 temporadas por delante; el estadio empieza siendo una caja de cartón con 24 asientos. La plantilla son 64 gatos con tres números —patas, garras y ojo— y una manía que no se puede entrenar. Cada rival juega uno de cuatro planes que se anulan entre sí, y ganar atrae miradas que hacen que el siguiente club lleve libreta con el plan contrario. En cada parte se pueden dar tres gritos: HISS congela al equipo con balón, DINNER hace correr a todos y CATTENACCIO cierra la puerta atrás.",
+        "La declaración de IA es explícita: Claude escribió el código, los textos y las reglas, e hizo los dibujos, los sonidos y los arreglos musicales junto al responsable de la página, que aportó la idea. El autor detalla que la IA creó su propio lenguaje con traductores para Z80, 6502 y 68000, un ensamblador, un programa de dibujo y máquinas de prueba para cada ordenador. Los robots jugaron partidos completos contra la versión de navegador y varios emuladores ajenos —vAmigaWeb, VirtualC64, JSSpeccy 3, zx_go, tiny8bit, WebMSX y Genesis Plus GX— recorrieron cada versión. Ninguna máquina real ha ejecutado el juego todavía."
+      ]
+    },
+    "en": {
+      "title": "Cattenaccio: a cat football manager for seven old machines and the browser",
+      "seo_title": "Cattenaccio, a cat football manager",
+      "summary": "purrmafrost releases Cattenaccio, a cat football management game for the Amiga, C64, Spectrum 128, Spectrum Next, CPC, MSX, Mega Drive and the browser, written with Claude according to its AI disclosure.",
+      "highlights": [
+        "cut to $4.96 until 11 January 2027",
+        "a 30-character code of letters and figures",
+        "No real machine has run the game yet"
+      ],
+      "subheadings": {
+        "2": "Leagues, cats and shouts",
+        "3": "Who made it"
+      },
+      "body": [
+        "A developer going by purrmafrost has released Cattenaccio, a cat football management game for seven old machines and for the browser. One full season can be played for free on the page itself, and the full game costs $6.99, cut to $4.96 until 11 January 2027. The purchase includes versions for the Amiga, Commodore 64, ZX Spectrum 128, ZX Spectrum Next, Amstrad CPC, MSX and Mega Drive or Genesis, plus a single file that runs in the browser without a connection.",
+        "Each format ships in its usual packaging: a self-starting disk plus a hard-disk version on the Amiga, an EasyFlash cartridge on the Commodore 64, an eleven-minute tape on the Spectrum, a .nex file for the Next, .dsk on the CPC, a 256 kB ASCII8 cartridge on the MSX and a 512 kB .bin on the Mega Drive. Tape and disk machines have no saved games: at the start of each season the game shows a 30-character code of letters and figures for the player to write down, and that code works on every other version.",
+        "The design is management first with a twist. There are four leagues of eight clubs, 14 match days, a cup, promotion and relegation, and 32 seasons ahead; the ground starts as a cardboard box with 24 seats. The squad is 64 cats with three numbers —legs, claws and eye— and one habit that no training will change. Every opponent plays one of four plans that cancel each other out, and winning draws eyes that make the next club bring a notebook with the plan that stops yours. Each half allows three shouts: HISS freezes the team with the ball, DINNER makes everybody run and CATTENACCIO shuts the door.",
+        "The AI disclosure is explicit: Claude wrote the code, the texts and the rules and made the pictures, sounds and music arrangements alongside the page's owner, who had the idea. The author explains that the AI built its own small language with translators for the Z80, the 6502 and the 68000, an assembler, a drawing program and test machines for every computer in the list. Robots played whole matches against the browser build and third-party emulators —vAmigaWeb, VirtualC64, JSSpeccy 3, zx_go, tiny8bit, WebMSX and Genesis Plus GX— ran through each version. No real machine has run the game yet."
+      ]
+    }
+  },
+  {
+    "slug": "donkey-kong-dx-game-boy-color",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T15:38:28+01:00",
+    "platform": "Nintendo Game Boy Color",
+    "category": "preservation",
+    "image": "donkey-kong-dx-game-boy-color",
+    "source": "Marc Max · Kensu William · Jorge 2D · toruzz",
+    "url": "https://www.marcrobledo.com/game-boy/donkey-kong-dx/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Otakufreaks",
+        "url": "https://www.otakufreaks.com/hack-donkey-kong-dx-game-boy-color/"
+      },
+      {
+        "name": "Entrevista en Time Extension",
+        "url": "https://www.timeextension.com/features/interview-it-is-our-gift-to-game-boy-and-donkey-kong-fans-meet-the-rom-hacker-whos-spent-the-past-four-years-remastering-donkey-kong-94"
+      }
+    ],
+    "topics": [
+      "preservation"
+    ],
+    "es": {
+      "title": "Donkey Kong DX: el clásico de Game Boy de 1994, remasterizado a color",
+      "seo_title": "Donkey Kong DX, remaster a color para Game Boy Color",
+      "summary": "Marc Max, Kensu William, Jorge 2D y toruzz publican Donkey Kong DX, un remaster a color del Donkey Kong de Game Boy de 1994, distribuido como parche BPS para su propio volcado del cartucho.",
+      "highlights": [
+        "el desarrollo ha llevado casi cuatro años",
+        "elimina las ralentizaciones del original",
+        "con CRC32 edab3378"
+      ],
+      "subheadings": {
+        "2": "Distribución por parche",
+        "3": "Por qué importa este juego"
+      },
+      "body": [
+        "Donkey Kong DX es un remaster a color del Donkey Kong que Nintendo publicó en Game Boy en 1994, y su versión 1.0 ya está disponible. El proyecto lo firman Marc Max en la programación y Kensu William, Jorge 2D y toruzz en los gráficos; según la página del autor el desarrollo ha llevado casi cuatro años, nivel por nivel, cuidando la distribución del color para aprovechar la paleta de Game Boy Color.",
+        "El resultado es una conversión completa a color que también elimina las ralentizaciones del original, funciona en hardware Game Boy Color real y en emuladores, y añade soporte de RetroAchievements. Las comparaciones de la propia página muestran el mismo nivel con y sin color, lo que deja claro que no se ha rediseñado el juego: se ha coloreado.",
+        "La distribución se hace por parche. El jugador debe aportar su propio volcado del cartucho original, con CRC32 edab3378, y aplicar el archivo BPS con el patcher en línea del autor o con cualquier herramienta compatible; la página también ofrece un formulario que aplica el parche a un ROM local. El parche está además en Romhacking.net, Romhack.ing y RomHack Plaza.",
+        "El Donkey Kong de 1994 no era una conversión del arcade de 1981: Pax Softnica y Nintendo EAD construyeron un juego de plataformas y puzles de 100 niveles con reglas propias, y durante años se ha considerado uno de los mejores títulos de la portátil. Un remaster a color como este, al estilo de lo que supuso Link's Awakening DX en su día, es preservación con valor añadido: mantiene el original intacto y le devuelve una capa visual que la máquina de 1989 no podía ofrecer."
+      ]
+    },
+    "en": {
+      "title": "Donkey Kong DX: the 1994 Game Boy classic gets a colour remaster",
+      "seo_title": "Donkey Kong DX, a colour remaster for Game Boy Color",
+      "summary": "Marc Max, Kensu William, Jorge 2D and toruzz release Donkey Kong DX, a colour remaster of 1994's Game Boy Donkey Kong, distributed as a BPS patch for your own cartridge dump.",
+      "highlights": [
+        "development has taken almost four years",
+        "removes the slowdowns of the original",
+        "with a CRC32 of edab3378"
+      ],
+      "subheadings": {
+        "2": "Patch-based distribution",
+        "3": "Why this game matters"
+      },
+      "body": [
+        "Donkey Kong DX is a colour remaster of the Donkey Kong Nintendo released on the Game Boy in 1994, and version 1.0 is out now. Marc Max is credited with the coding and Kensu William, Jorge 2D and toruzz with the graphics; the author's page says development has taken almost four years, level by level, carefully distributing colour to make the most of the Game Boy Color palette.",
+        "The result is a full colour conversion that also removes the slowdowns of the original, runs on real Game Boy Color hardware and emulators, and adds RetroAchievements support. The comparisons on the page show the same level with and without colour, which makes it clear the game has not been redesigned: it has been coloured in.",
+        "Distribution is patch-based. The player must supply their own dump of the original cartridge, with a CRC32 of edab3378, and apply the BPS file with the author's online patcher or any compatible tool; the page also offers a form that patches a local ROM. The patch is additionally hosted on Romhacking.net, Romhack.ing and RomHack Plaza.",
+        "The 1994 Donkey Kong was not a conversion of the 1981 arcade game: Pax Softnica and Nintendo EAD built a 100-level puzzle platformer with rules of its own, and for years it has been ranked among the best titles on the handheld. A colour remaster like this one, in the spirit of what Link's Awakening DX did in its day, is preservation with added value: it keeps the original intact and gives it a visual layer the 1989 machine could not offer."
+      ]
+    }
   }
 ]
