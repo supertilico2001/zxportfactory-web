@@ -1170,5 +1170,41 @@
     "sha256": "37ca64d359238df6cc509ce855a24b1ecc71832d5e2da4f98a24822171a1a1c3",
     "width": 2400,
     "height": 1350
+  },
+  "crylicedit-1-6-pro-amigaos": {
+    "subject_slug": "crylicedit-1-6-pro-amigaos",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://crylicstudios.itch.io/crylicedit",
+    "url": "https://img.itch.zone/aW1nLzM0ODczMDU4LnBuZw==/original/RZ%2B9%2BO.png",
+    "credit": "Crylic Studios - itch.io",
+    "alt_es": "CrylicEdit 1.6 con la barra de pestañas y el código fuente del propio editor en pantalla",
+    "alt_en": "CrylicEdit 1.6 showing its tab bar and the editor's own source code",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-26",
+    "evidence": "Share image declared by the linked official itch.io product page (linked from origin, not copied to the repository). Visually reviewed: an AmigaOS screenshot of the editor with its tab bar open on editor_tabs.c, matching the tab feature added in version 1.6.",
+    "sha256": "10f018e9802d72d4cf8a0d225de22d51aec41671633fb673af162fd5533305b9",
+    "width": 630,
+    "height": 500
+  },
+  "gps-case0036-parodius-msx": {
+    "subject_slug": "gps-case0036-parodius-msx",
+    "kind": "source_preview",
+    "origin": "official",
+    "relation": "exact",
+    "page": "https://www.gamepres.org/en/2026/12/26/case0036/",
+    "url": "https://www.gamepres.org/wp/wp-content/uploads/2026/12/wordpress-2-300x200.jpg",
+    "credit": "Game Preservation Society - ilustración de Parodius (Konami)",
+    "alt_es": "Ilustración con los cinco cazas de Parodius (MSX, Konami 1988) publicada por la Game Preservation Society",
+    "alt_en": "Illustration of the five Parodius space fighters (MSX, Konami 1988) published by the Game Preservation Society",
+    "rights_basis": "source_declared_og_image_link_preview_only",
+    "review_status": "approved",
+    "reviewed_at": "2026-12-26",
+    "evidence": "Share image declared by the linked preservation article (official source, linked and not copied). Visually reviewed: official artwork of the Parodius cast - penguin, Goemon, Tako and the other fighters - published with the case file. It is an illustration, not an in-game screenshot, and is presented as such.",
+    "sha256": "53f9eac0bd758aa186849d35da3e6826cd39f1008c6fa4bd0c38283aa6d4db6a",
+    "width": 300,
+    "height": 200
   }
 }

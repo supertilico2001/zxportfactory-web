@@ -4080,5 +4080,141 @@
         "In 1993 the game was lost among the flood of beat 'em ups and the arrival of polygonal arcades, and it never received an official home conversion. Konami believed in its universe enough to commission a manga in Japan and to give Elain a cameo in the 1998 fighting game Battle Tryst. The Nintendo Switch listing gives 24 December 2026 as the release date and HAMSTER as publisher."
       ]
     }
+  },
+  {
+    "slug": "crylicedit-1-6-pro-amigaos",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T02:20:25+01:00",
+    "platform": "Commodore Amiga (AmigaOS 3.x)",
+    "category": "development",
+    "image": "crylicedit-1-6-pro-amigaos",
+    "source": "Crylic Studios (itch.io)",
+    "url": "https://crylicstudios.itch.io/crylicedit",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "CrylicEdit Pro 1.6 (itch.io)",
+        "url": "https://crylicstudios.itch.io/cryliceditpro"
+      },
+      {
+        "name": "English Amiga Board - anuncio de CrylicEdit 1.6 y 1.6 Pro",
+        "url": "https://eab.abime.net/showthread.php?t=125083"
+      }
+    ],
+    "topics": [
+      "development",
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "CrylicEdit 1.6 llega a AmigaOS con pestañas y estrena edición Pro",
+      "seo_title": "CrylicEdit 1.6: pestañas y versión Pro",
+      "summary": "Crylic Studios publica CrylicEdit 1.6 con pestañas y estrena CrylicEdit Pro 1.6, una edición de pago con espacios de trabajo y plegado de código.",
+      "highlights": [
+        "vista rápida de los ficheros de la carpeta y gestión básica de renombrado y borrado",
+        "hasta 32 ventanas de edición y 256 macros",
+        "se vende en itch.io por un mínimo de 4,50 dólares"
+      ],
+      "subheadings": {
+        "1": "Qué añade la versión 1.6",
+        "3": "CrylicEdit Pro 1.6, de pago"
+      },
+      "body": [
+        "Crylic Studios ha publicado CrylicEdit 1.6 para AmigaOS 3.x, una actualización de su editor de texto ligero construido con GadTools que añade pestañas y previsualización de ficheros, y con ella ha presentado CrylicEdit Pro 1.6, una edición de pago pensada para proyectos grandes. La versión gratuita mantiene el planteamiento de siempre: leer ANSI, UTF-8 y UTF-16 y guardar en ANSI o UTF-8, resaltado de sintaxis configurable desde ENVARC:CrylicEdit-syntax.prefs, expresiones regulares en la búsqueda y el reemplazo, deshacer y rehacer en varios niveles y grabación de macros.",
+        "Pestañas, vista rápida de los ficheros de la carpeta y gestión básica de renombrado y borrado encabezan la lista de novedades. El editor también permite duplicar la línea actual, ajustar el espaciado entre líneas y grabar macros capaces de buscar, reemplazar, insertar caracteres ASCII, convertir páginas de códigos y cambiar mayúsculas y minúsculas, además de abrir su propia ayuda sin salir del programa. Las definiciones de sintaxis incluidas cubren Amiga E, BlitzBasic, HTML, CSS, XML y Pascal, y el arranque admite el parámetro PUBSCREEN=name para abrirse en una pantalla concreta.",
+        "La actualización corrige además la copia de saltos de línea al portapapeles, añade soporte de Ctrl+C en la línea de comandos y promete una ejecución más rápida con un resaltado de sintaxis más fino. Los requisitos de la edición gratuita siguen siendo modestos: AmigaOS 3.0 o superior, un procesador 68000 y 1 MB de memoria, con el chipset clásico o una tarjeta RTG.",
+        "La edición Pro sube el techo hasta 32 ventanas de edición y 256 macros, incorpora espacios de trabajo con listas de carpetas y ficheros, restaura la sesión anterior con los ficheros abiertos, busca y reemplaza texto en varios ficheros con recuento de coincidencias y barra de progreso, pliega bloques de código mediante marcadores definidos en las reglas de sintaxis y guarda hasta 32 marcadores de posición. Añade un menú de comandos AmigaDOS con 16 comandos generales y 16 por extensión de fichero, visibilidad de la CLI y atajos de F1 a F10 que usan las variables %f y %d para las rutas.",
+        "CrylicEdit Pro se vende en itch.io por un mínimo de 4,50 dólares, mientras que la versión gratuita se descarga desde la ficha del propio estudio. Las dos ediciones funcionan en cualquier Amiga con AmigaOS 3.0 y un 68000; la Pro pide 1,5 MB de memoria y recomienda 4 MB, y ambas aceptan pantallas del chipset original o RTG con distintas resoluciones y tipografías. El anuncio se publicó en el foro English Amiga Board, donde el estudio mantiene el hilo del programa."
+      ]
+    },
+    "en": {
+      "title": "CrylicEdit 1.6 brings tabs to AmigaOS and adds a paid Pro edition",
+      "seo_title": "CrylicEdit 1.6 for AmigaOS: tabs, Pro",
+      "summary": "Crylic Studios releases CrylicEdit 1.6 with tabs and debuts CrylicEdit Pro 1.6, a paid edition with workspaces and code folding.",
+      "highlights": [
+        "Tabs, a quick view of the files in the drawer and basic renaming and deleting",
+        "raises the ceiling to 32 editor windows and 256 macros",
+        "sells on itch.io for a minimum of $4.50"
+      ],
+      "subheadings": {
+        "1": "What version 1.6 adds",
+        "3": "CrylicEdit Pro 1.6, a paid edition"
+      },
+      "body": [
+        "Crylic Studios has released CrylicEdit 1.6 for AmigaOS 3.x, an update to its lightweight GadTools text editor that adds tabs and a file preview, and alongside it has introduced CrylicEdit Pro 1.6, a paid edition aimed at larger projects. The free version keeps its familiar approach: reading ANSI, UTF-8 and UTF-16 and saving to ANSI or UTF-8, syntax highlighting configured through ENVARC:CrylicEdit-syntax.prefs, regular expressions in find and replace, multi-level undo and redo, and macro recording.",
+        "Tabs, a quick view of the files in the drawer and basic renaming and deleting head the list of changes. The editor also duplicates the current line, sets per-pixel line spacing and records macros that can find, replace, insert ASCII characters, convert codepages and change case, and it opens its own help without leaving the program. The built-in syntax definitions cover Amiga E, BlitzBasic, HTML, CSS, XML and Pascal, and startup accepts a PUBSCREEN=name parameter to open on a chosen screen.",
+        "The update also fixes copying newline characters to the clipboard, adds Ctrl+C support in the command line and claims faster performance with finer syntax highlighting. Requirements for the free edition stay modest: AmigaOS 3.0 or higher, a 68000 processor and 1 MB of RAM, with the classic chipset or an RTG card.",
+        "The Pro edition raises the ceiling to 32 editor windows and 256 macros, adds workspaces with lists of drawers and files, restores the previous session with the open files, searches and replaces text across several files with match counts and a progress bar, folds code regions using markers defined in the syntax rules and stores up to 32 bookmarks. It adds an AmigaDOS command menu with 16 general commands and 16 per file extension, CLI visibility and F1-F10 shortcuts using the %f and %d path variables.",
+        "CrylicEdit Pro sells on itch.io for a minimum of $4.50, while the free version is a download from the studio's own page. Both editions run on any Amiga with AmigaOS 3.0 and a 68000; Pro asks for 1.5 MB of RAM and recommends 4 MB, and both accept original chipset or RTG screens at several resolutions and typefaces. The release was announced on the English Amiga Board, where the studio keeps the program's thread."
+      ]
+    }
+  },
+  {
+    "slug": "gps-case0036-parodius-msx",
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T02:20:25+01:00",
+    "platform": "MSX (cartucho)",
+    "category": "preservation",
+    "image": "gps-case0036-parodius-msx",
+    "source": "Game Preservation Society",
+    "url": "https://www.gamepres.org/en/2026/12/26/case0036/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Game Preservation Society - Case #0036 (japonés)",
+        "url": "https://www.gamepres.org/2026/12/26/case0036/"
+      },
+      {
+        "name": "Game Catalog - ficha de Parodius para MSX",
+        "url": "https://gacn.jp/en/8811002590008"
+      }
+    ],
+    "topics": [
+      "preservation",
+      "culture"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "La Game Preservation Society documenta el Parodius de MSX, origen de la saga",
+      "seo_title": "El Parodius de MSX, documentado",
+      "summary": "El caso número 36 de la serie de preservación repasa el Parodius de MSX de 1988: selección de personajes, campanas de TwinBee y música clásica.",
+      "highlights": [
+        "le suma las campanas de TwinBee",
+        "ya estaban en el original de MSX",
+        "emulación de blueMSX 2.8.2"
+      ],
+      "subheadings": {
+        "1": "Cinco pilotos y las campanas de TwinBee",
+        "3": "El origen de la fórmula"
+      },
+      "body": [
+        "La Game Preservation Society ha publicado el caso número 36 de su serie de preservación, dedicado esta vez a Parodius, el matamarcianos de Konami que llegó al MSX en cartucho en 1988 y que la asociación japonesa presenta como el punto de partida de una de las sagas más reconocibles de la compañía. El registro combina un vídeo corto con una ficha de catálogo y una explicación del juego.",
+        "El título parte del sistema de Gradius 2 y le suma las campanas de TwinBee, que aquí no solo dan puntos: habilitan equipo especial para superar los obstáculos de cada fase. La historia sigue a Tako, un programador que recorre la galaxia repartiendo sueños y que persigue a Bug, la parodia del baku que se alimenta de los sueños de la Tierra, acompañado por otros cuatro cazas: el pingüino de Antarctic Adventure y Penguin Adventure, Goemon, Popolon de la saga Knightmare y Big Viper, cuya nave corresponde en realidad al Sabre Tiger de la versión MSX de Salamander.",
+        "La asociación señala que el propio opening imita el de Gradius 2 hasta la forma en que aparecen las primeras letras y que las explosiones dibujan las sílabas «hi-de-bu», el grito de El puño de la estrella del norte. La música recurre a arreglos de piezas clásicas, una práctica que Konami ya usaba en el jingle de inicio de The End (1980) y en la banda sonora de Gyruss (1983), aquí integrada de manera que las melodías de Gradius derivan hacia temas clásicos.",
+        "La ficha concluye que los elementos que definieron la serie Parodius, la selección de personajes, el sistema de campanas, la ruleta de cápsulas de mejora y el uso de música clásica, ya estaban en el original de MSX. La asociación recuerda que este mes está dedicado al género de los matamarcianos y que el hilo común de los cuatro casos de diciembre se desvelará en su boletín de fin de mes.",
+        "El trabajo se ha preparado con emulación de blueMSX 2.8.2 y se reparte entre varias manos: partida grabada por Takeshi Kanazawa, texto y catalogación de Keigo Matsubara, traducción al inglés de Christopher Shimmin, edición de vídeo de Jean Monset y música del vídeo cedida por Masahiro Yuge. El texto curatorial se publica bajo licencia CC BY 4.0, mientras que el vídeo, las capturas y las imágenes del cartucho siguen siendo propiedad de sus titulares y se usan con fines de cita y de investigación."
+      ]
+    },
+    "en": {
+      "title": "Game Preservation Society documents MSX Parodius, the origin of the series",
+      "seo_title": "MSX Parodius documented by the GPS",
+      "summary": "Case number 36 in the preservation series covers 1988's MSX Parodius, where character selection, TwinBee's bells and classical music were already there.",
+      "highlights": [
+        "adds the bells from TwinBee",
+        "were already present in the MSX original",
+        "prepared with blueMSX 2.8.2 emulation"
+      ],
+      "subheadings": {
+        "1": "Five fighters and TwinBee's bells",
+        "3": "Where the formula began"
+      },
+      "body": [
+        "The Game Preservation Society has published case number 36 in its preservation series, this time devoted to Parodius, the Konami shooter that reached the MSX on cartridge in 1988 and which the Japanese association presents as the starting point of one of the company's best-known series. The entry pairs a short video with a catalogue record and a written explanation of the game.",
+        "The title builds on the Gradius 2 system and adds the bells from TwinBee, which here do more than score points: they enable special equipment to clear each stage's obstacles. The story follows Tako, a programmer who travels the galaxy handing out dreams and who chases Bug, a parody of the dream-eating baku, together with four other fighters: the penguin from Antarctic Adventure and Penguin Adventure, Goemon, Popolon from the Knightmare series, and Big Viper, whose ship is in fact the Sabre Tiger from the MSX version of Salamander.",
+        "The society notes that the opening demo copies Gradius 2 down to the way the first letters appear, and that enemy explosions spell out the syllables «hi-de-bu», the death cry from Fist of the North Star. The soundtrack arranges famous classical pieces, a habit Konami already showed in the start jingle of The End (1980) and the Gyruss score of 1983, here woven in so that Gradius melodies drift into classical themes.",
+        "The record concludes that the elements that defined the Parodius series — character selection, the bell system, the power-up capsule roulette and the use of classical music — were already present in the MSX original. This month is devoted to the shooting genre, and the common thread linking December's four cases will be revealed in the society's end-of-month newsletter.",
+        "The work was prepared with blueMSX 2.8.2 emulation and is shared between several people: gameplay recorded by Takeshi Kanazawa, description and cataloguing by Keigo Matsubara, English translation by Christopher Shimmin, video editing by Jean Monset and video music courtesy of Masahiro Yuge. The curatorial text is published under a CC BY 4.0 licence, while the video, screenshots and cartridge imagery remain the property of their rights holders and are used for quotation and research."
+      ]
+    }
   }
 ]
