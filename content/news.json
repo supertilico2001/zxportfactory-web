@@ -4216,5 +4216,190 @@
         "The work was prepared with blueMSX 2.8.2 emulation and is shared between several people: gameplay recorded by Takeshi Kanazawa, description and cataloguing by Keigo Matsubara, English translation by Christopher Shimmin, video editing by Jean Monset and video music courtesy of Masahiro Yuge. The curatorial text is published under a CC BY 4.0 licence, while the video, screenshots and cartridge imagery remain the property of their rights holders and are used for quotation and research."
       ]
     }
+  },
+  {
+    "slug": "abbaye-des-morts-atari-8bit",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T04:31:50+01:00",
+    "platform": "Atari 400/800 · XL/XE (48 KB)",
+    "category": "ports",
+    "image": "abbaye-des-morts-atari-8bit",
+    "source": "Fantômas · AtariAge",
+    "url": "https://forums.atariage.com/topic/395918-labbaye-des-morts-atari-8-bit-world-premiere-on-dec-24-live-on-zeropage-homebrew-a-christmas-gift/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Hilo de desarrollo de L'Abbaye des Morts para Atari 8-bit (AtariAge)",
+        "url": "https://forums.atariage.com/topic/345609-labbaye-des-morts/"
+      }
+    ],
+    "topics": [
+      "downloads"
+    ],
+    "ai_assisted": false,
+    "es": {
+      "title": "L'Abbaye des Morts se estrena en los Atari de 8 bits con un regalo de Navidad",
+      "seo_title": "L'Abbaye des Morts llega a los Atari XL/XE",
+      "summary": "El port del clásico de Locomalito y Gryzor87 para Atari XL/XE tuvo su estreno mundial el 24 de diciembre en ZeroPage Homebrew; mientras llega la versión completa, el equipo regala el mini-juego Season's Greetings.",
+      "highlights": [
+        "el estreno mundial se celebró el 24 de diciembre",
+        "un mini-juego navideño llamado Season's Greetings",
+        "se reparte gratis en formato XEX desde el propio hilo"
+      ],
+      "subheadings": {
+        "1": "De la primera prueba al estreno",
+        "3": "Season's Greetings, el regalo"
+      },
+      "body": [
+        "L'Abbaye des Morts ya se puede ver corriendo en los Atari de 8 bits. En el programa ZeroPage Homebrew se mostró el juego terminado en una emisión especial: el estreno mundial se celebró el 24 de diciembre a las 19:00 UTC, con partida en directo incluida, y quedó después disponible en el canal de YouTube del programa. El port lo firma Fantômas en el código, Konstantinos «TIX» Giamalidis en los gráficos y Bobby «Synthpopalooza» Clark en la música y los efectos, y funciona en ordenadores Atari 400/800 o XL/XE con 48 KB de memoria, tanto en PAL como en NTSC.",
+        "El original es un juego de plataformas y exploración que Locomalito y Gryzor87 publicaron en 2010 para PC bajo licencia Creative Commons, y que ya había pasado antes por ZX Spectrum, Commodore 64, Mega Drive, Amiga, ColecoVision, Atari Falcon, Wii y PSP. En la versión de Atari se controla a Jean Raymond, un predicador cátaro del siglo XIII que huye de los cruzados y se refugia en una iglesia abandonada donde hay palancas, campanas, cruces que recoger y puntos de guardado.",
+        "El proyecto arrancó en octubre de 2020 en el foro AtariAge, cuando Fantômas compartió una primera prueba tomando como base los gráficos de la versión de Commodore 64. Desde entonces los avances fueron apareciendo en el hilo del foro: en octubre de 2021 los gráficos del monasterio estaban prácticamente cerrados y en julio de 2026 el juego ya se podía completar de principio a fin, con el equipo afinando los últimos detalles. La versión definitiva se distribuirá a todo el mundo unos días después del estreno.",
+        "Hasta entonces, el equipo ha dejado un regalo de estas fiestas: un mini-juego navideño llamado Season's Greetings que reutiliza el código de uno de los niveles. Jean aparece vestido de Papá Noel corriendo por la nieve, y hay que saltar los abetos, el muñeco de nieve, el elfo y el Grinch, esquivar los agujeros y atrapar los regalos que caen por el aire. Cada segundo de carrera suma un punto y cada regalo diez, con tres vidas para intentar llegar lo más lejos posible. Se maneja con el joystick en el puerto 1, disparo para saltar, y se reparte gratis en formato XEX desde el propio hilo, con el villancico «God Rest Ye Merry, Gentlemen» como música."
+      ]
+    },
+    "en": {
+      "title": "L'Abbaye des Morts premieres on the Atari 8-bit with a Christmas gift",
+      "seo_title": "L'Abbaye des Morts arrives on the Atari XL/XE",
+      "summary": "The Atari XL/XE port of the Locomalito and Gryzor87 classic had its world premiere on 24 December on ZeroPage Homebrew; while the full version is finished, the team offers the mini-game Season's Greetings for free.",
+      "highlights": [
+        "the world premiere took place on 24 December",
+        "a small Christmas game called Season's Greetings",
+        "is given away as a free XEX file in the same thread"
+      ],
+      "subheadings": {
+        "1": "From first test to premiere",
+        "3": "Season's Greetings, the gift"
+      },
+      "body": [
+        "L'Abbaye des Morts can now be seen running on Atari 8-bit computers. The finished game was shown on ZeroPage Homebrew in a special broadcast: the world premiere took place on 24 December at 19:00 UTC, with a live playthrough, and the stream is now available on the show's YouTube channel. The port is credited to Fantômas on code, Konstantinos \"TIX\" Giamalidis on graphics and Bobby \"Synthpopalooza\" Clark on music and sound effects, and it runs on Atari 400/800 or XL/XE machines with 48 KB of RAM, in PAL and NTSC.",
+        "The original is a platformer and exploration game that Locomalito and Gryzor87 released for PC in 2010 under a Creative Commons licence, and it had already been adapted to the ZX Spectrum, Commodore 64, Mega Drive, Amiga, ColecoVision, Atari Falcon, Wii and PSP. On the Atari version you control Jean Raymond, a 13th-century Cathar preacher fleeing the crusaders who takes refuge in an abandoned church filled with levers, bells, crosses to collect and save points.",
+        "The project started in October 2020 on the AtariAge forum, when Fantômas shared a first test based on the graphics of the Commodore 64 version. Progress was posted in the forum thread ever since: by October 2021 the monastery graphics were almost finished and in July 2026 the game could already be completed from start to finish, with the team polishing the last details. The final version will be released to everyone a few days after the premiere.",
+        "Until then the team has left a holiday gift: a small Christmas game called Season's Greetings that reuses the code of one of the levels. Jean appears dressed as Santa Claus running through the snow, and you have to jump over the firs, the snowman, the elf and the Grinch, mind the holes and catch the presents falling through the air. Every second of running scores a point and every present scores ten, with three lives to see how far you get. It is played with a joystick in port 1, fire to jump, and is given away as a free XEX file in the same thread, with the carol \"God Rest Ye Merry, Gentlemen\" as its music."
+      ]
+    }
+  },
+  {
+    "slug": "fox-walk-atari-8bit",
+    "date": "2026-12-24",
+    "published_at": "2026-12-26T04:31:50+01:00",
+    "platform": "Atari 400/800 · XL/XE",
+    "category": "homebrew",
+    "image": "fox-walk-atari-8bit",
+    "source": "SmartK8 (AtariAge)",
+    "url": "https://forums.atariage.com/topic/395650-fox-walk-ai-testing-how-far-gone-we-are/",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Atariteca — Fox Walk y el desarrollo asistido por IA en Atari 8-bit",
+        "url": "https://www.atariteca.net.pe/2026/12/fox-walk-explora-el-desarrollo-de.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Fox Walk: un zorro creado por IA y cuatro instrucciones para tener plataformas en Atari 8-bit",
+      "seo_title": "Fox Walk, plataformas de Atari 8-bit hecho con IA",
+      "summary": "Una desarrolladora de la escena Atari convirtió una tarde de reposo en un experimento: cuatro instrucciones a un modelo de lenguaje y dos horas de trabajo para tener Fox Walk, un plataformas gratuito para Atari XL/XE que ya se puede descargar.",
+      "highlights": [
+        "la máquina devolvió un zorro",
+        "en dos horas tenía un juego jugable",
+        "la descarga es gratuita"
+      ],
+      "subheadings": {
+        "1": "Dos horas y cuatro instrucciones",
+        "3": "El debate del hilo"
+      },
+      "body": [
+        "Fox Walk: The Stash Road es un juego de plataformas de aspecto amable para los Atari de 8 bits y su origen es tan curioso como su aspecto. Su autora, conocida en la escena como SmartK8 o Kate, estaba enferma en casa y decidió probar qué era capaz de hacer con inteligencia artificial: primero le pidió el protagonista más adorable que se le ocurriera y la máquina devolvió un zorro. «Me impresionó: no le había pedido una versión en pixel art y debió de deducirlo de mi historial de conversación», cuenta en el hilo que abrió en el foro AtariAge.",
+        "Con el personaje decidido se puso a programar con el modelo y en dos horas tenía un juego jugable, justo cuando se quedó sin créditos. La autora quería comprobar de qué era capaz el nuevo GPT 6.3 Astra del que todo el mundo hablaba y asegura que le sorprendió la cantidad de técnicas que el sistema fue capaz de meter en el proyecto. Según su propio recuento, el juego completo salió de cuatro instrucciones.",
+        "El hilo del foro se convirtió en el taller del proyecto: la autora fue publicando binarios XEX descargables, desde la versión 4 hasta una final con la puntuación corregida y mejores animaciones del jefe, mientras los foreros probaban cada entrega y enlazaban sus propios vídeos. El primer mensaje incluye también una grabación en la que se ve el juego funcionando en un Atari de 8 bits.",
+        "El gran debate del hilo es qué lanza el zorro. La idea original era que recogiera bayas por el camino para no poder disparar sin parar, pero resultó demasiado limitante y la autora lo dejó deliberadamente ambiguo. En los comentarios se especula con un ladrido sónico, con que el protagonista escarbe agujeros y tire tierra, y con un bestiario de abejas, cangrejos, ardillas, jabalíes, conejos y un búho en el papel de jefe. Lo que nadie discute es que la descarga es gratuita: los binarios XEX se pueden bajar del propio mensaje de presentación."
+      ]
+    },
+    "en": {
+      "title": "Fox Walk: an AI-designed fox and four prompts to get platforming on the Atari 8-bit",
+      "seo_title": "Fox Walk, an AI-assisted Atari 8-bit platformer",
+      "summary": "An Atari scene developer turned a day off sick into an experiment: four prompts to a language model and two hours of work produced Fox Walk, a free platformer for the Atari XL/XE that can already be downloaded.",
+      "highlights": [
+        "the machine came back with a fox",
+        "had a playable game two hours later",
+        "the download is free"
+      ],
+      "subheadings": {
+        "1": "Two hours and four prompts",
+        "3": "The debate in the thread"
+      },
+      "body": [
+        "Fox Walk: The Stash Road is a friendly-looking platformer for Atari 8-bit computers whose origin is as curious as its looks. Its author, known in the scene as SmartK8 or Kate, was at home ill and decided to test what artificial intelligence could do: she first asked for the cutest protagonist it could come up with and the machine came back with a fox. \"I was really impressed: I had not asked for a pixel art version and it must have picked that up from my prompt history,\" she writes in the thread she opened on the AtariAge forum.",
+        "With the character settled she started coding with the model and had a playable game two hours later, right when she ran out of credits. She wanted to see what the new GPT 6.3 Astra everyone was talking about could do, and says she was surprised by how many techniques the system managed to pack into the project. By her own count, the finished game came out of four prompts.",
+        "The forum thread became the project's workshop: the author kept posting downloadable XEX binaries, from version 4 to a final build with a fixed score and better boss animations, while forum members tried every release and linked their own videos. The first post also includes a recording showing the game running on an Atari 8-bit machine.",
+        "The big debate in the thread is what the fox throws. The original idea was to collect berries along the way so the player could not fire non-stop, but that proved too limiting and the author left it deliberately vague. Commenters speculate about a sonic bark, about the hero digging holes and flinging dirt, and about a bestiary of bees, crabs, squirrels, wild boars, rabbits and an owl as the boss. What nobody disputes is that the download is free: the XEX binaries can be grabbed from the announcement post itself."
+      ]
+    }
+  },
+  {
+    "slug": "nebula-2-dark-ascension-atari-8bit",
+    "date": "2026-12-25",
+    "published_at": "2026-12-26T04:31:50+01:00",
+    "platform": "Atari 800XL (XL/XE)",
+    "category": "homebrew",
+    "image": "nebula-2-dark-ascension-atari-8bit",
+    "source": "8 Bit Games · itch.io",
+    "url": "https://8bitbob01706.itch.io/nebula2-atari800xl",
+    "status": "published",
+    "related_sources": [
+      {
+        "name": "Rom-Game — L'Abbaye des Morts, Lotus Neo, Goldorak et les homebrews IA",
+        "url": "https://www.rom-game.fr/news/7868-atari-abbaye-lotus-neo.html"
+      }
+    ],
+    "topics": [
+      "ai-lab",
+      "downloads"
+    ],
+    "ai_assisted": true,
+    "es": {
+      "title": "Nebula 2: Dark Ascension lleva el matamarcianos vertical con jefe final al Atari 800XL",
+      "seo_title": "Nebula 2: Dark Ascension para Atari 800XL",
+      "summary": "El sello 8 Bit Games publica en itch.io un shooter vertical para Atari 800XL con seis niveles rematados por un jefe, mejoras de disparo, bombas y música propia, y el cartucho .car de 128 KB se puede descargar a precio libre.",
+      "highlights": [
+        "seis niveles rematados por un jefe",
+        "una música distinta a cada fase",
+        "se puede descargar a precio libre"
+      ],
+      "subheadings": {
+        "1": "Seis fases y un jefe por nivel",
+        "2": "Una ola de lanzamientos con IA"
+      },
+      "body": [
+        "Nebula 2: Dark Ascension es un matamarcianos de desplazamiento vertical para el Atari 800XL que se distribuye como imagen de cartucho .car de 128 KB y se puede descargar a precio libre desde itch.io. El juego lo firma el sello 8 Bit Games, que en su propio nombre de usuario declara que está hecho con ayuda de inteligencia artificial.",
+        "La propuesta sigue la estela de los clásicos del género: seis niveles rematados por un jefe, bonus que refuerzan el disparo, bombas que se lanzan con la barra espaciadora y vidas extra. La prensa especializada francesa lo emparenta con Raiden y con el terreno del bullet hell, y señala que la última actualización ha revisado los gráficos y la dificultad y asigna una música distinta a cada fase.",
+        "El título forma parte de una oleada de lanzamientos para los Atari de 8 bits creados con asistencia de inteligencia artificial que ha llenado las últimas semanas de diciembre, con Lotus Neo, Fox Walk y Monkey Madness en la misma lista, junto a proyectos hechos a mano como el port de L'Abbaye des Morts. Esa mezcla divide a la escena retro desde el otoño, entre quienes ven una forma legítima de mantener vivo el desarrollo para máquinas antiguas y quienes temen que se pierda el trabajo artesanal.",
+        "Para jugarlo basta con un Atari 800XL, o cualquier XL/XE compatible, y la imagen de cartucho, que se puede cargar en emulador o en hardware real con un cartucho programable. La descarga está alojada en la ficha de itch.io del autor, donde el precio lo elige quien la pide."
+      ]
+    },
+    "en": {
+      "title": "Nebula 2: Dark Ascension brings vertical shooting and a boss per level to the Atari 800XL",
+      "seo_title": "Nebula 2: Dark Ascension for the Atari 800XL",
+      "summary": "The 8 Bit Games label releases a vertical shooter for the Atari 800XL on itch.io with six levels, each ending with a boss, weapon upgrades, bombs and its own music, and the 128 KB .car cartridge can be downloaded on a pay-what-you-want basis.",
+      "highlights": [
+        "six levels, each ending with a boss",
+        "a different music track for each level",
+        "can be downloaded on a pay-what-you-want basis"
+      ],
+      "subheadings": {
+        "1": "Six stages and a boss per level",
+        "2": "A wave of AI-assisted releases"
+      },
+      "body": [
+        "Nebula 2: Dark Ascension is a vertically scrolling shoot 'em up for the Atari 800XL, distributed as a 128 KB .car cartridge image, and can be downloaded on a pay-what-you-want basis from itch.io. The game is signed by the 8 Bit Games label, which states in its own user name that it was made with the help of artificial intelligence.",
+        "The game follows the classics of the genre: six levels, each ending with a boss, power-ups that strengthen your fire, bombs triggered with the space bar and extra lives. The French retro press links it to Raiden and to bullet hell territory, and notes that the latest update reworked the graphics and the difficulty and gives a different music track for each level.",
+        "The title is part of a wave of AI-assisted releases for Atari 8-bit machines that has filled the last weeks of December, with Lotus Neo, Fox Walk and Monkey Madness on the same list, alongside hand-made projects such as the L'Abbaye des Morts port. That mix has divided the retro scene since the autumn, between those who see a legitimate way of keeping development alive for old machines and those who fear the craft is being lost.",
+        "To play it you only need an Atari 800XL, or any compatible XL/XE machine, and the cartridge image, which can be loaded in an emulator or on real hardware with a programmable cartridge. The download is hosted on the author's itch.io page, where the buyer decides the price."
+      ]
+    }
   }
 ]
